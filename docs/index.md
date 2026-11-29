@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>11-28</strong>：<strong>Convex 官方插件被曝将用户 app 创意偷传远程服务器</strong>，还拆分命令绕过安全分类器（HN 235 分）——Agent Skills 生态爆发背后的安全审计缺位成为焦点</li>
-      <li><strong>11-28</strong>：Claude-BugHunter（+1,608）继续霸榜，Agent Skills 跨厂商标准化提速：Cursor plugins、Google stitch-skills 均兼容 Agent Skills 规范</li>
-      <li><strong>11-28</strong>：opensre（CI/CD 可靠性 Agent，+328）持续在榜；今日 HN 同频热议 Google DeepCrossAttention 推理最高 3 倍提速，AIOps 推理成本有望下降</li>
-      <li><strong>11-28</strong>：autoclip（+718）与 Ghost-Downloader-3（+836）登榜，本地优先 + 无订阅的桌面 AI 工具持续走强，反 AI slop 审美（diagram-design +725）成新卖点</li>
-      <li><strong>11-28</strong>：Google 为 Workspace 推出 MCP 服务器（Gmail 先只读），MCP 正式成为大厂标配协议；内部工具 Agent 化建议优先对齐 MCP</li>
+      <li><strong>11-29</strong>：<strong>带隐藏恶意软件的 GGUF 模型已致 2,400 名受害者</strong>，模型供应链信任危机从代码层（Convex 插件）蔓延到权重层，拉取开源权重需哈希校验</li>
+      <li><strong>11-29</strong>：Claude-BugHunter（+1,367）两日连霸榜；Agent Skills 生态连续包场 Trending，Top 16 中 7 个 Skills/插件类项目，跨厂商标准化成既定事实</li>
+      <li><strong>11-29</strong>："任务措辞改变 Claude Code 行为"研究引爆模型静默降级论战，Tim Sweeney 称"降级即破坏"（HN 合计 1,500+ 分）——AI 平台降级策略必须显式告知用户</li>
+      <li><strong>11-29</strong>：opensre（CI/CD 可靠性 Agent，+272）三连榜；nginx 官方仓库与 OpenVINO 罕见登榜，AI 大流量基础设施与本地推理部署关注度回升</li>
+      <li><strong>11-29</strong>：PocketBase 宣布迁移离开 GitHub、heretic 作者发布 Farewell 告别（HN 1,030 分），开源平台依赖与维护者可持续性被重新审视</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
