@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>11-28</strong>：<strong>DeepSeek V4.1 Flash 1017 周榜八连霸</strong>（83.1T，+33%），月榜 275T（+390%）；对 #2 领先 2.1 倍，作者份额 25.4%（-7%）连续第二周松动，腾讯/Google 蚕食增量</li>
-      <li><strong>11-28</strong>：<strong>腾讯 Hy4 flash 第三周 >999%</strong>（38.7T），作者份额 +495% 跃居第 4，日榜 -11% 首现回落 → 放量进入平台期；BYOK cap 仍在，$0.035/$0.14 贴身肉搏 DeepSeek</li>
-      <li><strong>11-28</strong>：<strong>Kimi K3.1 Pro 周榜 +37% 登顶 Top10 增速</strong>：编程 spend 9.5%（+9.2pp）稳坐编程 #2；Anthropic 系（33.1%）/Google 高端（10.8%）/Kimi 三强持续分食 Opus 让出的编程份额</li>
-      <li><strong>11-28</strong>：Inkling 2 Mini 第二周 552B（+18%）实锤 Trending #1；Solar Mini 4.5（78.3B，$0.01/$0.04）持续爬坡；Perplexity Embed V2 Context 双型号 >999%，embedding/RAG 需求抬头</li>
-      <li><strong>11-28</strong>：GPT-6 Luna -15%、Opus 5.5 -12%，闭源头部失血放缓但未企稳；速度榜变天：Qwen3.8 27B @ Cerebras 906 tok/s 登顶，gpt-oss-120b 退居第二；Hermes Agent（1.85T）蝉联 Top Apps</li>
+      <li><strong>11-29</strong>：<strong>DeepSeek V4.1 Flash 1017 周榜九连霸再加速</strong>（90.6T，+43%），对 #2 领先扩至 2.9 倍，月榜 283T（+342%）；作者份额 25.4%（-7%）连续第三周松动是唯一隐忧</li>
+      <li><strong>11-29</strong>：<strong>Google Gemini 4 Neon 三线齐涨成最大变量</strong>：日榜 #5（+98%）+ 编程 spend +8.3pp + 作者份额 +24%；AA 61.5 全场第 3，$3/$15 定价精准卡位 Opus 与国产 Flash 之间</li>
+      <li><strong>11-29</strong>：<strong>腾讯 Hy4 flash 涨幅首次落地</strong>（+167%，30.8T），日榜 -30% 首现强降温 → 爆发期切平台期；BYOK cap 未解除前榜单数字仍系统性偏低</li>
+      <li><strong>11-29</strong>：Solar Mini 4.5 首周 93.4B 登顶 Trending（$0.01/$0.04 全场最低输出价）；小米 MiMo-V2.6-Flash-MOPD、蚂蚁 LingDT 决策模型等五款新品同周首发；Perplexity Embed V2 >999% 延续 RAG 热潮</li>
+      <li><strong>11-29</strong>：GPT-6 Luna -13%、Opus 5.5 -9%，闭源失血连续两日收窄但编程 spend 王座仍被分食（Opus 20.4%，-3.0pp）；Claude Code（1.71T）反超 Hermes Agent 重夺 Top Apps 第一</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
