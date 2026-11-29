@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>11-28</strong>：Claude Code 2.1.332 新增 MCP 服务器调用 Skills + 执行前安全钩子，Skills 生态与 MCP 打通，「能力扩展」与「风险控制」在 Loop 内同时落地</li>
-      <li><strong>11-28</strong>：「Skill 即软件包」生态爆发：claude-plugins-official 逼近 4 万星（日增 1173），superpowers、Claude-BugHunter 霸榜 Trending，Coding Agent 正长出自己的包管理器</li>
-      <li><strong>11-28</strong>：Codex CLI 0.171.0 默认切 GPT-6.2 Sol，/import 一键迁移 Claude Code 全套配置与对话；Cursor 云端 Agent 可直接发布 Live App，Loop 产出从 diff 延伸到可访问应用</li>
-      <li><strong>11-28</strong>：厂商竞争焦点从「生成」转向「门禁」：Devin 质量门 + Codex 审计门禁 + fail-closed 验证闸密集发布，可治理验证成新竞争维度</li>
-      <li><strong>11-28</strong>：Loop 完成三级跳：应用层循环 → LangGraph 1.2.20 审批 ID 分离/断点恢复 → 模型架构层（GLM-5.4 中间 28 层跑两遍），「循环深度」正取代参数规模成新叙事</li>
+      <li><strong>11-29</strong>：OpenAI Daybreak 发布：AI Agent 自主挖洞→修复→复测闭环落地，self-repair 从概念验证走向生产工具</li>
+      <li><strong>11-29</strong>：GitHub 热榜前 7 名中 4 个大厂押注 Agent 交付链——chrome-devtools-mpc、open-code-review、LoopForge、SkillEvaluator，竞争从模型转向 Agent 落地基础设施</li>
+      <li><strong>11-29</strong>：AutoGen 正式归档，Microsoft Agent Framework 上位；DeepSeek Harness 飙至 269K star 跃居最热门 Agent 项目，选型窗口正在变窄</li>
+      <li><strong>11-29</strong>：Loopjacking 被正式定义（arXiv:2609.21081）：批准 A 执行 B 的安全漏洞，已在 7 个 Agno 和 12 个 LangGraph 版本中复现，HITL 安全架构需同步进化</li>
+      <li><strong>11-29</strong>：Cursor 语音对话上线（Grok Voice 底层）、OpenHands 1.46.0 支持团队组织会话共享、Devin v3.13.4 后台独立进程架构，Coding Agent 交互方式正从纯文本向多模态演进</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
