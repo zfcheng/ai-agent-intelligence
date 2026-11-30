@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>11-29</strong>：OpenAI Daybreak 发布：AI Agent 自主挖洞→修复→复测闭环落地，self-repair 从概念验证走向生产工具</li>
-      <li><strong>11-29</strong>：GitHub 热榜前 7 名中 4 个大厂押注 Agent 交付链——chrome-devtools-mpc、open-code-review、LoopForge、SkillEvaluator，竞争从模型转向 Agent 落地基础设施</li>
-      <li><strong>11-29</strong>：AutoGen 正式归档，Microsoft Agent Framework 上位；DeepSeek Harness 飙至 269K star 跃居最热门 Agent 项目，选型窗口正在变窄</li>
-      <li><strong>11-29</strong>：Loopjacking 被正式定义（arXiv:2609.21081）：批准 A 执行 B 的安全漏洞，已在 7 个 Agno 和 12 个 LangGraph 版本中复现，HITL 安全架构需同步进化</li>
-      <li><strong>11-29</strong>：Cursor 语音对话上线（Grok Voice 底层）、OpenHands 1.46.0 支持团队组织会话共享、Devin v3.13.4 后台独立进程架构，Coding Agent 交互方式正从纯文本向多模态演进</li>
+      <li><strong>11-30</strong>：Claude Code Code Mode 实测 API 账单降 22%~23%（高频工具调用 token 降 62%~77%），agent 成本优化从 token 单价转向往返次数与本地编排</li>
+      <li><strong>11-30</strong>：11 月 Coding Agent 主旋律是管控：Copilot 退役 Opus 4.8/5 与 GPT-5.6 Terra、GPT-6.2 Astra/Sol 上线，Devin 发布 Bots 与 per-tool MCP 权限，Claude Code 沙箱 Bash 默认先询问</li>
+      <li><strong>11-30</strong>：AutoGen 正式归档，框架格局定型为 LangGraph / CrewAI / OpenAI Agents SDK / Microsoft Agent Framework 四强，interrupt 与工具级审批已成编排标配原语</li>
+      <li><strong>11-30</strong>：「自愈 Agent」收敛为三层共识：运行时弹性与对话内自纠错已落地，跨会话自我重写必须留人工审批位；Agnost/LangSmith Engine/ Latitude 等修复工具链成型</li>
+      <li><strong>11-30</strong>：HITL 评审工具爆发：plannotator 登 GitHub 周榜 #1（周增 3.5K star），Intent Contracts 论文提出「按步骤移除工具」的轻量权限边界</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
