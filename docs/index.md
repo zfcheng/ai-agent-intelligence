@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>11-27</strong>：TASK Memory 实验把相似问题误用记忆的比例从 39.2% 降到 7.5%</li>
-      <li><strong>11-27</strong>：last30days-skill 的千条去重快 46.9 倍，同次联网任务从 31 秒缩至 19 秒</li>
-      <li><strong>11-27</strong>：Gmail MCP 工具清单区分草拟与发送，可按邮箱状态验收授权边界</li>
-      <li><strong>11-25</strong>：Claude Ship 将修复与批准分开，仓库策略决定何时转交人工</li>
-      <li><strong>11-25</strong>：OpenAI 运维演示分别定义了审批被拒、执行后未恢复的后续动作</li>
+      <li><strong>11-30</strong>：Codex 用模拟服务核验审批结果，拒绝请求后目的端零新增访问</li>
+      <li><strong>11-29</strong>：last30days 修复限流后的重试，能读懂服务端用日期给出的等待时间</li>
+      <li><strong>11-28</strong>：Codex 状态栏显示服务端确认的会话权限，尚未确认时显示未知</li>
+      <li><strong>11-28</strong>：Grok Build 与 Cursor 请求错误持续 33 分钟，影响自动化与云端 Agent</li>
+      <li><strong>11-28</strong>：Antigravity 维护者确认自定义 Agent 采用较高订阅配额费率</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
@@ -163,7 +163,7 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>11-30</strong>：Claude Code Code Mode 实测 API 账单降 22%~23%（高频工具调用 token 降 62%~77%），agent 成本优化从 token 单价转向往返次数与本地编排</li>
+      <li><strong>11-30</strong>：第三方高频工具调用测试中，Claude Code Code Mode 的 API 账单下降 22%–23%</li>
       <li><strong>11-30</strong>：11 月 Coding Agent 主旋律是管控：Copilot 退役 Opus 4.8/5 与 GPT-5.6 Terra、GPT-6.2 Astra/Sol 上线，Devin 发布 Bots 与 per-tool MCP 权限，Claude Code 沙箱 Bash 默认先询问</li>
       <li><strong>11-30</strong>：AutoGen 正式归档，框架格局定型为 LangGraph / CrewAI / OpenAI Agents SDK / Microsoft Agent Framework 四强，interrupt 与工具级审批已成编排标配原语</li>
       <li><strong>11-30</strong>：「自愈 Agent」收敛为三层共识：运行时弹性与对话内自纠错已落地，跨会话自我重写必须留人工审批位；Agnost/LangSmith Engine/ Latitude 等修复工具链成型</li>
@@ -187,9 +187,9 @@ nav_order: 1
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
       <li><strong>11-30</strong>：<strong>DeepSeek V4.1 Flash 1017 周榜破百 T 十连霸</strong>（100T，+54%），月榜 293T（+306%）；作者请求份额 29.5%（+14%）终结三连降 V 型反转，对 #2 领先扩至 3.8 倍</li>
-      <li><strong>11-30</strong>：<strong>编程 spend 进入三强时代</strong>：Opus 19.9%（-3.2pp）独大但失血，Gemini 4 Neon 9.9%（+9.9pp）、Kimi K3.1 Pro 9.0%（+8.4pp）双双翻倍跃升，编程预算从 Anthropic 独占走向多极</li>
+      <li><strong>11-30</strong>：编程支出份额前三为 Opus 19.9%、Neon 9.9%、Kimi 9.0%</li>
       <li><strong>11-30</strong>：<strong>腾讯 Hy4 flash 数据背离</strong>：周榜 26.6T（+47%，增速三连降）但作者请求份额 -72% 断崖——BYOK cap + 长上下文 token 膨胀，榜单数字可信度打折</li>
-      <li><strong>11-30</strong>：Solar Mini 4.5 连续两周 Trending #1（112B，$0.01/$0.04）；小米 MiMo-V2.6-Flash-MOPD 量级翻倍、蚂蚁多模态+决策模型双线首发；Perplexity Embed V2 >999% 延续 RAG 热潮</li>
+      <li><strong>11-30</strong>：DeepSeek 直连低谷与高峰价相差一倍，两次目录快照不足以确认统一涨价</li>
       <li><strong>11-30</strong>：GPT-6 Luna -11%、Opus 5.5 -6%，闭源失血连续三日收窄；Kimi K3.1 Pro 月榜 +726% 为 Top10 最高增速；Claude Code（1.84T）再反超 Hermes Agent 重夺 Top Apps 第一</li>
     </ul>
     <div class="card-footer">
@@ -210,10 +210,10 @@ nav_order: 1
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
       <li><strong>11-30</strong>：<strong>供应链攻击三连击</strong>——恶意 GGUF 模型（权重层）、TrojanPony 假 Claude Code skills 盗凭证（487 仓库投毒）、TrojanMaxxing VLM 权重后门，模型/技能来源白名单势在必行</li>
-      <li><strong>11-30</strong>：Agent Skills 生态连续三天包场 Trending（Top 16 中 7 个 Skills/插件类）；同日 OpenAI Agent Builder 关停下线，"Skills + 代码"路线战胜可视化拖拽编排</li>
-      <li><strong>11-30</strong>：Google Antigravity custom-agent 被曝每 token 消耗 4 倍配额（HN 606 分），AI 平台计量透明度再遭质疑，降级/计量策略必须显式可查</li>
+      <li><strong>11-30</strong>：Agent Builder 到达弃用节点，官方列出 Agents SDK 和 Workspace Agents 两条迁移路径</li>
+      <li><strong>11-30</strong>：HN 所传密码分析突破追溯至个人 X 帖，尚无对应的 Anthropic 公告</li>
       <li><strong>11-30</strong>：Anthropic 详解 Messages API Python→Rust 迁移：Claude 一周写核心路径 + 生产流量 shadow + Agent 自修 bug，CPU 降 70%——"AI 重写存量服务"方法论可借鉴</li>
-      <li><strong>11-30</strong>：opensre（CI/CD 可靠性 Agent，+309）四连榜；Claude-BugHunter 三日连霸榜（+1,221）；openvino/nginx 持续在榜，本地推理与 AI 基础设施关注度回升</li>
+      <li><strong>11-30</strong>：opensre 连续在榜，Claude-BugHunter 自 21 日起连续十次列总榜首位</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
