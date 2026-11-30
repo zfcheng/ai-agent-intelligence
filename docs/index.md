@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>11-29</strong>：<strong>带隐藏恶意软件的 GGUF 模型已致 2,400 名受害者</strong>，模型供应链信任危机从代码层（Convex 插件）蔓延到权重层，拉取开源权重需哈希校验</li>
-      <li><strong>11-29</strong>：Claude-BugHunter（+1,367）两日连霸榜；Agent Skills 生态连续包场 Trending，Top 16 中 7 个 Skills/插件类项目，跨厂商标准化成既定事实</li>
-      <li><strong>11-29</strong>："任务措辞改变 Claude Code 行为"研究引爆模型静默降级论战，Tim Sweeney 称"降级即破坏"（HN 合计 1,500+ 分）——AI 平台降级策略必须显式告知用户</li>
-      <li><strong>11-29</strong>：opensre（CI/CD 可靠性 Agent，+272）三连榜；nginx 官方仓库与 OpenVINO 罕见登榜，AI 大流量基础设施与本地推理部署关注度回升</li>
-      <li><strong>11-29</strong>：PocketBase 宣布迁移离开 GitHub、heretic 作者发布 Farewell 告别（HN 1,030 分），开源平台依赖与维护者可持续性被重新审视</li>
+      <li><strong>11-30</strong>：<strong>供应链攻击三连击</strong>——恶意 GGUF 模型（权重层）、TrojanPony 假 Claude Code skills 盗凭证（487 仓库投毒）、TrojanMaxxing VLM 权重后门，模型/技能来源白名单势在必行</li>
+      <li><strong>11-30</strong>：Agent Skills 生态连续三天包场 Trending（Top 16 中 7 个 Skills/插件类）；同日 OpenAI Agent Builder 关停下线，"Skills + 代码"路线战胜可视化拖拽编排</li>
+      <li><strong>11-30</strong>：Google Antigravity custom-agent 被曝每 token 消耗 4 倍配额（HN 606 分），AI 平台计量透明度再遭质疑，降级/计量策略必须显式可查</li>
+      <li><strong>11-30</strong>：Anthropic 详解 Messages API Python→Rust 迁移：Claude 一周写核心路径 + 生产流量 shadow + Agent 自修 bug，CPU 降 70%——"AI 重写存量服务"方法论可借鉴</li>
+      <li><strong>11-30</strong>：opensre（CI/CD 可靠性 Agent，+309）四连榜；Claude-BugHunter 三日连霸榜（+1,221）；openvino/nginx 持续在榜，本地推理与 AI 基础设施关注度回升</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
