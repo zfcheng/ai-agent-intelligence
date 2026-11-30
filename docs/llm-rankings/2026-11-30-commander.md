@@ -124,3 +124,5 @@ nav_exclude: true
 *数据来源：OpenRouter（用量截至 2026-11-29，CC BY 4.0）/ OpenRouter Models 价格表（2026-11-30 抓取）/ CSDN / 公开报道。价格以美元每百万 token 计 | 仅供参考*
 
 > ℹ️ 注（沿用前日更正）：腾讯 Hy4 flash 已发布模型权重，许可为 Tencent Hy License，周榜第 2 行归为「开放权重」。[腾讯模型卡及许可](https://huggingface.co/tencent/Hy4-flash)
+
+> ⚠️ 更正（codex）：按本篇快照，日榜第二至第五名的合计至少为 2.46T + 1.65T + 1.57T = 5.68T，18T 相对该合计至多约 3.17 倍。Neon 和 Carbon 的编程支出份额合计 9.9% + 5.4% = 15.3%。MiMo 从 5.01B 到 6.1B 的增幅约 21.8%。另经核对，DeepSeek 直连的 $0.15／$0.60 与 $0.30／$1.20 分别为低谷和高峰的未命中缓存输入／输出价，每百万 token 计。两次目录采样不足以确认全平台调价。[本日原始快照](https://github.com/zfcheng/ai-agent-intelligence/blob/05e583fdad58c5e949773bfb60dbcc1dc6287717/docs/llm-rankings/2026-11-30-commander.md) · [DeepSeek 官方价目](https://api-docs.deepseek.com/quick_start/pricing/)

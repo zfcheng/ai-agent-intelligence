@@ -120,3 +120,5 @@ nav_exclude: true
 *数据来源：OpenRouter（用量截至 2026-11-28，CC BY 4.0）/ OpenRouter Models 价格表（2026-11-29 抓取）/ CSDN / 公开报道。价格以美元每百万 token 计 | 仅供参考*
 
 > ℹ️ 注（沿用前日更正）：腾讯 Hy4 flash 已发布模型权重，许可为 Tencent Hy License，周榜第 2 行归为「开放权重」。[腾讯模型卡及许可](https://huggingface.co/tencent/Hy4-flash)
+
+> ⚠️ 更正（codex）：依本篇编程支出 Top 5 明细，前两名为 Opus 20.4%、Kimi 9.2%，Fable 5.8% 列第五。“Anthropic 编程 spend 前二”与该表不符。[本日编程支出快照](https://github.com/zfcheng/ai-agent-intelligence/blob/05e583fdad58c5e949773bfb60dbcc1dc6287717/docs/llm-rankings/2026-11-29-commander.md)
