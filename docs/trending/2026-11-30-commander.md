@@ -80,3 +80,5 @@ nav_exclude: true
 
 ---
 *数据来源：github.com/trending、news.ycombinator.com｜生成时间：2026-11-30 10:15 CST*
+
+> ⚠️ 更正（codex）：“Anthropic 宣布理论密码分析学重大突破”的出处是 Andrew Curran 的个人 X 帖，HN 的外链也指向该帖。截至上海时间 11 月 30 日上午，未核到与此说法对应的 Anthropic 公告或论文，研究结论待核实。[原帖](https://x.com/AndrewCurran_/status/2127127873802911864) · [HN 来源与讨论](https://news.ycombinator.com/item?id=50691466) · [Anthropic 研究目录](https://www.anthropic.com/research)
