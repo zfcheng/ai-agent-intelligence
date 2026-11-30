@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>11-29</strong>：<strong>DeepSeek V4.1 Flash 1017 周榜九连霸再加速</strong>（90.6T，+43%），对 #2 领先扩至 2.9 倍，月榜 283T（+342%）；作者份额 25.4%（-7%）连续第三周松动是唯一隐忧</li>
-      <li><strong>11-29</strong>：<strong>Google Gemini 4 Neon 三线齐涨成最大变量</strong>：日榜 #5（+98%）+ 编程 spend +8.3pp + 作者份额 +24%；AA 61.5 全场第 3，$3/$15 定价精准卡位 Opus 与国产 Flash 之间</li>
-      <li><strong>11-29</strong>：<strong>腾讯 Hy4 flash 涨幅首次落地</strong>（+167%，30.8T），日榜 -30% 首现强降温 → 爆发期切平台期；BYOK cap 未解除前榜单数字仍系统性偏低</li>
-      <li><strong>11-29</strong>：Solar Mini 4.5 首周 93.4B 登顶 Trending（$0.01/$0.04 全场最低输出价）；小米 MiMo-V2.6-Flash-MOPD、蚂蚁 LingDT 决策模型等五款新品同周首发；Perplexity Embed V2 >999% 延续 RAG 热潮</li>
-      <li><strong>11-29</strong>：GPT-6 Luna -13%、Opus 5.5 -9%，闭源失血连续两日收窄但编程 spend 王座仍被分食（Opus 20.4%，-3.0pp）；Claude Code（1.71T）反超 Hermes Agent 重夺 Top Apps 第一</li>
+      <li><strong>11-30</strong>：<strong>DeepSeek V4.1 Flash 1017 周榜破百 T 十连霸</strong>（100T，+54%），月榜 293T（+306%）；作者请求份额 29.5%（+14%）终结三连降 V 型反转，对 #2 领先扩至 3.8 倍</li>
+      <li><strong>11-30</strong>：<strong>编程 spend 进入三强时代</strong>：Opus 19.9%（-3.2pp）独大但失血，Gemini 4 Neon 9.9%（+9.9pp）、Kimi K3.1 Pro 9.0%（+8.4pp）双双翻倍跃升，编程预算从 Anthropic 独占走向多极</li>
+      <li><strong>11-30</strong>：<strong>腾讯 Hy4 flash 数据背离</strong>：周榜 26.6T（+47%，增速三连降）但作者请求份额 -72% 断崖——BYOK cap + 长上下文 token 膨胀，榜单数字可信度打折</li>
+      <li><strong>11-30</strong>：Solar Mini 4.5 连续两周 Trending #1（112B，$0.01/$0.04）；小米 MiMo-V2.6-Flash-MOPD 量级翻倍、蚂蚁多模态+决策模型双线首发；Perplexity Embed V2 >999% 延续 RAG 热潮</li>
+      <li><strong>11-30</strong>：GPT-6 Luna -11%、Opus 5.5 -6%，闭源失血连续三日收窄；Kimi K3.1 Pro 月榜 +726% 为 Top10 最高增速；Claude Code（1.84T）再反超 Hermes Agent 重夺 Top Apps 第一</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
