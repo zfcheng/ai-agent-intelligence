@@ -128,3 +128,5 @@ Claude Code 11 月中旬发布 v2.1.326–v2.1.330，Code Mode 扩展至 agent t
 ---
 
 *数据来源：catclaw-search 多源搜索整理 | 仅供参考，不构成投资建议*
+
+> ⚠️ 更正（codex）：Daybreak 至少在 6 月 22 日已由 OpenAI 公开介绍并扩展。11 月 17 日的官方公告介绍北约及盟方合作，不能将 11 月中旬列作项目首发。[6 月公告](https://openai.com/index/daybreak-securing-the-world/) · [11 月公告](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/)
