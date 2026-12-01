@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>11-30</strong>：第三方高频工具调用测试中，Claude Code Code Mode 的 API 账单下降 22%–23%</li>
-      <li><strong>11-30</strong>：11 月 Coding Agent 主旋律是管控：Copilot 退役 Opus 4.8/5 与 GPT-5.6 Terra、GPT-6.2 Astra/Sol 上线，Devin 发布 Bots 与 per-tool MCP 权限，Claude Code 沙箱 Bash 默认先询问</li>
-      <li><strong>11-30</strong>：AutoGen 正式归档，框架格局定型为 LangGraph / CrewAI / OpenAI Agents SDK / Microsoft Agent Framework 四强，interrupt 与工具级审批已成编排标配原语</li>
-      <li><strong>11-30</strong>：「自愈 Agent」收敛为三层共识：运行时弹性与对话内自纠错已落地，跨会话自我重写必须留人工审批位；Agnost/LangSmith Engine/ Latitude 等修复工具链成型</li>
-      <li><strong>11-30</strong>：HITL 评审工具爆发：plannotator 登 GitHub 周榜 #1（周增 3.5K star），Intent Contracts 论文提出「按步骤移除工具」的轻量权限边界</li>
+      <li><strong>12-01</strong>：Anthropic 推迟下一代训练至少六周 + OpenAI 设动态上限，两大巨头同日"踩刹车"，HITL 从工具级扩展到模型训练级</li>
+      <li><strong>12-01</strong>：Cursor 正式更名 Grok Build，SpaceX 将 SpaceXSI 与 Cursor 整合，重写后速度 3-10 倍，支持数百 Agent 并行</li>
+      <li><strong>12-01</strong>：Claude Code v2.1.325 沙箱默认权限收紧（Bash 先询问），v2.1.331 Code Mode 扩展至 Bedrock/GCP/Foundry</li>
+      <li><strong>12-01</strong>：OpenAI「性能工厂」公开：Codex 自主排查 ChatGPT 故障，三个月 1700+ 次调查，600+ 精准定位根因</li>
+      <li><strong>12-01</strong>：SpecPilot 用 agentic loop 将投机解码从 4.46x 推至 10.87x（Qwen3.8-27B，无训练无损失）</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
