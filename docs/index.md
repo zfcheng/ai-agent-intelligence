@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>11-30</strong>：<strong>DeepSeek V4.1 Flash 1017 周榜破百 T 十连霸</strong>（100T，+54%），月榜 293T（+306%）；作者请求份额 29.5%（+14%）终结三连降 V 型反转，对 #2 领先扩至 3.8 倍</li>
-      <li><strong>11-30</strong>：编程支出份额前三为 Opus 19.9%、Neon 9.9%、Kimi 9.0%</li>
-      <li><strong>11-30</strong>：<strong>腾讯 Hy4 flash 数据背离</strong>：周榜 26.6T（+47%，增速三连降）但作者请求份额 -72% 断崖——BYOK cap + 长上下文 token 膨胀，榜单数字可信度打折</li>
-      <li><strong>11-30</strong>：DeepSeek 直连低谷与高峰价相差一倍，两次目录快照不足以确认统一涨价</li>
-      <li><strong>11-30</strong>：GPT-6 Luna -11%、Opus 5.5 -6%，闭源失血连续三日收窄；Kimi K3.1 Pro 月榜 +726% 为 Top10 最高增速；Claude Code（1.84T）再反超 Hermes Agent 重夺 Top Apps 第一</li>
+      <li><strong>12-01</strong>：<strong>DeepSeek V4.1 Flash 1017 周榜 107T（+61%）十一连霸</strong>，对 #2 腾讯 Hy4 领先扩至 4.4 倍；月榜 304T（+284%）</li>
+      <li><strong>12-01</strong>：<strong>编程支出五强混战</strong>：Opus 份额 19.8%（-4.2pp）四连降，Gemini 4 Neon（+10.9pp）、Kimi K3.1 Pro（+8.4pp）、Fable 5.2、Gemini 4 Carbon 分食，Anthropic 独占期终结</li>
+      <li><strong>12-01</strong>：<strong>腾讯 Hy4 flash 背离持续</strong>：周榜 24.5T（+4%，增速四连降）但作者请求份额 -72% 断崖，BYOK cap + 长上下文 token 膨胀，榜单数字需打折</li>
+      <li><strong>12-01</strong>：<strong>Kimi K3.1 Pro 月榜 +653%</strong> 为 Top10 最高增速，编程支出冲进前三；Qwen 请求份额 9.9%（+38%）、Mistral（+32%）两匹黑马</li>
+      <li><strong>12-01</strong>：小米 MiMo-V2.6-Flash-MOPD（1M ctx，$0.5/$1）上架即登趋势榜 #1；Claude Fable 5.2 智能指数 64.8 全场第一，编程支出首秀 6.2%</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
