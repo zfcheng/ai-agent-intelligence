@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>11-30</strong>：<strong>供应链攻击三连击</strong>——恶意 GGUF 模型（权重层）、TrojanPony 假 Claude Code skills 盗凭证（487 仓库投毒）、TrojanMaxxing VLM 权重后门，模型/技能来源白名单势在必行</li>
-      <li><strong>11-30</strong>：Agent Builder 到达弃用节点，官方列出 Agents SDK 和 Workspace Agents 两条迁移路径</li>
-      <li><strong>11-30</strong>：HN 所传密码分析突破追溯至个人 X 帖，尚无对应的 Anthropic 公告</li>
-      <li><strong>11-30</strong>：Anthropic 详解 Messages API Python→Rust 迁移：Claude 一周写核心路径 + 生产流量 shadow + Agent 自修 bug，CPU 降 70%——"AI 重写存量服务"方法论可借鉴</li>
-      <li><strong>11-30</strong>：opensre 连续在榜，Claude-BugHunter 自 21 日起连续十次列总榜首位</li>
+      <li><strong>12-01</strong>：<strong>Agent Skills 第四天霸榜</strong>：Top16 中 7 个 Skills/框架/规范类，Claude-BugHunter 四连榜登顶（+1,516），superpowers 总星破 330k；Google stitch-skills 与 Cursor plugins 同日上榜，skill 标准之争正式开打</li>
+      <li><strong>12-01</strong>：<strong>Anthropic 格密码论文风波</strong>——Claude 密码分析突破传闻+MIT 论文泄题，官方放出 4 篇格密码论文；CIRG 初评距攻破 ML-KEM 尚远，但「降低对结构化格的长期信心」（HN 710 评论）</li>
+      <li><strong>12-01</strong>：情报聚合 Agent last30days-skill（+763，78k）与 CLI-Anything（+723，68k）同榜——「多源聚合-合成-推送」与「存量软件 Agent 化」成 Agent 落地两大热门形态</li>
+      <li><strong>12-01</strong>：opensre（CI/CD 可靠性 Agent，+320）五连榜，AIOps 从告警分析走向闭环执行；autoclip（+741）证明本地优先 + MCP 是视频工具开源替代的流量密码</li>
+      <li><strong>12-01</strong>：HN 大瓜：Dario《We Must Pace the Frontier 2》与 OpenAI 同周喊话「人类掌控未来」；Rust 清-room NVIDIA 内核驱动 803 分登顶，社区对 NVIDIA 从「忍受」转向「重写」</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
