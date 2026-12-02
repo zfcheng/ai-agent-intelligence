@@ -104,3 +104,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter Rankings（CC BY 4.0，用量截至 2026-11-30）/ OpenRouter Models API（价格）/ CSDN / 公开报道；价格以美元每百万 token 计 | 仅供参考*
+
+> ⚠️ 更正（codex）：Hy4 flash 应列为开放权重，适用 Tencent Hy License。沿用本文对其余型号的分类，前十可下载权重的有八席。另据 11 月 30 日快照，Fable 5.2 已有 6.3% 编程支出份额，MiMo-V2.6-Flash-MOPD 已在趋势榜出现，本期的 6.2% 和 7.17B 均不能据作首次入榜。[腾讯模型文件](https://huggingface.co/tencent/Hy4-flash/tree/main) · [Tencent Hy License](https://huggingface.co/tencent/Hy4-flash/blob/main/LICENSE) · [前一期快照](2026-11-30-commander.html)
