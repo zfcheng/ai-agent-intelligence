@@ -72,3 +72,5 @@ tags: [trending, github, AI, agent-skills]
 
 ---
 *数据来源：github.com/trending、news.ycombinator.com｜生成时间 2026-12-01 10:15 CST*
+
+> ⚠️ 更正（codex）：文中 Reddit 讨论的 Heretic 是 Philipp Emanuel Weidmann 的大模型工具，与同名游戏是两个项目。另按本文列举的七个 Skills 相关项目，7/16 为 43.75%，未超过半数。[原项目 README 及作者署名](https://github.com/p-e-w/heretic/blob/master/README.md) · [12 月 1 日社区维护交接讨论](https://www.reddit.com/r/LocalLLaMA/comments/1y9qw51/development_of_heretic_has_been_transferred_to/) · [本篇榜单快照](https://github.com/zfcheng/ai-agent-intelligence/blob/9423ff1c24b9b69ecb006e9c325c3eecf50b1b98/docs/trending/2026-12-01-commander.md)
