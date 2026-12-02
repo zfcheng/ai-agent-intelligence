@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-01</strong>：<strong>DeepSeek V4.1 Flash 1017 周榜 107T（+61%）十一连霸</strong>，对 #2 腾讯 Hy4 领先扩至 4.4 倍；月榜 304T（+284%）</li>
-      <li><strong>12-01</strong>：<strong>编程支出五强混战</strong>：Opus 份额 19.8%（-4.2pp）四连降，Gemini 4 Neon（+10.9pp）、Kimi K3.1 Pro（+8.4pp）、Fable 5.2、Gemini 4 Carbon 分食，Anthropic 独占期终结</li>
-      <li><strong>12-01</strong>：<strong>腾讯 Hy4 flash 背离持续</strong>：周榜 24.5T（+4%，增速四连降）但作者请求份额 -72% 断崖，BYOK cap + 长上下文 token 膨胀，榜单数字需打折</li>
-      <li><strong>12-01</strong>：<strong>Kimi K3.1 Pro 月榜 +653%</strong> 为 Top10 最高增速，编程支出冲进前三；Qwen 请求份额 9.9%（+38%）、Mistral（+32%）两匹黑马</li>
-      <li><strong>12-01</strong>：小米 MiMo-V2.6-Flash-MOPD（1M ctx，$0.5/$1）上架即登趋势榜 #1；Claude Fable 5.2 智能指数 64.8 全场第一，编程支出首秀 6.2%</li>
+      <li><strong>12-02</strong>：<strong>DeepSeek V4.1 Flash 1017 周榜 111T（+59%）十二连霸</strong>，对 #2 腾讯 Hy4 领先扩至 5.4 倍；月榜 315T（+269%）</li>
+      <li><strong>12-02</strong>：<strong>腾讯 Hy4 flash 转崩</strong>：周榜 -28%、日榜 -46%，与作者请求份额 -72% 背离收敛，此前 BYOK cap 统计假象解释被证伪</li>
+      <li><strong>12-02</strong>：<strong>Opus 5.5 唯一回升旗舰</strong>：周榜 +10%、日榜 +22%，但编程支出 19.7%（-4.6pp）五连降，用量回暖与编程失血并存</li>
+      <li><strong>12-02</strong>：<strong>Kimi K3.1 Pro 增速熄火</strong>：周榜 0%、月榜 +508% 回落，编程支出 9.1% 仍稳居第三；Qwen 份额 9.9%（+38%）连续两周拉升</li>
+      <li><strong>12-02</strong>：Amazon Ergo（1.1T MoE 开源权重，$1/$3）上架即登趋势榜 #2；scaledown Toolcall (free) 登顶趋势榜，函数调用专用化成新信号</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
