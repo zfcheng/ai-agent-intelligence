@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-01</strong>：<strong>Agent Skills 第四天霸榜</strong>：Top16 中 7 个 Skills/框架/规范类，Claude-BugHunter 四连榜登顶（+1,516），superpowers 总星破 330k；Google stitch-skills 与 Cursor plugins 同日上榜，skill 标准之争正式开打</li>
-      <li><strong>12-01</strong>：<strong>Anthropic 格密码论文风波</strong>——Claude 密码分析突破传闻+MIT 论文泄题，官方放出 4 篇格密码论文；CIRG 初评距攻破 ML-KEM 尚远，但「降低对结构化格的长期信心」（HN 710 评论）</li>
-      <li><strong>12-01</strong>：情报聚合 Agent last30days-skill（+763，78k）与 CLI-Anything（+723，68k）同榜——「多源聚合-合成-推送」与「存量软件 Agent 化」成 Agent 落地两大热门形态</li>
-      <li><strong>12-01</strong>：opensre（CI/CD 可靠性 Agent，+320）五连榜，AIOps 从告警分析走向闭环执行；autoclip（+741）证明本地优先 + MCP 是视频工具开源替代的流量密码</li>
-      <li><strong>12-01</strong>：HN 大瓜：Dario《We Must Pace the Frontier 2》与 OpenAI 同周喊话「人类掌控未来」；Rust 清-room NVIDIA 内核驱动 803 分登顶，社区对 NVIDIA 从「忍受」转向「重写」</li>
+      <li><strong>12-02</strong>：<strong>Agent Skills 第五天霸榜</strong>：Top16 中 8 个 Skills 类，Claude-BugHunter 五连榜登顶（+1,587）延伸出知识资产化/方法论化/标准化/合规化四条细分路线；「合规即技能」新品类 app-store-compliance（+571，内置 EU AI Act 等 117 个合规节点）上榜</li>
+      <li><strong>12-02</strong>：<strong>Amazon 发布开源权重模型 Ergo</strong>，主打速度与成本，HN 998 分近登顶——开源模型竞争从能力对标转向成本对标，云厂商「开源引流-推理变现」进入新阶段</li>
+      <li><strong>12-02</strong>：firecrawl（+814，214k）从爬虫升级为「Agent 知识基础设施」并接入 Alexandria 知识库，数据供给层卡位战打响；diagram-design（+897）以 54 种编辑级图表补齐 Agent 交付物质量短板</li>
+      <li><strong>12-02</strong>：opensre（CI/CD 可靠性 Agent，+314）五连榜，AIOps 闭环执行趋势持续确认；Ty 1.0（Astral 极速 Python 类型检查器）发布，Python 工具链 Rust 重写版图再下一城</li>
+      <li><strong>12-02</strong>：HN 热点：Claude 5 分钟 vs GPT 30 分钟 prompt cache 计费对比（335 分）揭示 Agent 长会话成本差一个量级，LLM 网关路由优化一手参考；「Cryptopocalypse」483 分，后量子迁移紧迫性成安全圈主线</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
