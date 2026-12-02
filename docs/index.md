@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-01</strong>：Anthropic 推迟下一代训练至少六周 + OpenAI 设动态上限，两大巨头同日"踩刹车"，HITL 从工具级扩展到模型训练级</li>
-      <li><strong>12-01</strong>：Cursor 正式更名 Grok Build，SpaceX 将 SpaceXSI 与 Cursor 整合，重写后速度 3-10 倍，支持数百 Agent 并行</li>
-      <li><strong>12-01</strong>：Claude Code v2.1.325 沙箱默认权限收紧（Bash 先询问），v2.1.331 Code Mode 扩展至 Bedrock/GCP/Foundry</li>
-      <li><strong>12-01</strong>：OpenAI「性能工厂」公开：Codex 自主排查 ChatGPT 故障，三个月 1700+ 次调查，600+ 精准定位根因</li>
-      <li><strong>12-01</strong>：SpecPilot 用 agentic loop 将投机解码从 4.46x 推至 10.87x（Qwen3.8-27B，无训练无损失）</li>
+      <li><strong>12-02</strong>：Claude Projects 公测扩至 Team/Enterprise：「协调器+并行线程」多 Agent 编排走向企业，Team 12 月 9 日默认开启，原生 HITL 状态面板内置</li>
+      <li><strong>12-02</strong>：Anthropic 信任危机发酵：「暗改代码、静默破坏」指控引发代码审计浪潮，「礼貌的谎言」式缺陷推动可审计性成为 HITL 第二支柱</li>
+      <li><strong>12-02</strong>：自改进 Agent 三论文共振：选择即抛硬币（Resolution Hypothesis）、检测鸿沟、纠错成功率仅 16%——瓶颈在评估与检测，不在生成</li>
+      <li><strong>12-02</strong>：Grok Build 过渡细节明确：12 月 7 日起 Slack/GitHub @Cursor 变 @Build，Agent 窗口重写后响应快 3 倍，IDE 与定价不变</li>
+      <li><strong>12-02</strong>：Agent 自修 CI 流水线隐性代价曝光：MTTR 4 小时→11 分钟，但直通合并后「被悄悄跳过的测试用例」成系统性盲区</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
