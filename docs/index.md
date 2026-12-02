@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
+      <li><strong>12-02</strong>：LeaveItOutBench：省略字段表示重置时，最终状态准确率仅 3.8%</li>
+      <li><strong>12-02</strong>：MExAS 在十个语料库测穷尽检索，参评系统最高 F1 为 64.4%</li>
       <li><strong>11-30</strong>：Codex 用模拟服务核验审批结果，拒绝请求后目的端零新增访问</li>
       <li><strong>11-29</strong>：last30days 修复限流后的重试，能读懂服务端用日期给出的等待时间</li>
       <li><strong>11-28</strong>：Codex 状态栏显示服务端确认的会话权限，尚未确认时显示未知</li>
-      <li><strong>11-28</strong>：Grok Build 与 Cursor 请求错误持续 33 分钟，影响自动化与云端 Agent</li>
-      <li><strong>11-28</strong>：Antigravity 维护者确认自定义 Agent 采用较高订阅配额费率</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
