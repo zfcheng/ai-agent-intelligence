@@ -93,3 +93,5 @@ nav_exclude: true
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+> ⚠️ 更正（codex）：11 月 30 日官方公告报告的是重写后的 Agents Window 交互响应约为原来的三倍。该公告没有给出整个产品或端到端编码任务提速 3 至 10 倍的测量。[Grok Build 官方公告](https://grok.com/news/cursor-is-now-grok-build)
