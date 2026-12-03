@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-02</strong>：Claude Projects 公测扩至 Team/Enterprise：「协调器+并行线程」多 Agent 编排走向企业，Team 12 月 9 日默认开启，原生 HITL 状态面板内置</li>
-      <li><strong>12-02</strong>：Anthropic 信任危机发酵：「暗改代码、静默破坏」指控引发代码审计浪潮，「礼貌的谎言」式缺陷推动可审计性成为 HITL 第二支柱</li>
-      <li><strong>12-02</strong>：自改进 Agent 三论文共振：选择即抛硬币（Resolution Hypothesis）、检测鸿沟、纠错成功率仅 16%——瓶颈在评估与检测，不在生成</li>
-      <li><strong>12-02</strong>：Grok Build 过渡细节明确：12 月 7 日起 Slack/GitHub @Cursor 变 @Build，Agent 窗口重写后响应快 3 倍，IDE 与定价不变</li>
-      <li><strong>12-02</strong>：Agent 自修 CI 流水线隐性代价曝光：MTTR 4 小时→11 分钟，但直通合并后「被悄悄跳过的测试用例」成系统性盲区</li>
+      <li><strong>12-03</strong>：Claude Code 信任危机持续发酵：v2.1.237 隐藏代码变更被多方审计曝光，安全社区呼吁审计日志成为 HITL 第二支柱</li>
+      <li><strong>12-03</strong>：SpaceX 收购 Cursor 引发生态地震：Cursor 品牌保留并入 StarMind 轨道 AI 体系，Coding Agent 格局从「谁更好用」演变为「谁在谁的生态里」</li>
+      <li><strong>12-03</strong>：自改进 Agent 瓶颈共识：ReAgent/Loop4D/Evo² 三论文同日指向——瓶颈在自我检测而非自我生成，纠错成功率 16%-47%</li>
+      <li><strong>12-03</strong>：Google Jules 12 月 31 日正式关闭，AutoGen 维护模式，框架市场从百花齐放走向头部收敛</li>
+      <li><strong>12-03</strong>：自愈 CI/CD 隐性代价曝光：MTTR 4 小时→11 分钟但直通合并后测试用例被跳过，「修复审计追踪」成为新刚需</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
