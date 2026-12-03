@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-02</strong>：<strong>DeepSeek V4.1 Flash 1017 周榜 111T（+59%）十二连霸</strong>，对 #2 腾讯 Hy4 领先扩至 5.4 倍；月榜 315T（+269%）</li>
-      <li><strong>12-02</strong>：<strong>腾讯 Hy4 flash 转崩</strong>：周榜 -28%、日榜 -46%，与作者请求份额 -72% 背离收敛，此前 BYOK cap 统计假象解释被证伪</li>
-      <li><strong>12-02</strong>：<strong>Opus 5.5 唯一回升旗舰</strong>：周榜 +10%、日榜 +22%，但编程支出 19.7%（-4.6pp）五连降，用量回暖与编程失血并存</li>
-      <li><strong>12-02</strong>：<strong>Kimi K3.1 Pro 增速熄火</strong>：周榜 0%、月榜 +508% 回落，编程支出 9.1% 仍稳居第三；Qwen 份额 9.9%（+38%）连续两周拉升</li>
-      <li><strong>12-02</strong>：Amazon Ergo（1.1T MoE 开源权重，$1/$3）上架即登趋势榜 #2；scaledown Toolcall (free) 登顶趋势榜，函数调用专用化成新信号</li>
+      <li><strong>12-03</strong>：<strong>Gemini 4 Neon 三线齐升</strong>：周榜 +261% 空降 Top10、编程支出 12.0%（+12.0pp）跃居编程榜 #2、AA 智能指数 62.0 全场第二，直逼 Opus 腹地</li>
+      <li><strong>12-03</strong>：<strong>DeepSeek 1017 十三连霸但增速见顶</strong>：周榜 110T（+49%）对 #2 领先扩至 5.9 倍，日榜 -22% 为近期最大单日回撤</li>
+      <li><strong>12-03</strong>：<strong>腾讯 Hy4 flash 加速崩塌</strong>：周榜 -42%（跌幅较昨日扩大），与作者请求份额 -72% 完全同向，按斜率两周内或跌出 Top5</li>
+      <li><strong>12-03</strong>：<strong>Opus 5.5 编程份额六连降至 19.6%</strong>（-5.0pp），用量 +13% 与编程失血剪刀差扩大；Neon/Kimi/DeepSeek/Fable 五强围攻</li>
+      <li><strong>12-03</strong>：<strong>Amazon Ergo 趋势榜一日 14 倍登顶</strong>（395B）；GLM 5.4 上架即 129B，Mistral batch 三款齐现 &gt;999%，batch 专用化成新战场</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
