@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-02</strong>：<strong>Agent Skills 第五天霸榜</strong>：Top16 中 8 个 Skills 类，Claude-BugHunter 五连榜登顶（+1,587）延伸出知识资产化/方法论化/标准化/合规化四条细分路线；「合规即技能」新品类 app-store-compliance（+571，内置 EU AI Act 等 117 个合规节点）上榜</li>
-      <li><strong>12-02</strong>：<strong>Amazon 发布开源权重模型 Ergo</strong>，主打速度与成本，HN 998 分近登顶——开源模型竞争从能力对标转向成本对标，云厂商「开源引流-推理变现」进入新阶段</li>
-      <li><strong>12-02</strong>：firecrawl（+814，214k）从爬虫升级为「Agent 知识基础设施」并接入 Alexandria 知识库，数据供给层卡位战打响；diagram-design（+897）以 54 种编辑级图表补齐 Agent 交付物质量短板</li>
-      <li><strong>12-02</strong>：opensre（CI/CD 可靠性 Agent，+314）五连榜，AIOps 闭环执行趋势持续确认；Ty 1.0（Astral 极速 Python 类型检查器）发布，Python 工具链 Rust 重写版图再下一城</li>
-      <li><strong>12-02</strong>：HN 热点：Claude 5 分钟 vs GPT 30 分钟 prompt cache 计费对比（335 分）揭示 Agent 长会话成本差一个量级，LLM 网关路由优化一手参考；「Cryptopocalypse」483 分，后量子迁移紧迫性成安全圈主线</li>
+      <li><strong>12-03</strong>：<strong>NSA 官宣立即全面转向后量子密码</strong>（HN 1639 分/874 评），OpenSSH、WireGuard v2 同日跟进 PQC——密码基础设施十年一遇换代，安全合规侧需排期</li>
+      <li><strong>12-03</strong>：<strong>Claude-BugHunter 六连榜登顶</strong>（+1,595，33.2k 星），85 个 skill + 681 个真实漏洞模式把红队方法论灌进 Claude Code，攻防双方共用同一武器库</li>
+      <li><strong>12-03</strong>：<strong>Nvidia × SpaceX 发布 Kyber Galaxy 轨道 AI 数据中心</strong>，太空版 Vera Rubin NVL72 体积重量 1/3，2027 年随 StarMind 卫星发射；HN 959 评激辩散热/辐射/成本（BCG 估 3 倍）</li>
+      <li><strong>12-03</strong>：<strong>Dwarkesh 开炮：Anthropic/OpenAI 应公开内部模型</strong>（HN 544 分），提「90 天公开部署」主张，引泄露信称 Claude 约 1/3 用量已是 Anthropic 自用——实验室治理争议升温</li>
+      <li><strong>12-03</strong>：<strong>Agent 技能生态持续霸榜</strong>：Top10 中 6 个为 Skills/基础设施（superpowers +973、firecrawl +839、last30days +693、CLI-Anything +577 等）；autoclip（+790）本地优先 AI 剪辑成黑马，Truss「为 Agent 设计的编程语言」上 HN</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
