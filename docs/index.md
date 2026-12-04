@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-03</strong>：<strong>Gemini 4 Neon 三线齐升</strong>：周榜 +261% 空降 Top10、编程支出 12.0%（+12.0pp）跃居编程榜 #2、AA 智能指数 62.0 全场第二，直逼 Opus 腹地</li>
-      <li><strong>12-03</strong>：<strong>DeepSeek 1017 十三连霸但增速见顶</strong>：周榜 110T（+49%）对 #2 领先扩至 5.9 倍，日榜 -22% 为近期最大单日回撤</li>
-      <li><strong>12-03</strong>：<strong>腾讯 Hy4 flash 加速崩塌</strong>：周榜 -42%（跌幅较昨日扩大），与作者请求份额 -72% 完全同向，按斜率两周内或跌出 Top5</li>
-      <li><strong>12-03</strong>：<strong>Opus 5.5 编程份额六连降至 19.6%</strong>（-5.0pp），用量 +13% 与编程失血剪刀差扩大；Neon/Kimi/DeepSeek/Fable 五强围攻</li>
-      <li><strong>12-03</strong>：<strong>Amazon Ergo 趋势榜一日 14 倍登顶</strong>（395B）；GLM 5.4 上架即 129B，Mistral batch 三款齐现 &gt;999%，batch 专用化成新战场</li>
+      <li><strong>12-04</strong>：<strong>Gemini 4 Neon 二连暴涨</strong>：周榜 +197% 升至 #8、编程支出 12.4%（+12.4pp）稳居 #2、AA 智能指数 62.0 并列全场第二，本周唯一量价齐升的闭源模型</li>
+      <li><strong>12-04</strong>：<strong>DeepSeek 1017 领先扩至 6.9 倍</strong>：周榜 111T（+44%）、月榜 +212%、作者请求份额 29.5%，$0.02 输入定价约为 Opus 的 1/200</li>
+      <li><strong>12-04</strong>：<strong>腾讯 Hy4 flash 崩塌加速</strong>：周榜 -55%（跌幅较昨日扩大），作者请求份额 -72%，按斜率两周内或跌出 Top5</li>
+      <li><strong>12-04</strong>：<strong>Opus 5.5 编程份额七连降至 19.7%</strong>（-5.2pp），用量 +22% 与份额失血剪刀差扩大；Neon/Kimi/DeepSeek/Fable 五强围攻编程市场</li>
+      <li><strong>12-04</strong>：<strong>Amazon Ergo 趋势榜 866B 登顶</strong>（一日翻倍）；GLM 5.4 上架即 356B、MiniMax M4 上架；Mistral/OpenAI/Anthropic batch 变体齐现 &gt;999%，批处理成新战场</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
