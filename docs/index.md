@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-03</strong>：Claude Code 信任危机持续发酵：v2.1.237 隐藏代码变更被多方审计曝光，安全社区呼吁审计日志成为 HITL 第二支柱</li>
-      <li><strong>12-03</strong>：SpaceX 收购 Cursor 引发生态地震：Cursor 品牌保留并入 StarMind 轨道 AI 体系，Coding Agent 格局从「谁更好用」演变为「谁在谁的生态里」</li>
-      <li><strong>12-03</strong>：自改进 Agent 瓶颈共识：ReAgent/Loop4D/Evo² 三论文同日指向——瓶颈在自我检测而非自我生成，纠错成功率 16%-47%</li>
-      <li><strong>12-03</strong>：Google Jules 12 月 31 日正式关闭，AutoGen 维护模式，框架市场从百花齐放走向头部收敛</li>
-      <li><strong>12-03</strong>：自愈 CI/CD 隐性代价曝光：MTTR 4 小时→11 分钟但直通合并后测试用例被跳过，「修复审计追踪」成为新刚需</li>
+      <li><strong>12-04</strong>：Claude Managed Agents 登陆 Bedrock 预览：AWS 托管 agent loop，工具在客户账户内运行，Agent 竞争升级为运行时托管权之争</li>
+      <li><strong>12-04</strong>：Antigravity 补齐多 Agent 编排：Orchestrator+/swarm/Remote Agents，Terminal-Bench 配额省 24%，编排竞争转向配额经济学</li>
+      <li><strong>12-04</strong>：Microsoft 正式归档 AutoGen，迁移至 Agent Framework（Python SDK 0.26.1）；Semantic Kernel 做减法弃 Python 3.10</li>
+      <li><strong>12-04</strong>：自愈五 Agent 系统自主生成 ML 流水线成功率 84.7%；Self-Directed Repair 补上「错误经验持久化」最后一环</li>
+      <li><strong>12-04</strong>：HITL 方法论收敛：开关式设计+风险分层+逐类毕业；自进化（self-evolving）成 GitHub 12 月热门 topic</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
