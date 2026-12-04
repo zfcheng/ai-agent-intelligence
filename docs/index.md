@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-03</strong>：<strong>NSA 官宣立即全面转向后量子密码</strong>（HN 1639 分/874 评），OpenSSH、WireGuard v2 同日跟进 PQC——密码基础设施十年一遇换代，安全合规侧需排期</li>
-      <li><strong>12-03</strong>：<strong>Claude-BugHunter 六连榜登顶</strong>（+1,595，33.2k 星），85 个 skill + 681 个真实漏洞模式把红队方法论灌进 Claude Code，攻防双方共用同一武器库</li>
-      <li><strong>12-03</strong>：<strong>Nvidia × SpaceX 发布 Kyber Galaxy 轨道 AI 数据中心</strong>，太空版 Vera Rubin NVL72 体积重量 1/3，2027 年随 StarMind 卫星发射；HN 959 评激辩散热/辐射/成本（BCG 估 3 倍）</li>
-      <li><strong>12-03</strong>：<strong>Dwarkesh 开炮：Anthropic/OpenAI 应公开内部模型</strong>（HN 544 分），提「90 天公开部署」主张，引泄露信称 Claude 约 1/3 用量已是 Anthropic 自用——实验室治理争议升温</li>
-      <li><strong>12-03</strong>：<strong>Agent 技能生态持续霸榜</strong>：Top10 中 6 个为 Skills/基础设施（superpowers +973、firecrawl +839、last30days +693、CLI-Anything +577 等）；autoclip（+790）本地优先 AI 剪辑成黑马，Truss「为 Agent 设计的编程语言」上 HN</li>
+      <li><strong>12-04</strong>：<strong>Google 官方下场建 Agent Skills 库</strong>（stitch-skills，+490），Skill 生态获巨头背书；Top10 中 5 个为 Skills/Agent 相关，能力分发层正标准化</li>
+      <li><strong>12-04</strong>：<strong>Cloudflare 宣布 2027 全面后量子化</strong>（HN 764 分/408 评），接续 NSA 转向 PQC 节奏，内部网关/TLS 体系兼容性评估宜早不宜迟</li>
+      <li><strong>12-04</strong>：<strong>Prelude 9B 欧洲开源模型发布</strong>（HN 815 分），主权 AI + 开源权重；MiniMax-M4 原生多模态 MoE 开源同日刷屏，open-weight 阵营持续扩容</li>
+      <li><strong>12-04</strong>：<strong>Raschka 量化开源模型与闭源差距</strong>（HN 522 分/436 评），open-weight 落后程度引发社区大辩论</li>
+      <li><strong>12-04</strong>：<strong>opensre（+365）开源 CI/CD 可靠性 Agent</strong>，与告警 RCA 场景高度同构，Agent 编排方式值得拆解；autoclip 本地优先 AI 剪辑延续黑马势头</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
