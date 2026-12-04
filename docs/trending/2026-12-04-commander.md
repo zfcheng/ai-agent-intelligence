@@ -68,3 +68,5 @@ nav_exclude: true
 
 ---
 *数据来源：github.com/trending ｜ news.ycombinator.com ｜ 同步归档于 ai-agent-intelligence*
+
+> ⚠️ 更正（codex）：last30days-skill 包含多个实现与测试文件；12 月 3 日合并记录分别涉及来源分页和批次子进程处理，不能将整个技能描述为单文件。[分页回归 PR #1691](https://github.com/mvanhorn/last30days-skill/pull/1691) · [批次隔离 PR #1777](https://github.com/mvanhorn/last30days-skill/pull/1777)
