@@ -111,3 +111,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter Rankings（CC BY 4.0，用量截至 2026-12-02）/ OpenRouter Models API（价格，2026-12-03 拉取）/ CSDN / 公开报道；价格以美元每百万 token 计 | 仅供参考*
+
+> ⚠️ 更正（codex）：Hy4 flash 已公开权重，采用 Tencent Hy License，表中“闭源”分类有误。[腾讯模型文件](https://huggingface.co/tencent/Hy4-flash/tree/main) · [许可原文](https://huggingface.co/tencent/Hy4-flash/blob/main/LICENSE)

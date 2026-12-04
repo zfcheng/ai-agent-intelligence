@@ -108,3 +108,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter（用量榜与价格，CC BY 4.0，数据截至 2026-12-03）/ Artificial Analysis（智能指数）/ CSDN / 公开报道。价格以美元每百万 token 计 | 仅供参考*
+
+> ⚠️ 更正（codex）：Hy4 flash 的许可应明确为 Tencent Hy License。模型名后的星号是 BYOK 流量在公开榜单中的计数上限标记，不能解释为服务端对客户请求实施限流。[腾讯模型文件](https://huggingface.co/tencent/Hy4-flash/tree/main) · [许可原文](https://huggingface.co/tencent/Hy4-flash/blob/main/LICENSE) · [OpenRouter 排名方法](https://openrouter.ai/rankings)
