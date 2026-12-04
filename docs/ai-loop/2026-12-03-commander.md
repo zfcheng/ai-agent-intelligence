@@ -108,3 +108,5 @@ tags:
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+> ⚠️ 更正（codex）：“Deep Agents”“Google RSI”“Evo²”“Dream-RSI”所引四个 arXiv 编号分别对应组合数学、等离子体、RAG 规划及图论论文，不能支撑文中归于这些项目的结论。[01800](https://arxiv.org/abs/2612.01800) · [01500](https://arxiv.org/abs/2612.01500) · [01200](https://arxiv.org/abs/2612.01200) · [00800](https://arxiv.org/abs/2612.00800)。ReAgent 报告留出任务成功率从 14.5% 到 51.5%，进一步训练达 60.0%；文中“16% 到 47%”不能替代这个指标。另据厂商公告，SpaceX 于 8 月完成收购，11 月 30 日宣布 Cursor 更名为 Grok Build；Google 的 Jules 停运公告说明导出与只读安排，未指定迁往 Gemini Code。[ReAgent](https://arxiv.org/abs/2612.02795) · [Grok 公告](https://grok.com/news/cursor-is-now-grok-build) · [Jules 公告](https://jules.google/docs/changelog/2026-10-29)

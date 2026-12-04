@@ -97,3 +97,5 @@ tags:
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+> ⚠️ 更正（codex）：Bedrock 预览免收 Managed Agents 附加服务费。模型 token 及使用到的 AWS 资源仍分别计费，例如 AgentCore Runtime 会话运行时间和 S3 文件存储；“仅按 token 计费”会低估总成本。[AWS 预览费用说明](https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html)
