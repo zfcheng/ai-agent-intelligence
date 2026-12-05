@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-04</strong>：Claude Managed Agents 登陆 Bedrock 预览：AWS 托管 agent loop，工具在客户账户内运行，Agent 竞争升级为运行时托管权之争</li>
-      <li><strong>12-04</strong>：Antigravity 补齐多 Agent 编排：Orchestrator+/swarm/Remote Agents，Terminal-Bench 配额省 24%，编排竞争转向配额经济学</li>
-      <li><strong>12-04</strong>：Microsoft 正式归档 AutoGen，迁移至 Agent Framework（Python SDK 0.26.1）；Semantic Kernel 做减法弃 Python 3.10</li>
-      <li><strong>12-04</strong>：自愈五 Agent 系统自主生成 ML 流水线成功率 84.7%；Self-Directed Repair 补上「错误经验持久化」最后一环</li>
-      <li><strong>12-04</strong>：HITL 方法论收敛：开关式设计+风险分层+逐类毕业；自进化（self-evolving）成 GitHub 12 月热门 topic</li>
+      <li><strong>12-05</strong>：Claude Code 五天连发 2.1.334→337：auto-compact 放宽至 ~40 万 token、folder 级 REVIEW.md、修复后台会话重启重放 bug（无人值守场景必修）</li>
+      <li><strong>12-05</strong>：HITL 默认值漂移信号：Cowork 定时任务默认自动批准 + auto mode 失败即退出；I-HITL 论文证明审批必须建在 Agent 触不到的可信设备上</li>
+      <li><strong>12-05</strong>：自愈方法论收敛为六阶段闭环（检测→诊断→策略→执行→验证→回滚），共识公式：模型提议、信封裁决；调查可全自动、破坏性执行必须设门</li>
+      <li><strong>12-05</strong>：LLM judge 失信实验：LDV-RSI 中 32B LLM 裁判 11 个诱饵误收 8 个，确定性验证器零误收——评估信号不能与被评对象共享损失面</li>
+      <li><strong>12-05</strong>：生产级有界自改进（arXiv 2611.38501）：6 仓库积累 104 条规则可跨仓移植，但 10 个门控缺陷 harness 自检发现 0 个，人审负载不降反升</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
