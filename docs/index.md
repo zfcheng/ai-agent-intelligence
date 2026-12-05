@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-04</strong>：<strong>Gemini 4 Neon 二连暴涨</strong>：周榜 +197% 升至 #8、编程支出 12.4%（+12.4pp）稳居 #2、AA 智能指数 62.0 并列全场第二，本周唯一量价齐升的闭源模型</li>
-      <li><strong>12-04</strong>：<strong>DeepSeek 1017 领先扩至 6.9 倍</strong>：周榜 111T（+44%）、月榜 +212%、作者请求份额 29.5%，$0.02 输入定价约为 Opus 的 1/200</li>
-      <li><strong>12-04</strong>：<strong>腾讯 Hy4 flash 崩塌加速</strong>：周榜 -55%（跌幅较昨日扩大），作者请求份额 -72%，按斜率两周内或跌出 Top5</li>
-      <li><strong>12-04</strong>：<strong>Opus 5.5 编程份额七连降至 19.7%</strong>（-5.2pp），用量 +22% 与份额失血剪刀差扩大；Neon/Kimi/DeepSeek/Fable 五强围攻编程市场</li>
-      <li><strong>12-04</strong>：<strong>Amazon Ergo 趋势榜 866B 登顶</strong>（一日翻倍）；GLM 5.4 上架即 356B、MiniMax M4 上架；Mistral/OpenAI/Anthropic batch 变体齐现 &gt;999%，批处理成新战场</li>
+      <li><strong>12-05</strong>：<strong>腾讯 Hy4 flash 崩塌三连加剧</strong>：周榜 -65%（-42%→-55%→-65% 跌幅逐日扩大），作者请求份额 -72%，按斜率两周内或跌出 Top5</li>
+      <li><strong>12-05</strong>：<strong>Amazon Ergo 首周 1.47T 登顶趋势榜</strong>：$1/$3 + 开源权重，首周即逼近用量榜 #10 体量，云厂商首次以开放权重切入第三方推理市场</li>
+      <li><strong>12-05</strong>：<strong>Gemini 4 Neon 三连暴涨 +158%</strong>：编程支出 12.4% 稳居 #2，与 Opus 5.5 编程份额差距（7.1pp）首次收窄，量价齐升进入第三天</li>
+      <li><strong>12-05</strong>：<strong>DeepSeek 1017 领先扩至 7.8 倍</strong>：周榜 107T（+29%）、月榜 324T（+185%）、作者请求份额 29.5%，每 3.4 个请求就有 1 个走 DeepSeek</li>
+      <li><strong>12-05</strong>：<strong>typesafe Jev 以 5.78 亿请求领跑轻推理赛道</strong>：10K 上下文请求榜超越 gpt-6-luna 与 DS 1017，日榜 +44%；batch 变体（Mistral/OpenAI/Anthropic）周环比齐 >999%</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
