@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-04</strong>：<strong>Google 官方下场建 Agent Skills 库</strong>（stitch-skills，+490），Skill 生态获巨头背书；Top10 中 5 个为 Skills/Agent 相关，能力分发层正标准化</li>
-      <li><strong>12-04</strong>：<strong>Cloudflare 宣布 2027 全面后量子化</strong>（HN 764 分/408 评），接续 NSA 转向 PQC 节奏，内部网关/TLS 体系兼容性评估宜早不宜迟</li>
-      <li><strong>12-04</strong>：<strong>Prelude 9B 欧洲开源模型发布</strong>（HN 815 分），主权 AI + 开源权重；MiniMax-M4 原生多模态 MoE 开源同日刷屏，open-weight 阵营持续扩容</li>
-      <li><strong>12-04</strong>：<strong>Raschka 量化开源模型与闭源差距</strong>（HN 522 分/436 评），open-weight 落后程度引发社区大辩论</li>
-      <li><strong>12-04</strong>：<strong>opensre（+365）开源 CI/CD 可靠性 Agent</strong>，与告警 RCA 场景高度同构，Agent 编排方式值得拆解；autoclip 本地优先 AI 剪辑延续黑马势头</li>
+      <li><strong>12-05</strong>：<strong>Agent 能力分发全面标准化</strong>：mattpocock/skills（+694 登顶）、cursor/plugins 官方规范（+279）、openui 生成式 UI 开放标准同日上榜，Skills 成为新的能力封装与分发单位</li>
+      <li><strong>12-05</strong>：<strong>Agent 技术栈分层成型</strong>：工具层 chrome-devtools-mcp（Google 官方 MCP，+158）、安全层 Infisical 密钥管理扩展至 AI Agents、垂直层 TradingAgents 多 Agent 金融（125k⭐）</li>
+      <li><strong>12-05</strong>：<strong>OpenAI 发布数学预印本</strong>：Khovanov 同调探测到 exotic four-spheres，光滑庞加莱猜想或被证伪；Clay 研究所同日更新千年奖问题，AI 辅助数学成里程碑级事件</li>
+      <li><strong>12-05</strong>：<strong>吴恩达团队 openworker 发布即热</strong>（+297），Agent 基础设施持续吸金；中文区 CowAgent（48.2k⭐）、JeecgBoot AI 低代码持续霸榜</li>
+      <li><strong>12-05</strong>：<strong>英伟达延迟提交 10-Q</strong>：内控重大缺陷 + 黄仁勋调查事件，一夜蒸发 2800 亿美元，AI 算力供应链治理风险浮出水面</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
