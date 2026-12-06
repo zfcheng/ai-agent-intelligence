@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-05</strong>：<strong>Agent 能力分发全面标准化</strong>：mattpocock/skills（+694 登顶）、cursor/plugins 官方规范（+279）、openui 生成式 UI 开放标准同日上榜，Skills 成为新的能力封装与分发单位</li>
-      <li><strong>12-05</strong>：<strong>Agent 技术栈分层成型</strong>：工具层 chrome-devtools-mcp（Google 官方 MCP，+158）、安全层 Infisical 密钥管理扩展至 AI Agents、垂直层 TradingAgents 多 Agent 金融（125k⭐）</li>
-      <li><strong>12-05</strong>：<strong>OpenAI 发布数学预印本</strong>：Khovanov 同调探测到 exotic four-spheres，光滑庞加莱猜想或被证伪；Clay 研究所同日更新千年奖问题，AI 辅助数学成里程碑级事件</li>
-      <li><strong>12-05</strong>：<strong>吴恩达团队 openworker 发布即热</strong>（+297），Agent 基础设施持续吸金；中文区 CowAgent（48.2k⭐）、JeecgBoot AI 低代码持续霸榜</li>
-      <li><strong>12-05</strong>：<strong>英伟达延迟提交 10-Q</strong>：内控重大缺陷 + 黄仁勋调查事件，一夜蒸发 2800 亿美元，AI 算力供应链治理风险浮出水面</li>
+      <li><strong>12-06</strong>：<strong>Anthropic 与 OpenAI 发联合声明谈密码学进展</strong>（HN 919 分/665 评论），同日 OpenSSH 默认密钥切换 ECDSA NISTP384，密钥与信任成为全社区焦点</li>
+      <li><strong>12-06</strong>：<strong>生成式 UI 开始协议化</strong>：thesysdev/openui 开放标准单日 +964，UI 生成层可能复制 MCP「标准赢家通吃」路径；mattpocock/skills（340k⭐）持续验证 Skills 即能力分发单位</li>
+      <li><strong>12-06</strong>：<strong>安全层为 Agent 重构</strong>：Infisical（+499）正式支持 AI Agents 的密钥/证书/权限管理，Agent 专属安全基建成新战场</li>
+      <li><strong>12-06</strong>：<strong>端侧推理三强同榜</strong>：Strata（+804，消费级硬件跑大模型）、omlx（Apple Silicon 推理服务器）、unsloth 训推一体，本地 AI 门槛再降</li>
+      <li><strong>12-06</strong>：<strong>Mistral 发布 Vibe 进军 Coding Agent</strong>，主打超大代码库场景；LessWrong 长文批评 Anthropic 背离安全承诺（HN 285 分），头部实验室争议升温</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
