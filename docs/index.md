@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-05</strong>：Claude Code 五天连发 2.1.334→337：auto-compact 放宽至 ~40 万 token、folder 级 REVIEW.md、修复后台会话重启重放 bug（无人值守场景必修）</li>
-      <li><strong>12-05</strong>：HITL 默认值漂移信号：Cowork 定时任务默认自动批准 + auto mode 失败即退出；I-HITL 论文证明审批必须建在 Agent 触不到的可信设备上</li>
-      <li><strong>12-05</strong>：自愈方法论收敛为六阶段闭环（检测→诊断→策略→执行→验证→回滚），共识公式：模型提议、信封裁决；调查可全自动、破坏性执行必须设门</li>
-      <li><strong>12-05</strong>：LLM judge 失信实验：LDV-RSI 中 32B LLM 裁判 11 个诱饵误收 8 个，确定性验证器零误收——评估信号不能与被评对象共享损失面</li>
-      <li><strong>12-05</strong>：生产级有界自改进（arXiv 2611.38501）：6 仓库积累 104 条规则可跨仓移植，但 10 个门控缺陷 harness 自检发现 0 个，人审负载不降反升</li>
+      <li><strong>12-06</strong>：Cursor 正式更名 Grok Build（xAI 收编），OpenAI 恢复 GPT-6 系列供应；Cognition 估值 780 亿美元——Coding Agent 进入品牌整合与模型供应权竞争时代</li>
+      <li><strong>12-06</strong>：Codex Cloud 升级原生浏览器/桌面操作：Agent 可亲自操作 UI 查漏洞、验证效果，think→act→observe 闭环的"观察"端被 Agent 化</li>
+      <li><strong>12-06</strong>：ReAgent 闭环自愈（arXiv 2612.02795）：检测→修正→QLoRA 重训→门控部署，幻觉对话 95%→10%，预注册门控自主拒绝无增益 adapter</li>
+      <li><strong>12-06</strong>：Stripe Agent Wallet 落地支付类 HITL：Agent 发起购买需人工审批后才下发凭证，全程不接触卡号；多通道通知+超时升级成标准形态</li>
+      <li><strong>12-06</strong>：信通院 12/10 定稿《SRE Agent 故障自愈能力要求》标准；GitHub 年度榜单易主，焦点转向 Coding Agent 与 Agent Skill 生态（ECC 31.5 万 star 登顶）</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
