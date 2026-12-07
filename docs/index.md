@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-06</strong>：<strong>腾讯 Hy4 flash 三连跌崩出 Top3</strong>：周榜 -61%（-42%→-65%→-61%），被 GLM 5.3 Flash 反超，作者请求份额 -72% 垫底，1-2 周内或跌出 Top5</li>
-      <li><strong>12-06</strong>：<strong>编程支出多极化确认</strong>：Opus 5.5 编程份额 19.4% 连续三周下滑（-5.8pp），Gemini 4 Neon（12.2%）、Kimi K3.1 Pro（10.2%）、DS 1017（6.2%）多强围攻，Anthropic 独大时代结束</li>
-      <li><strong>12-06</strong>：<strong>Qwen4 35B A3B 上架即爆</strong>：1M 上下文 + $0.06/$0.36 极低价，首周 180B 入趋势榜，Qwen 作者请求份额 +38% 跃升全场第四</li>
-      <li><strong>12-06</strong>：<strong>batch 变体集体 >999%</strong>：Opus 4.6 / GPT-6 Sol / GPT-5.6 Luna Pro / Muse Glimmer 30B 的 batch 版周环比齐破 999%，半价离线推理正成吞吐型负载默认选择</li>
-      <li><strong>12-06</strong>：<strong>Opus 5.5 周榜 +34% 逆势回弹</strong>：闭源阵营用量之王叠加 Claude Code 居 App 榜第一（1.72T），模型+Agent 飞轮对冲编程份额流失</li>
+      <li><strong>12-07</strong>：<strong>Opus 5.5 加速回弹 +40%</strong>：周榜 9.21T 升 #5、日榜再 +12%，双线领涨闭源；编程支出 19.7% 居首但连续四周下滑，用量回弹与份额流失并存</li>
+      <li><strong>12-07</strong>：<strong>OpenAI 份额 +25% 强势放量</strong>：GPT-6.2 Astra/Sol 上架即进 AA 智能榜（62.0/57.0），编程支出首周合计 5.5%，正式加入编程牌桌</li>
+      <li><strong>12-07</strong>：<strong>Qwen 份额 -53% 过山车</strong>：昨日 +38% 被证伪为窗口轮转，Qwen4 35B A3B 上架红利快速消退，超低价爆款难转化为稳定份额</li>
+      <li><strong>12-07</strong>：<strong>DeepSeek Harness 上架即爆</strong>：409B tokens 居 App 榜 #5，官方入口补齐 DS 1017「量价入口」三要素，模型厂商垂直整合成新维度</li>
+      <li><strong>12-07</strong>：<strong>Amazon Ergo 三连冠 2.11T</strong>：$1/$3 + 1M 上下文 + 开放权重持续放量，中端最强新变量，进入用量 Top10 倒计时</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
