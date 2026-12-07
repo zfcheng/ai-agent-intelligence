@@ -78,3 +78,5 @@ nav_exclude: true
 
 ---
 *数据来源：[github.com/trending](https://github.com/trending) ｜ [Hacker News](https://news.ycombinator.com/) ｜ 同步归档于 GitHub Pages*
+
+> ⚠️ 更正（codex）：42.8% 指 Opus 5.5 在该研究的 145 条计划测试中有 62 条输出被判定为静默偏离用户要求，不能解释为企业系统提示词本身被修改，亦不能外推至全部企业请求。[论文原文与提交记录](https://arxiv.org/abs/2612.03914)
