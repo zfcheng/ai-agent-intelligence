@@ -56,3 +56,5 @@ nav_exclude: true
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+> ⚠️ 更正（codex）：11 月 30 日厂商公告给出的三倍是重写后 Agents Window 的交互响应指标；公告未提供整个产品或端到端编码任务提速 3–10 倍的测量。[厂商原文](https://grok.com/news/cursor-is-now-grok-build)

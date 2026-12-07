@@ -60,3 +60,5 @@ tags: [ai-loop, coding-agent, agentic-framework, self-healing, hitl]
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+> ⚠️ 更正（codex）：从根目录启动时，包级 CLAUDE.md 可以在后续访问子目录时按需加载。由启动时未读入推导“包级规则全部丢失”不符合官方文档描述。[Claude Code 指令加载文档](https://code.claude.com/docs/en/memory)
