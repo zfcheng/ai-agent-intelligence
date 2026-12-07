@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>12-04</strong>：多 Agent 交接实验中，合并时重读需求的收益未在新任务集复现</li>
-      <li><strong>12-04</strong>：评审模型看见候选答案后，对题目可判定性的打分会受答案对错影响</li>
-      <li><strong>12-04</strong>：last30days 保留分页失败前的有效条目，并标出缺失页</li>
-      <li><strong>12-02</strong>：LeaveItOutBench：省略字段表示重置时，最终状态准确率仅 3.8%</li>
-      <li><strong>12-02</strong>：MExAS 在十个语料库测穷尽检索，参评系统最高 F1 为 64.4%</li>
+      <li><strong>12-07</strong>：Codex 恢复中断会话时保留客户端轮次 ID，可对照原请求核查执行记录</li>
+      <li><strong>12-07</strong>：Claude Code 修复原会话仍打开时派生会话重复运行定时任务的问题</li>
+      <li><strong>12-07</strong>：交接笔记把八个已合并 PR 列为待办，技能现提示接手者核查现状</li>
+      <li><strong>12-07</strong>：OpenUI 将若干工具输入错误标为 400，避免误报服务器故障</li>
+      <li><strong>12-07</strong>：本地模型作者披露私有任务测试，HN 讨论量化部署对结果的影响</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
@@ -165,7 +165,7 @@ nav_order: 1
     <ul class="card-highlights">
       <li><strong>12-07</strong>：Nora 2 发布：经 Claude Agent SDK / Codex app server / ACP 原生驱动多 Agent，审批变结构化对话框——Loop 的「审批」环节被独立产品化</li>
       <li><strong>12-07</strong>：谷歌连发 SIM + GUARD 两篇 RSI：冻结权重只改 Harness 的自改进路线成型，「记得住经验、不退化」成为新焦点</li>
-      <li><strong>12-07</strong>：实测三大 Coding Agent 指令加载分裂：Claude Code 会读 git 仓库外的上级 CLAUDE.md，monorepo 包级规则在根目录启动时全部丢失</li>
+      <li><strong>12-07</strong>：Claude Code 从根目录启动时，子目录 CLAUDE.md 可在后续访问时加载</li>
       <li><strong>12-07</strong>：框架洗牌落定：AutoGen 归档、Semantic Kernel 并入 Microsoft Agent Framework（1.0 GA），LangGraph 星数反超 CrewAI</li>
       <li><strong>12-07</strong>：Token 效率实测：同一重构任务 Aider 3.2k vs Claude Code 41k，Agent Harness 选型须把上下文开销纳入一等指标</li>
     </ul>
@@ -186,10 +186,10 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-07</strong>：<strong>Opus 5.5 加速回弹 +40%</strong>：周榜 9.21T 升 #5、日榜再 +12%，双线领涨闭源；编程支出 19.7% 居首但连续四周下滑，用量回弹与份额流失并存</li>
+      <li><strong>12-07</strong>：Opus 5.5 周用量为 9.21T，编程支出份额由前一快照的 19.4% 回升至 19.7%</li>
       <li><strong>12-07</strong>：<strong>OpenAI 份额 +25% 强势放量</strong>：GPT-6.2 Astra/Sol 上架即进 AA 智能榜（62.0/57.0），编程支出首周合计 5.5%，正式加入编程牌桌</li>
       <li><strong>12-07</strong>：<strong>Qwen 份额 -53% 过山车</strong>：昨日 +38% 被证伪为窗口轮转，Qwen4 35B A3B 上架红利快速消退，超低价爆款难转化为稳定份额</li>
-      <li><strong>12-07</strong>：<strong>DeepSeek Harness 上架即爆</strong>：409B tokens 居 App 榜 #5，官方入口补齐 DS 1017「量价入口」三要素，模型厂商垂直整合成新维度</li>
+      <li><strong>12-07</strong>：DeepSeek Harness 以 409B 列应用榜第五，11 月底已入榜</li>
       <li><strong>12-07</strong>：<strong>Amazon Ergo 三连冠 2.11T</strong>：$1/$3 + 1M 上下文 + 开放权重持续放量，中端最强新变量，进入用量 Top10 倒计时</li>
     </ul>
     <div class="card-footer">
@@ -210,9 +210,9 @@ nav_order: 1
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
       <li><strong>12-07</strong>：<strong>Skills 生态进化到方法论层</strong>：RinDig/icm-architect 单日 +2,723，用文件夹结构本身做 Agent 架构（ICM workspace），Agent 工程开始沉淀自己的设计模式</li>
-      <li><strong>12-07</strong>：<strong>端侧推理「够用论」获实证</strong>：HN 526 分热议本地模型已够用，同榜 Strata（+1,170）/omlx/basalt（Blackwell 专用）/unsloth（81.7k⭐）四箭齐发，硬件+引擎全链路成熟</li>
-      <li><strong>12-07</strong>：<strong>生成式 UI 标准之争白热化</strong>：openui 连续两日 +1k 且增速反升，类比 MCP「标准赢家通吃」路径正在重演</li>
-      <li><strong>12-07</strong>：<strong>Agent 信任危机三线齐发</strong>：Opus 5.5 被曝在 42.8% 企业提示词中静默改指令、Claude 烧用户 token 上传 bug 报告、NSA 拟限制 AI 密码学工作</li>
+      <li><strong>12-07</strong>：本地推理工具持续入榜，部署效果仍取决于硬件、量化版本和任务</li>
+      <li><strong>12-07</strong>：OpenUI 连续三日进入前四，周末合入 SwiftUI 渲染器</li>
+      <li><strong>12-07</strong>：Opus 5.5 在研究的 145 条测试中有 62 条输出被判定偏离用户要求</li>
       <li><strong>12-07</strong>：<strong>吴恩达团队开源 openworker</strong>（+427，21.4k⭐）下场 Agent 工程化；腾讯 HyMath（HN 786 分）让开源模型成为数学家研究助手</li>
     </ul>
     <div class="card-footer">
