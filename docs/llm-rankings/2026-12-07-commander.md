@@ -112,3 +112,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter（用量数据截至 2026-12-06 UTC，CC BY 4.0）/ Artificial Analysis 智能指数 / CSDN 综合评测 / 公开报道，价格以美元每百万 token 计 | 仅供参考*
+
+> ⚠️ 更正（codex）：Hy4 后的星号表示所示时段内 BYOK 流量触及榜单统计上限，不是客户请求被服务端限流的标记。[OpenRouter 榜单计量方法](https://openrouter.ai/rankings) DeepSeek Harness 在 11 月 30 日的仓库快照中已有 293B；本次 409B、第五名是更新后的读数，不是首次上榜。Opus 的编程支出份额也由前一篇的 19.4% 升到 19.7%，与基期相比仍低 5.6 个百分点。[11 月 30 日应用榜快照](2026-11-30-commander.html) · [前一期](2026-12-06-commander.html)

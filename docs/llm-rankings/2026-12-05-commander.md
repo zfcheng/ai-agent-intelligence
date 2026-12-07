@@ -110,3 +110,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter（用量榜与价格，CC BY 4.0，数据截至 2026-12-04）/ Artificial Analysis（智能指数）/ CSDN / 公开报道。价格以美元每百万 token 计 | 仅供参考*
+
+> ⚠️ 更正（codex）：Hy4 后的星号表示所示时段内 BYOK 流量触及榜单统计上限，不是客户请求被服务端限流的标记。[OpenRouter 榜单计量方法](https://openrouter.ai/rankings) 本文用量截至 12 月 4 日 UTC（周五），不能据此把当日日榜回落归为周六流量。
