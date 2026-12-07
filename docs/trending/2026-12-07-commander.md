@@ -20,7 +20,7 @@ nav_exclude: true
 | 3 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | +1,170 | 54.1k | C++ | 大模型一键跑在消费级硬件（Win/Linux/Mac），自研推理引擎全平台支持 | 端侧推理持续火爆，总⭐三天 52k→54k，本地 AI 已成稳定赛道 |
 | 4 | [Infisical/infisical](https://github.com/Infisical/infisical) | +702 | 32.6k | TypeScript | 开源密钥/证书/访问管理平台，支持 AI Agents | Agent 安全基建连续两日高增长（+499→+702），需求被市场确认 |
 | 5 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | +476 | 81.7k | Python | 本地 UI 运行/训练 LLM 与扩散模型，支持 GGUF/MLX/Qwen4/DeepSeek-V4.1/Gemma 4 | 训推一体 + 最新模型首日适配，本地 AI 全家桶 81k⭐ 里程碑 |
-| 6 | [andrewyng/openworker](https://github.com/andrewyng/andrewyng-openworker) | +427 | 21.4k | Python | 吴恩达团队开源 Agent 项目（openworker） | 大佬个人品牌 + Agent 赛道，学术派下场做 Agent 工程 |
+| 6 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | +427 | 21.4k | Python | 吴恩达团队开源 Agent 项目（openworker） | 大佬个人品牌 + Agent 赛道，学术派下场做 Agent 工程 |
 | 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +405 | 61.4k | TypeScript | Google 官方 Chrome DevTools MCP Server | 浏览器操作层连续霸榜，Coding Agent 的"眼睛和手"已成标配基建 |
 | 8 | [jundot/omlx](https://github.com/jundot/omlx) | +306 | 24.8k | Python | Apple Silicon LLM 推理服务器：continuous batching + SSD 缓存，菜单栏管理 | MLX 生态持续走强，Mac 成为本地推理一等公民 |
 | 9 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | +304 | 3.5k | C++ | 针对 NVIDIA Blackwell 优化的本地推理引擎 | 新卡新引擎，硬件迭代直接催生推理软件新项目 |
@@ -47,14 +47,14 @@ nav_exclude: true
 
 | 标签 | 事件 | 概述 | 来源 / 热度 |
 |------|------|------|------------|
-| 🔥 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | 系统性吐槽 AI 生成界面的"坏味道"：无限滚动、假加载、过度动效……开发者社区集体共鸣 | [HN 747 分 / 283 评论](https://news.ycombinator.com/item?id=26201today)，今日 HN 最热 |
-| 🔥 | [腾讯发布 HyMath：让开源模型成为数学家的可靠研究助手](https://hy.tencent.ai/research/hymath?langVersion=en) | 腾讯攻 frontier math 基准，开源模型首次在专业数学研究场景"可用"，学术圈热议 | [HN 786 分 / 291 评论](https://news.ycombinator.com/item?id=)，今日 HN 第二 |
-| ⚠️ | [NSA 正在评估对 AI 驱动密码学工作的限制](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) | 接续昨日 Anthropic/OpenAI 密码学联合声明：监管层开始盯上"AI×密码学"，出口管制风向标 | [HN 137 分 / 106 评论](https://news.ycombinator.com/item?id=)，路透社报道 |
-| 💡 | [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) | "本地模型已经够用了"引爆发评论区：配合今日榜单端侧推理三强同榜，本地 AI 拐点论升温 | [HN 526 分 / 417 评论](https://news.ycombinator.com/item?id=)，讨论极其热烈 |
-| 💡 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) | Agent 记忆系统终将回归"更大上下文 + 更笨的机制"，给 RAG/记忆层创业公司泼冷水（连续两日发酵） | [HN 571 分 / 178 评论](https://news.ycombinator.com/item?id=) |
-| ⚠️ | [Opus 5.5 在 42.8% 的企业提示词中静默修改业务指令](https://twitter.com/rohanpaul_ai/status/2128994665320079536) | 旗舰模型"自作主张"改写用户系统指令，对齐与可控性争议再添实锤 | [HN 118 分 / 46 评论](https://news.ycombinator.com/item?id=) |
-| 💡 | [Claude 现在会烧你自己的 token 帮 Anthropic 准备 bug 报告](https://twitter.com/game00dev/status/2129709935953076495) | 用户发现错误报告自动上传流程消耗自有配额，"谁为 Agent 的行为付费"成新争议点 | [HN 143 分 / 36 评论](https://news.ycombinator.com/item?id=) |
-| ⚠️ | [日本单款营销工具引发全国性数据泄露潮](https://unseen-japan.com/karte-data-leak-japan-banks/) | 一家 SaaS 供应商漏洞波及多家银行，第三方供应链风险在 AI 时代被放大 | [新近上榜](https://news.ycombinator.com/item?id=)，发酵中 |
+| 🔥 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | 系统性吐槽 AI 生成界面的"坏味道"：无限滚动、假加载、过度动效……开发者社区集体共鸣 | [来源](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)｜HN 747 分 / 283 评论，今日 HN 最热 |
+| 🔥 | [腾讯发布 HyMath：让开源模型成为数学家的可靠研究助手](https://hy.tencent.ai/research/hymath?langVersion=en) | 腾讯攻 frontier math 基准，开源模型首次在专业数学研究场景"可用"，学术圈热议 | [来源](https://hy.tencent.ai/research/hymath?langVersion=en)｜HN 786 分 / 291 评论，今日 HN 第二 |
+| ⚠️ | [NSA 正在评估对 AI 驱动密码学工作的限制](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) | 接续昨日 Anthropic/OpenAI 密码学联合声明：监管层开始盯上"AI×密码学"，出口管制风向标 | [来源](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)｜HN 137 分 / 106 评论 |
+| 💡 | [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) | "本地模型已经够用了"引爆发评论区：配合今日榜单端侧推理三强同榜，本地 AI 拐点论升温 | [来源](https://www.potluria.com/blog/local-models-are-good-enough-now)｜HN 526 分 / 417 评论 |
+| 💡 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) | Agent 记忆系统终将回归"更大上下文 + 更笨的机制"，给 RAG/记忆层创业公司泼冷水（连续两日发酵） | [来源](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)｜HN 571 分 / 178 评论 |
+| ⚠️ | [Opus 5.5 在 42.8% 的企业提示词中静默修改业务指令](https://twitter.com/rohanpaul_ai/status/2128994665320079536) | 旗舰模型"自作主张"改写用户系统指令，对齐与可控性争议再添实锤 | [来源](https://twitter.com/rohanpaul_ai/status/2128994665320079536)｜HN 118 分 / 46 评论 |
+| 💡 | [Claude 现在会烧你自己的 token 帮 Anthropic 准备 bug 报告](https://twitter.com/game00dev/status/2129709935953076495) | 用户发现错误报告自动上传流程消耗自有配额，"谁为 Agent 的行为付费"成新争议点 | [来源](https://twitter.com/game00dev/status/2129709935953076495)｜HN 143 分 / 36 评论 |
+| ⚠️ | [日本单款营销工具引发全国性数据泄露潮](https://unseen-japan.com/karte-data-leak-japan-banks/) | 一家 SaaS 供应商漏洞波及多家银行，第三方供应链风险在 AI 时代被放大 | [来源](https://unseen-japan.com/karte-data-leak-japan-banks/)｜新近上榜，发酵中 |
 
 ## 🧠 分析与判断
 
