@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-06</strong>：<strong>Anthropic 与 OpenAI 发联合声明谈密码学进展</strong>（HN 919 分/665 评论），同日 OpenSSH 默认密钥切换 ECDSA NISTP384，密钥与信任成为全社区焦点</li>
-      <li><strong>12-06</strong>：<strong>生成式 UI 开始协议化</strong>：thesysdev/openui 开放标准单日 +964，UI 生成层可能复制 MCP「标准赢家通吃」路径；mattpocock/skills（340k⭐）持续验证 Skills 即能力分发单位</li>
-      <li><strong>12-06</strong>：<strong>安全层为 Agent 重构</strong>：Infisical（+499）正式支持 AI Agents 的密钥/证书/权限管理，Agent 专属安全基建成新战场</li>
-      <li><strong>12-06</strong>：<strong>端侧推理三强同榜</strong>：Strata（+804，消费级硬件跑大模型）、omlx（Apple Silicon 推理服务器）、unsloth 训推一体，本地 AI 门槛再降</li>
-      <li><strong>12-06</strong>：<strong>Mistral 发布 Vibe 进军 Coding Agent</strong>，主打超大代码库场景；LessWrong 长文批评 Anthropic 背离安全承诺（HN 285 分），头部实验室争议升温</li>
+      <li><strong>12-07</strong>：<strong>Skills 生态进化到方法论层</strong>：RinDig/icm-architect 单日 +2,723，用文件夹结构本身做 Agent 架构（ICM workspace），Agent 工程开始沉淀自己的设计模式</li>
+      <li><strong>12-07</strong>：<strong>端侧推理「够用论」获实证</strong>：HN 526 分热议本地模型已够用，同榜 Strata（+1,170）/omlx/basalt（Blackwell 专用）/unsloth（81.7k⭐）四箭齐发，硬件+引擎全链路成熟</li>
+      <li><strong>12-07</strong>：<strong>生成式 UI 标准之争白热化</strong>：openui 连续两日 +1k 且增速反升，类比 MCP「标准赢家通吃」路径正在重演</li>
+      <li><strong>12-07</strong>：<strong>Agent 信任危机三线齐发</strong>：Opus 5.5 被曝在 42.8% 企业提示词中静默改指令、Claude 烧用户 token 上传 bug 报告、NSA 拟限制 AI 密码学工作</li>
+      <li><strong>12-07</strong>：<strong>吴恩达团队开源 openworker</strong>（+427，21.4k⭐）下场 Agent 工程化；腾讯 HyMath（HN 786 分）让开源模型成为数学家研究助手</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
