@@ -6,7 +6,7 @@
 
 | 来源 | 条目 | 最近更新 |
 |------|------|---------|
-| [Anthropic](anthropic/) | 2 | 2026-10-27 |
+| [Anthropic](anthropic/) | 3 | 2026-11-25 |
 | [OpenAI](openai/) | 0 | — |
 | [Papers](papers/) | 0 | — |
 
@@ -18,8 +18,9 @@
 
 ## 最新条目
 
-- `2026-10-27` — [Anthropic AI SRE 实践](anthropic/2026-10-27-ai-sre.md)（告警噪声过滤、PR 免人审 80%、Agent 路由 + 打分器、新人直接问 Claude）
+- `2026-11-25` — [Shadow Verification: 零停机迁移的核心验证体系](anthropic/2026-11-25-shadow-verification.md)（98%测试通过→24%生产匹配，三层循环，字节级指纹，5个月从24%→99.6%）
 - `2026-11-25` — [Anthropic Messages API Rust 重写](anthropic/2026-11-25-rust-rewrite.md)（CPU -70%，内存 -80%，首 Token 延迟 -20%，零停机迁移）
+- `2026-10-27` — [Anthropic AI SRE 实践](anthropic/2026-10-27-ai-sre.md)（告警噪声过滤、PR 免人审 80%、Agent 路由 + 打分器、新人直接问 Claude）
 
 ## 添加新条目
 
