@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-06</strong>：Cursor 正式更名 Grok Build（xAI 收编），OpenAI 恢复 GPT-6 系列供应；Cognition 估值 780 亿美元——Coding Agent 进入品牌整合与模型供应权竞争时代</li>
-      <li><strong>12-06</strong>：Codex Cloud 升级原生浏览器/桌面操作：Agent 可亲自操作 UI 查漏洞、验证效果，think→act→observe 闭环的"观察"端被 Agent 化</li>
-      <li><strong>12-06</strong>：ReAgent 闭环自愈（arXiv 2612.02795）：检测→修正→QLoRA 重训→门控部署，幻觉对话 95%→10%，预注册门控自主拒绝无增益 adapter</li>
-      <li><strong>12-06</strong>：Stripe Agent Wallet 落地支付类 HITL：Agent 发起购买需人工审批后才下发凭证，全程不接触卡号；多通道通知+超时升级成标准形态</li>
-      <li><strong>12-06</strong>：信通院 12/10 定稿《SRE Agent 故障自愈能力要求》标准；GitHub 年度榜单易主，焦点转向 Coding Agent 与 Agent Skill 生态（ECC 31.5 万 star 登顶）</li>
+      <li><strong>12-07</strong>：Nora 2 发布：经 Claude Agent SDK / Codex app server / ACP 原生驱动多 Agent，审批变结构化对话框——Loop 的「审批」环节被独立产品化</li>
+      <li><strong>12-07</strong>：谷歌连发 SIM + GUARD 两篇 RSI：冻结权重只改 Harness 的自改进路线成型，「记得住经验、不退化」成为新焦点</li>
+      <li><strong>12-07</strong>：实测三大 Coding Agent 指令加载分裂：Claude Code 会读 git 仓库外的上级 CLAUDE.md，monorepo 包级规则在根目录启动时全部丢失</li>
+      <li><strong>12-07</strong>：框架洗牌落定：AutoGen 归档、Semantic Kernel 并入 Microsoft Agent Framework（1.0 GA），LangGraph 星数反超 CrewAI</li>
+      <li><strong>12-07</strong>：Token 效率实测：同一重构任务 Aider 3.2k vs Claude Code 41k，Agent Harness 选型须把上下文开销纳入一等指标</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
