@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-07</strong>：Nora 2 发布：经 Claude Agent SDK / Codex app server / ACP 原生驱动多 Agent，审批变结构化对话框——Loop 的「审批」环节被独立产品化</li>
-      <li><strong>12-07</strong>：谷歌连发 SIM + GUARD 两篇 RSI：冻结权重只改 Harness 的自改进路线成型，「记得住经验、不退化」成为新焦点</li>
-      <li><strong>12-07</strong>：Claude Code 从根目录启动时，子目录 CLAUDE.md 可在后续访问时加载</li>
-      <li><strong>12-07</strong>：框架洗牌落定：AutoGen 归档、Semantic Kernel 并入 Microsoft Agent Framework（1.0 GA），LangGraph 星数反超 CrewAI</li>
-      <li><strong>12-07</strong>：Token 效率实测：同一重构任务 Aider 3.2k vs Claude Code 41k，Agent Harness 选型须把上下文开销纳入一等指标</li>
+      <li><strong>12-08</strong>：微软 Copilot Fusion 登顶 Artificial Analysis Coding Agent Index v2.1（60 分/17 个智能体），多模型动态调度首次跑赢单家最强模型，每任务成本 $4.13 前五最低</li>
+      <li><strong>12-08</strong>：OpenAI Agents SDK v1.0.0-alpha.3 将 Codex agent loop 设为 Python 默认 Agent，Codex Harness 下沉为生态默认运行时</li>
+      <li><strong>12-08</strong>：Codex CLI 0.174 stable：终端直起 Cloud Chat + Agent Command Center 统一本地/云端任务视图，云端与本地 observe 界限被抹平</li>
+      <li><strong>12-08</strong>：Claude Code 2.1.334→337 三连发聚焦无人值守：harness-audit 体检旧 agent 代码、Auto-compact 放宽至 40 万 token、技能后台运行</li>
+      <li><strong>12-08</strong>：HITL 进入准入工程阶段：四级介入模型、影子模式灰度准入、责任锚点三维定位同周密集出现，成可检查的工程规范</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
