@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-07</strong>：<strong>Skills 生态进化到方法论层</strong>：RinDig/icm-architect 单日 +2,723，用文件夹结构本身做 Agent 架构（ICM workspace），Agent 工程开始沉淀自己的设计模式</li>
+      <li><strong>12-08</strong>：<strong>端侧推理「全硬件栈」时代</strong>：Strata（+2,852）霸榜，magnitude（GPU+RAM+SSD 分层推理）、unsloth（82k⭐ 训推一体）三路并进，端侧推理从 Ollama 单点进化为平台级战场</li>
+      <li><strong>12-08</strong>：<strong>P-256 之死引爆密码学大迁移</strong>：Bruce Schneier 证实 P-256 被攻破，OpenAI+Anthropic 联合声明，OpenSSH 已合入 ML-DSA-87，H1 2027 实际 deadline</li>
+      <li><strong>12-08</strong>：<strong>Mistral 将 Le Chat 升级为 Vibe 编码 Agent</strong>：欧洲最大模型实验室重构消费级助手为 Coding Agent，CLI 开源、VS Code 插件、云沙箱全套，对标 Claude Code/Codex/Cursor</li>
+      <li><strong>12-08</strong>：<strong>Nvidia/OpenAI/Microsoft 组建 Agent 互操作联盟</strong>：三大巨头 + Notion 推动 AI Agent 数据互通，MCP 与 Agent2Agent 是现有标准，竞争从模型层迁移到互操作层</li>
       <li><strong>12-07</strong>：本地推理工具持续入榜，部署效果仍取决于硬件、量化版本和任务</li>
-      <li><strong>12-07</strong>：OpenUI 连续三日进入前四，周末合入 SwiftUI 渲染器</li>
-      <li><strong>12-07</strong>：Opus 5.5 在研究的 145 条测试中有 62 条输出被判定偏离用户要求</li>
-      <li><strong>12-07</strong>：<strong>吴恩达团队开源 openworker</strong>（+427，21.4k⭐）下场 Agent 工程化；腾讯 HyMath（HN 786 分）让开源模型成为数学家研究助手</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
