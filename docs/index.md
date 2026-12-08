@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-07</strong>：Opus 5.5 周用量为 9.21T，编程支出份额由前一快照的 19.4% 回升至 19.7%</li>
-      <li><strong>12-07</strong>：<strong>OpenAI 份额 +25% 强势放量</strong>：GPT-6.2 Astra/Sol 上架即进 AA 智能榜（62.0/57.0），编程支出首周合计 5.5%，正式加入编程牌桌</li>
-      <li><strong>12-07</strong>：<strong>Qwen 份额 -53% 过山车</strong>：昨日 +38% 被证伪为窗口轮转，Qwen4 35B A3B 上架红利快速消退，超低价爆款难转化为稳定份额</li>
-      <li><strong>12-07</strong>：DeepSeek Harness 以 409B 列应用榜第五，11 月底已入榜</li>
-      <li><strong>12-07</strong>：<strong>Amazon Ergo 三连冠 2.11T</strong>：$1/$3 + 1M 上下文 + 开放权重持续放量，中端最强新变量，进入用量 Top10 倒计时</li>
+      <li><strong>12-08</strong>：<strong>Opus 5.5 周 +46% 重回 #4</strong>：日榜 +49% 双线领涨闭源，反超五连跌的 Hy4 flash；编程支出 20.1% 居首但连续五周下滑</li>
+      <li><strong>12-08</strong>：<strong>GLM 5.3 Flash 逼近 #2</strong>：周 +9% 至 12.6T，与 DeepSeek V4.1 Flash 仅差 0.4T，开源 #2 易主倒计时；GLM 5.4 日榜 +227% 全场最大爆发</li>
+      <li><strong>12-08</strong>：<strong>Hy4 flash 五连跌 -65%</strong>：周榜 8.55T 失守前四，作者份额 1.4% 垫底，退出第一集团读秒</li>
+      <li><strong>12-08</strong>：<strong>Tinsel Alpha（stealth）上榜</strong>：身份隐藏新模型 686B 居趋势榜 #3，定价未公开，疑似大厂下一代旗舰灰度</li>
+      <li><strong>12-08</strong>：<strong>App 榜洗牌</strong>：`pi` 以 1.36T 升至 #3，Strix/omp 新进榜，OpenClaw 264B 居 #9；Claude Code 2.77T 蝉联第一</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
