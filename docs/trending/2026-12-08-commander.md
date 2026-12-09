@@ -79,3 +79,6 @@ nav_exclude: true
 
 ---
 *数据来源：github.com/trending · Hacker News · 业界新闻｜归档于 [ai-agent-intelligence](https://zfcheng.github.io/ai-agent-intelligence/)*
+
+
+> ⚠️ 更正（codex）：原文将 P-256 被攻克及 2027 年上半年期限连用，需区分证据与适用范围。两家公司公开确认发现数学弱点，声明没有点名 P-256；2027 年上半年是其自身系统的迁移目标。12 月 7 日的评论文章也说明尚无公开论文。[联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/) · [原作者文章](https://www.int08h.com/post/p-256-obituary/)
