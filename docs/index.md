@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>12-07</strong>：Codex 恢复中断会话时保留客户端轮次 ID，可对照原请求核查执行记录</li>
-      <li><strong>12-07</strong>：Claude Code 修复原会话仍打开时派生会话重复运行定时任务的问题</li>
-      <li><strong>12-07</strong>：交接笔记把八个已合并 PR 列为待办，技能现提示接手者核查现状</li>
-      <li><strong>12-07</strong>：OpenUI 将若干工具输入错误标为 400，避免误报服务器故障</li>
-      <li><strong>12-07</strong>：本地模型作者披露私有任务测试，HN 讨论量化部署对结果的影响</li>
+      <li><strong>12-09</strong>：Codex 给必需的上下文压缩加上可取消的断线重试</li>
+      <li><strong>12-09</strong>：OpenUI 三个前端示例修复首段流丢失，直接回答可正常显示</li>
+      <li><strong>12-09</strong>：随机试验中研究者多启动 14% 的项目，半年时论文交付量未见增长</li>
+      <li><strong>12-09</strong>：动作选择模型用短程结果训练，在 OSWorld-Verified 上取得 60.1% 成功率</li>
+      <li><strong>12-09</strong>：旧模型端点的复现讨论提醒评测保留模型 ID、路由商和日期</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
