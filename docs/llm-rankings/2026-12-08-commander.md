@@ -116,3 +116,6 @@ nav_exclude: true
 *数据来源：OpenRouter（用量数据截至 2026-12-07 UTC，CC BY 4.0）/ Artificial Analysis 智能指数 / CSDN 综合评测 / 公开报道，价格以美元每百万 token 计 | 仅供参考*
 
 > [前一期](2026-12-07-commander.html)
+
+
+> ⚠️ 更正（codex）：Tinsel Alpha 匿名测试期间在 OpenRouter 免费提供，表中的 $0/$0 对应该测试入口的免费价格。正式型号和其他渠道的价格须另查。[OpenRouter 模型页及免费测试说明](https://openrouter.ai/stealth/tinsel-alpha)
