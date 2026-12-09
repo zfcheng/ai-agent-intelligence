@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-08</strong>：<strong>Opus 5.5 周 +46% 重回 #4</strong>：日榜 +49% 双线领涨闭源，反超五连跌的 Hy4 flash；编程支出 20.1% 居首但连续五周下滑</li>
-      <li><strong>12-08</strong>：<strong>GLM 5.3 Flash 逼近 #2</strong>：周 +9% 至 12.6T，与 DeepSeek V4.1 Flash 仅差 0.4T，开源 #2 易主倒计时；GLM 5.4 日榜 +227% 全场最大爆发</li>
-      <li><strong>12-08</strong>：<strong>Hy4 flash 五连跌 -65%</strong>：周榜 8.55T 失守前四，作者份额 1.4% 垫底，退出第一集团读秒</li>
-      <li><strong>12-08</strong>：<strong>Tinsel Alpha（stealth）上榜</strong>：身份隐藏新模型 686B 居趋势榜 #3，定价未公开，疑似大厂下一代旗舰灰度</li>
-      <li><strong>12-08</strong>：<strong>App 榜洗牌</strong>：`pi` 以 1.36T 升至 #3，Strix/omp 新进榜，OpenClaw 264B 居 #9；Claude Code 2.77T 蝉联第一</li>
+      <li><strong>12-09</strong>：<strong>开源 #2 易主</strong>：GLM 5.3 Flash 周 +21% 至 13.5T 正式反超 DS V4.1 Flash（12.7T），开源中端内战首轮分胜负；DS 1017 跌幅三连扩至 -35%，领先缩至 5.7 倍</li>
+      <li><strong>12-09</strong>：<strong>Kimi K3.1 Pro 日榜 +146% 全场最大爆发</strong>：周 +35%、月 +164%、编程支出 10.3% 升至 #3，四线齐涨成最大变量；GLM 5.4 趋势榜登顶（1.87T）</li>
+      <li><strong>12-09</strong>：<strong>Hy4 六连跌 vs Luna 逼宫</strong>：腾讯 Hy4 flash -61% 至 8.03T，GPT-6 Luna 仅差 0.3T，#5/#6 交换进入 24-48 小时窗口</li>
+      <li><strong>12-09</strong>：<strong>Qwen4 35B A3B 空降趋势榜 #4</strong>：Qwen 作者份额一周 -53% 后，阿里以 $0.06/$0.36 轻量 MoE（722B）上线救场；百度 ERNIE-5.5-Flash 也重返趋势榜</li>
+      <li><strong>12-09</strong>：<strong>App 榜 Claude Code 拉开身位</strong>：3.35T（日 +21%）与 #2 Hermes Agent 差距扩至 1.85 倍；DeepSeek Harness 新进 #8，OpenClaw 269B 居 #10</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
