@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-08</strong>：<strong>端侧推理「全硬件栈」时代</strong>：Strata（+2,852）霸榜，magnitude（GPU+RAM+SSD 分层推理）、unsloth（82k⭐ 训推一体）三路并进，端侧推理从 Ollama 单点进化为平台级战场</li>
+      <li><strong>12-09</strong>：<strong>HashiCorp CI 疑遭供应链攻击</strong>：至少 6 仓库凭证外泄波及构建/签名链路，官方警告暂停自动升级 Terraform，CI/CD 凭证安全成焦点</li>
+      <li><strong>12-09</strong>：<strong>Agent Skill 连续出爆款</strong>：icm-architect（+1,709 登顶，「文件夹即 Agent 架构」）、OpenCLI（+575，32.8k⭐）、chrome-devtools-mcp 持续霸榜，Skill 分发生态成型</li>
+      <li><strong>12-09</strong>：<strong>端侧推理转入按代际定制</strong>：magnitude 连续两日 +1k+（GPU+RAM+SSD 分层），新面孔 basalt 专攻 Blackwell，昨日榜一 Strata 跌出总榜，赛道内卷加剧</li>
+      <li><strong>12-09</strong>：<strong>吴恩达团队发布 openworker</strong>：+247 发布即上榜（22.2k⭐），大佬下场 Agent 基建；Copilot Fusion 以 1/3 价格加入 Agent 编码价格战</li>
       <li><strong>12-08</strong>：<strong>P-256 之死引爆密码学大迁移</strong>：Bruce Schneier 证实 P-256 被攻破，OpenAI+Anthropic 联合声明，OpenSSH 已合入 ML-DSA-87，H1 2027 实际 deadline</li>
-      <li><strong>12-08</strong>：<strong>Mistral 将 Le Chat 升级为 Vibe 编码 Agent</strong>：欧洲最大模型实验室重构消费级助手为 Coding Agent，CLI 开源、VS Code 插件、云沙箱全套，对标 Claude Code/Codex/Cursor</li>
-      <li><strong>12-08</strong>：<strong>Nvidia/OpenAI/Microsoft 组建 Agent 互操作联盟</strong>：三大巨头 + Notion 推动 AI Agent 数据互通，MCP 与 Agent2Agent 是现有标准，竞争从模型层迁移到互操作层</li>
-      <li><strong>12-07</strong>：本地推理工具持续入榜，部署效果仍取决于硬件、量化版本和任务</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
