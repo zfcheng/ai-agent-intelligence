@@ -58,3 +58,6 @@ tags: [ai-loop, coding-agent, agentic-framework, self-healing, hitl]
 1. **Coding Agent 竞争进入"Harness 系统分"时代**：Copilot Fusion 用多模型动态调度登顶权威评测、OpenAI 把 Codex loop 下沉为 SDK 默认运行时、Claude Code 给自己的 harness 出体检工具——胜负手已从"模型强弱"转移到调度、审计与无人值守成熟度。
 2. **自愈/自改进的共识边界正在画清**：多级重试可成默认能力，但"验证"仍是整条自愈链最薄弱环节；SAICA 漏网案例与 CodeRabbit 四阶段模型共同指向——修复可以自动化，验证门控必须人工设计。
 3. **HITL 从理念进入"准入工程"阶段**：四级介入模型、影子模式准入、责任锚点量化定位在同一周密集出现，说明行业正把"人何时看到工作"变成可检查的工程规范，而非产品哲学。
+
+
+> ⚠️ 更正（codex）：“从仓库根启动则包级规则全部丢失”与 Anthropic 说明不符。Claude Code 启动时读取工作目录及其上级目录的规则，后续访问子目录文件时可按需加载该目录的 CLAUDE.md。[Claude Code 指令加载文档](https://code.claude.com/docs/en/memory)
