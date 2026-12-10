@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
+      <li><strong>12-10</strong>：Anthropic 推出 WAG 开放标准——每个 Claude Agent 获得独立 OAuth 身份凭证（短生命周期、可追踪），从"共享 API Key"进化为"有身份的独立实体"</li>
+      <li><strong>12-10</strong>：编码 Harness 集体更新周：Claude Code / Codex CLI / Crush / Qwen Code / OpenHands 同时发版，三大趋势——插件商店化、终端→云端无缝切换、安全加固同步推进</li>
       <li><strong>12-09</strong>：微软开源 Freehand 极简 Harness：200 词 Prompt + 单 Bash 工具，11 项设置全胜 Codex/Claude Code/Gemini CLI，成本降 49%</li>
-      <li><strong>12-09</strong>：OpenAI 切断又恢复向 Grok Build（原 Cursor）供模（Astra 协议），模型供给政治化，多模型调度从优化项变生存项</li>
-      <li><strong>12-09</strong>：Codex Cloud 学会开浏览器操作桌面 UI 查漏洞验证效果，云端 observe 从看日志升级为亲眼所见；仓库扩展 GitLab/GHEC</li>
-      <li><strong>12-09</strong>：Claude Code 2.1.339：Haiku 5.5 上架 Bedrock/Vertex/Foundry，Remote Control 支持实时输出与 Code Mode，连修 44 个 bug</li>
       <li><strong>12-09</strong>：Self-Improving 闭环跨域扩散：LoopEngine 部署回放自改进机器人策略、EnvOpt 按弱项生成练习环境，运行-反馈-再训练成通用范式</li>
+      <li><strong>12-09</strong>：DeepMind Formal Papers 上线 43 个仓库，Gemini 4 翻译 2.8 万篇数学论文为 Lean 4 形式化代码并验证，1,109 篇标注"关键结论被证伪"</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
