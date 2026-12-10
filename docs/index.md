@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-09</strong>：<strong>HashiCorp CI 疑遭供应链攻击</strong>：至少 6 仓库凭证外泄波及构建/签名链路，官方警告暂停自动升级 Terraform，CI/CD 凭证安全成焦点</li>
-      <li><strong>12-09</strong>：<strong>Agent Skill 连续出爆款</strong>：icm-architect（+1,709 登顶，「文件夹即 Agent 架构」）、OpenCLI（+575，32.8k⭐）、chrome-devtools-mcp 持续霸榜，Skill 分发生态成型</li>
-      <li><strong>12-09</strong>：<strong>端侧推理转入按代际定制</strong>：magnitude 连续两日 +1k+（GPU+RAM+SSD 分层），新面孔 basalt 专攻 Blackwell，昨日榜一 Strata 跌出总榜，赛道内卷加剧</li>
-      <li><strong>12-09</strong>：<strong>吴恩达团队发布 openworker</strong>：+247 发布即上榜（22.2k⭐），大佬下场 Agent 基建；Copilot Fusion 以 1/3 价格加入 Agent 编码价格战</li>
-      <li><strong>12-08</strong>：<strong>P-256 之死引爆密码学大迁移</strong>：Bruce Schneier 证实 P-256 被攻破，OpenAI+Anthropic 联合声明，OpenSSH 已合入 ML-DSA-87，H1 2027 实际 deadline</li>
+      <li><strong>12-10</strong>：<strong>Agent 基础设施三件套成型</strong>：编排 ruflo（+465，83.8k⭐）、可学习记忆 hindsight（+1,573 与榜一并列）、上下文管理 context-mode（省 99% 字节）各自独立成项目</li>
+      <li><strong>12-10</strong>：<strong>端侧推理分层存储成主流</strong>：magnitude 连日霸榜（+1,598，GPU+RAM+SSD 跨层推理，全硬件覆盖），unsloth、locally-uncensored 同榜，本地跑大模型从极客玩具变刚需</li>
+      <li><strong>12-10</strong>：<strong>AI 安全 Agent 双向爆发</strong>：红队攻击 Agent Decepticon 登榜（+601），同日英国 AISI 官方背书 Kimi K3.1 Pro 靶场表现比肩 Claude Mythos 5</li>
+      <li><strong>12-10</strong>：<strong>HashiCorp 确认 HCP Terraform 遭未授权访问</strong>：供应链攻击事件升级至官方确认，叠加 Cisco 邮件网关在野 RCE、Microsoft 补丁 1,300+ 漏洞，CI/CD 凭证治理紧迫性拉满</li>
+      <li><strong>12-10</strong>：<strong>Dario Amodei 被曝批准 LibGen 下载 500 万本书</strong>：诉讼文件引爆训练数据版权之争（HN 662 分/353 评论），Anthropic 数据合规风险再成焦点</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
