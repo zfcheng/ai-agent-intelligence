@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-09</strong>：<strong>开源 #2 易主</strong>：GLM 5.3 Flash 周 +21% 至 13.5T 正式反超 DS V4.1 Flash（12.7T），开源中端内战首轮分胜负；DS 1017 跌幅三连扩至 -35%，领先缩至 5.7 倍</li>
-      <li><strong>12-09</strong>：<strong>Kimi K3.1 Pro 日榜 +146% 全场最大爆发</strong>：周 +35%、月 +164%、编程支出 10.3% 升至 #3，四线齐涨成最大变量；GLM 5.4 趋势榜登顶（1.87T）</li>
-      <li><strong>12-09</strong>：<strong>Hy4 六连跌 vs Luna 逼宫</strong>：腾讯 Hy4 flash -61% 至 8.03T，GPT-6 Luna 仅差 0.3T，#5/#6 交换进入 24-48 小时窗口</li>
-      <li><strong>12-09</strong>：<strong>Qwen4 35B A3B 空降趋势榜 #4</strong>：Qwen 作者份额一周 -53% 后，阿里以 $0.06/$0.36 轻量 MoE（722B）上线救场；百度 ERNIE-5.5-Flash 也重返趋势榜</li>
-      <li><strong>12-09</strong>：<strong>App 榜 Claude Code 拉开身位</strong>：3.35T（日 +21%）与 #2 Hermes Agent 差距扩至 1.85 倍；DeepSeek Harness 新进 #8，OpenClaw 269B 居 #10</li>
+      <li><strong>12-10</strong>：<strong>Hy4 vs Luna 交换兑现</strong>：GPT-6 Luna +9%（7.87T）反超腾讯 Hy4 flash（7.66T，-59% 七连跌）升 #5；Opus 5.5 +48% 逼近 #3，Top3 或 2-3 天内再易主</li>
+      <li><strong>12-10</strong>：<strong>Meta Muse Ember 1.1 (free) 全场最大爆发</strong>：日榜 +766% 空降 #5、趋势榜 #1（1.68T new），免费 1M 上下文复制 Nemotron 冷启动剧本</li>
+      <li><strong>12-10</strong>：<strong>DS 1017 领先跌破 5 倍在即</strong>：周 -35% 四连平（71.7T），领先倍数四日从 6.5 缩至 5.0；GLM 5.3 Flash +30% 加速至 14.4T，开源 #2 领先扩至 1.8T</li>
+      <li><strong>12-10</strong>：<strong>新模型扎堆上线</strong>：Qwen4 35B A3B（1.04T，$0.024 输入全场新低）、stealth Tinsel Alpha（1.01T）、MiniMax M4（866B）齐登趋势榜前四</li>
+      <li><strong>12-10</strong>：<strong>编程支出多极化</strong>：Opus 5.5 19.6% 居首但单周 -6.4pp 最大失血；Gemini 4 Neon 11.5%、Kimi 11.0% 分列 #2/#3，App 榜 Claude Code 3.35T 蝉联</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
