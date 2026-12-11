@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-10</strong>：<strong>Hy4 vs Luna 交换兑现</strong>：GPT-6 Luna +9%（7.87T）反超腾讯 Hy4 flash（7.66T，-59% 七连跌）升 #5；Opus 5.5 +48% 逼近 #3，Top3 或 2-3 天内再易主</li>
-      <li><strong>12-10</strong>：<strong>Meta Muse Ember 1.1 (free) 全场最大爆发</strong>：日榜 +766% 空降 #5、趋势榜 #1（1.68T new），免费 1M 上下文复制 Nemotron 冷启动剧本</li>
-      <li><strong>12-10</strong>：<strong>DS 1017 领先跌破 5 倍在即</strong>：周 -35% 四连平（71.7T），领先倍数四日从 6.5 缩至 5.0；GLM 5.3 Flash +30% 加速至 14.4T，开源 #2 领先扩至 1.8T</li>
-      <li><strong>12-10</strong>：<strong>新模型扎堆上线</strong>：Qwen4 35B A3B（1.04T，$0.024 输入全场新低）、stealth Tinsel Alpha（1.01T）、MiniMax M4（866B）齐登趋势榜前四</li>
-      <li><strong>12-10</strong>：<strong>编程支出多极化</strong>：Opus 5.5 19.6% 居首但单周 -6.4pp 最大失血；Gemini 4 Neon 11.5%、Kimi 11.0% 分列 #2/#3，App 榜 Claude Code 3.35T 蝉联</li>
+      <li><strong>12-11</strong>：<strong>Muse Ember 1.1 (free) 三榜共振</strong>：周榜 4.25T 空降 #10、日榜 2.6T（+56%）升 #2、趋势榜 #1——免费冷启动最快纪录，直击 Luna/GLM Flash 中低价位带</li>
+      <li><strong>12-11</strong>：<strong>Kimi 距反超 Hy4 仅 0.09T</strong>：K3.1 Pro 周 +65% 加速至 7.41T，Hy4 -53% 八连跌（7.5T），24 小时内 #6/#7 将换位</li>
+      <li><strong>12-11</strong>：<strong>Opus 5.5 升 #3 进入倒计时</strong>：周 +43% 至 11.2T，距 DS V4.1 Flash（12.6T）仅 1.4T；编程支出 19.4% 居首但 -7.7pp 连续第二周最大失血</li>
+      <li><strong>12-11</strong>：<strong>Top3-#7 双降僵局</strong>：DS 1017 周 -37% 跌幅走阔、GLM 5.3 Flash 增速 +30%→+18% 回落，#1 领先约 5.1 倍罕见走平</li>
+      <li><strong>12-11</strong>：<strong>编程支出多极化 + 新面孔放量</strong>：Gemini 4 Neon 11.4% / Kimi 11.1% 咬死 #2/#3；Qwen4 35B A3B（趋势#2）、Tinsel Alpha（趋势#3 临近转正决断）、Amazon Ergo 首登趋势榜</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
