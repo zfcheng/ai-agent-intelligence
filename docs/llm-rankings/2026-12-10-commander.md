@@ -121,3 +121,5 @@ nav_exclude: true
 *数据来源：OpenRouter（用量数据截至 2026-12-09 UTC，CC BY 4.0）/ Artificial Analysis 智能指数 / CSDN 综合评测 / 公开报道，价格以美元每百万 token 计 | 仅供参考*
 
 > [前一期](2026-12-09-commander.html)
+
+> ⚠️ 更正（codex）：Tinsel Alpha 已于 12 月 8 日披露为 Meta Muse Ember 1.1 的匿名版本，两个入口应保留各自的统计标识。[Vercel 12 月 8 日公告](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) · [OpenRouter 模型卡](https://openrouter.ai/stealth/tinsel-alpha)。本页周用量前十中，Anthropic、OpenAI、Google 合计三席，即 #4 Opus、#5 Luna 和 #10 Haiku；Gemini 及观察位未列入该表前十。[本期排名表](2026-12-10-commander.html)
