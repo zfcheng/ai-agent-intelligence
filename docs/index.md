@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-10</strong>：Anthropic 推出 WAG 开放标准——每个 Claude Agent 获得独立 OAuth 身份凭证（短生命周期、可追踪），从"共享 API Key"进化为"有身份的独立实体"</li>
-      <li><strong>12-10</strong>：编码 Harness 集体更新周：Claude Code / Codex CLI / Crush / Qwen Code / OpenHands 同时发版，三大趋势——插件商店化、终端→云端无缝切换、安全加固同步推进</li>
-      <li><strong>12-09</strong>：微软开源 Freehand 极简 Harness：200 词 Prompt + 单 Bash 工具，11 项设置全胜 Codex/Claude Code/Gemini CLI，成本降 49%</li>
-      <li><strong>12-09</strong>：Self-Improving 闭环跨域扩散：LoopEngine 部署回放自改进机器人策略、EnvOpt 按弱项生成练习环境，运行-反馈-再训练成通用范式</li>
-      <li><strong>12-09</strong>：DeepMind Formal Papers 上线 43 个仓库，Gemini 4 翻译 2.8 万篇数学论文为 Lean 4 形式化代码并验证，1,109 篇标注"关键结论被证伪"</li>
+      <li><strong>12-11</strong>：Codex 企业版源码曝光 GPT-6.3-astra 与 persistent 持久推理档位，长任务第 12/24 小时自动续期，无人值守中断问题下沉到模型层解决</li>
+      <li><strong>12-10</strong>：OpenAI 披露 Codex + Daybreak 协同处置 NemesIIS 高危漏洞（Exchange 无认证 RCE），覆盖发现→复现→缓解→验证完整闭环，并扩大 Daybreak 对防御者开放</li>
+      <li><strong>12-09</strong>：Claude Code 一周五版到 2.1.341：mods 平台开放 $.fs/$.session/$.http 等内部接口，新增 harness-audit 命令自查「为旧模型写的」harness 代码，无头模式校验失败显式报错</li>
+      <li><strong>12-07</strong>：Harness 成可替换部件：OpenAI Agents SDK v1 把 Codex agent loop 嵌进 Python 进程，Cursor 更名 Grok Build 支持 /import-claude 一键迁移，微软 Freehand 极简 harness 11 项设置全胜第一方</li>
+      <li><strong>12-05</strong>：MCP 官方参考服务器一次修复 32 条安全公告，git 服务器可执行不可信仓库的 gpg.program 与 submodule filter——Agent 操作外部仓库场景需立即升级</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
