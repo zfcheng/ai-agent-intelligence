@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>12-09</strong>：Codex 给必需的上下文压缩加上可取消的断线重试</li>
-      <li><strong>12-09</strong>：OpenUI 三个前端示例修复首段流丢失，直接回答可正常显示</li>
-      <li><strong>12-09</strong>：随机试验中研究者多启动 14% 的项目，半年时论文交付量未见增长</li>
-      <li><strong>12-09</strong>：动作选择模型用短程结果训练，在 OSWorld-Verified 上取得 60.1% 成功率</li>
-      <li><strong>12-09</strong>：旧模型端点的复现讨论提醒评测保留模型 ID、路由商和日期</li>
+      <li><strong>12-11</strong>：Codex 将明确的预算耗尽标成终止原因，并保留网关恢复说明</li>
+      <li><strong>12-11</strong>：Hindsight 改按陈述时间处理改期，未来事件日期不再压过新消息</li>
+      <li><strong>12-11</strong>：Hindsight 为新记忆保留说话人，归属测试从 4/9 升至 9/9</li>
+      <li><strong>12-11</strong>：Grafana 用告警筛选案例说明如何判断 Agent 会话是否满足要求</li>
+      <li><strong>12-11</strong>：Grafana 披露内部评测的复现限制，建议用本地标注会话测误报和漏报</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
