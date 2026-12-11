@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-10</strong>：<strong>Agent 基础设施三件套成型</strong>：编排 ruflo（+465，83.8k⭐）、可学习记忆 hindsight（+1,573 与榜一并列）、上下文管理 context-mode（省 99% 字节）各自独立成项目</li>
-      <li><strong>12-10</strong>：<strong>端侧推理分层存储成主流</strong>：magnitude 连日霸榜（+1,598，GPU+RAM+SSD 跨层推理，全硬件覆盖），unsloth、locally-uncensored 同榜，本地跑大模型从极客玩具变刚需</li>
-      <li><strong>12-10</strong>：<strong>AI 安全 Agent 双向爆发</strong>：红队攻击 Agent Decepticon 登榜（+601），同日英国 AISI 官方背书 Kimi K3.1 Pro 靶场表现比肩 Claude Mythos 5</li>
-      <li><strong>12-10</strong>：<strong>HashiCorp 确认 HCP Terraform 遭未授权访问</strong>：供应链攻击事件升级至官方确认，叠加 Cisco 邮件网关在野 RCE、Microsoft 补丁 1,300+ 漏洞，CI/CD 凭证治理紧迫性拉满</li>
-      <li><strong>12-10</strong>：<strong>Dario Amodei 被曝批准 LibGen 下载 500 万本书</strong>：诉讼文件引爆训练数据版权之争（HN 662 分/353 评论），Anthropic 数据合规风险再成焦点</li>
+      <li><strong>12-11</strong>：<strong>Agent 记忆系统 hindsight 单日 +2,235 全榜增速第一</strong>（69.7k⭐），「记忆能学习」成差异化卖点，Agent 基建从编排转向记忆深耕</li>
+      <li><strong>12-11</strong>：<strong>本地推理持续翻红</strong>：magnitude 异构分层推理（+1,741）与消费级全家桶 locally-uncensored（+1,102，无 Docker 无终端）同日冲榜，旧硬件跑新模型成最强开源叙事</li>
+      <li><strong>12-11</strong>：<strong>国产大厂下场 Coding Agent</strong>：MiniMax Code 登榜（+201），主打「成本与注意力约束下交付智能」，避开拼参数、直接拼工程性价比</li>
+      <li><strong>12-11</strong>：<strong>平台侧 AI 安全事件连环</strong>：GitLab 向所有实例推送 Prompt Injection（HN 243 评论）、GitHub Sponsors $1k 捐款被抽走 $1k 手续费（HN 2913 分），平台对 AI 上下文注入边界与支付对账引热议</li>
+      <li><strong>12-11</strong>：<strong>垂类小模型获大厂背书</strong>：Grafana 发布 Observability 专用开放权重模型，与夜莺内置 AI agent + MCP server 互相印证，运维+垂类模型+MCP 成可复制组合</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
