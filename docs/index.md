@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-11</strong>：<strong>Agent 记忆系统 hindsight 单日 +2,235 全榜增速第一</strong>（69.7k⭐），「记忆能学习」成差异化卖点，Agent 基建从编排转向记忆深耕</li>
-      <li><strong>12-11</strong>：<strong>本地推理持续翻红</strong>：magnitude 异构分层推理（+1,741）与消费级全家桶 locally-uncensored（+1,102，无 Docker 无终端）同日冲榜，旧硬件跑新模型成最强开源叙事</li>
-      <li><strong>12-11</strong>：<strong>国产大厂下场 Coding Agent</strong>：MiniMax Code 登榜（+201），主打「成本与注意力约束下交付智能」，避开拼参数、直接拼工程性价比</li>
-      <li><strong>12-11</strong>：<strong>平台侧 AI 安全事件连环</strong>：GitLab 向所有实例推送 Prompt Injection（HN 243 评论）、GitHub Sponsors $1k 捐款被抽走 $1k 手续费（HN 2913 分），平台对 AI 上下文注入边界与支付对账引热议</li>
-      <li><strong>12-11</strong>：<strong>垂类小模型获大厂背书</strong>：Grafana 发布 Observability 专用开放权重模型，与夜莺内置 AI agent + MCP server 互相印证，运维+垂类模型+MCP 成可复制组合</li>
+      <li><strong>12-12</strong>：<strong>大厂把方法论打包成 Agent Skill 开源</strong>：Cloudflare 多阶段安全审计 skill（+462，85.3k⭐）与 Salesforce sf-skills 同日在榜，开源单位从「库」变成「技能包」</li>
+      <li><strong>12-12</strong>：<strong>开源模型政治风险首次具象化</strong>：HN 头条指控 Dario Amodei 推动 TRACE Act 限制开放权重（1827 分/891 评论），OpenFace 开源模型永久归档项目同日登榜（887 分）</li>
+      <li><strong>12-12</strong>：<strong>模型成本结构被改写</strong>：GPT-6.3 Astra 智能仅落后 Fable 5.2 一分但单任务成本 6.13 vs 26.54 美元；Codex persistent mode 按 deadline 而非档位分配推理</li>
+      <li><strong>12-12</strong>：<strong>Agent 配套件全面工业化</strong>：记忆 hindsight（+1279，70.9k⭐）、上下文 context-mode（+468）、模型路由 weave-os/router 同日上榜，配套比模型更稀缺</li>
+      <li><strong>12-12</strong>：<strong>AI 密钥成为首要攻击目标</strong>：PostHog 被串联漏洞入侵，窃取 329 个 OpenAI/Anthropic/Google 明文 key 用于白嫖推理，AI 凭证治理需立即补课</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
