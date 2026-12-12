@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-11</strong>：<strong>Muse Ember 1.1 (free) 三榜共振</strong>：周榜 4.25T 空降 #10、日榜 2.6T（+56%）升 #2、趋势榜 #1——免费冷启动最快纪录，直击 Luna/GLM Flash 中低价位带</li>
-      <li><strong>12-11</strong>：<strong>Kimi 距反超 Hy4 仅 0.09T</strong>：K3.1 Pro 周 +65% 加速至 7.41T，Hy4 -53% 八连跌（7.5T），24 小时内 #6/#7 将换位</li>
-      <li><strong>12-11</strong>：<strong>Opus 5.5 升 #3 进入倒计时</strong>：周 +43% 至 11.2T，距 DS V4.1 Flash（12.6T）仅 1.4T；编程支出 19.4% 居首但 -7.7pp 连续第二周最大失血</li>
-      <li><strong>12-11</strong>：<strong>Top3-#7 双降僵局</strong>：DS 1017 周 -37% 跌幅走阔、GLM 5.3 Flash 增速 +30%→+18% 回落，#1 领先约 5.1 倍罕见走平</li>
-      <li><strong>12-11</strong>：<strong>编程支出多极化 + 新面孔放量</strong>：Gemini 4 Neon 11.4% / Kimi 11.1% 咬死 #2/#3；Qwen4 35B A3B（趋势#2）、Tinsel Alpha（趋势#3 临近转正决断）、Amazon Ergo 首登趋势榜</li>
+      <li><strong>12-12</strong>：<strong>Top10 单日三席重排</strong>：Kimi K3.1 Pro（+60%，7.59T）升 #6、Muse Ember 免费版一日 #10→#7（7.5T）、腾讯 Hy4 连丢两席至 #8（-46%）</li>
+      <li><strong>12-12</strong>：<strong>DS 1017 止跌反弹</strong>：跌幅 -37%→-32% 收窄至 73.2T，日榜 +22% 回正，对 GLM 5.3 Flash 护城河回升至 5.15 倍，追击窗口关闭</li>
+      <li><strong>12-12</strong>：<strong>编程支出首次被中国开源拿下 #2</strong>：Kimi 12.4%（+6.7pp）反超 Gemini 4 Neon；Opus 5.5 19.2%（-7.4pp）三周累计失血约 21pp</li>
+      <li><strong>12-12</strong>：<strong>GPT-6.3 Astra 静默上线</strong>：趋势榜 #3（16.3B new），AA 智能指数 64.0 空降全球第二，$8/$40，OpenAI 走小流量试水</li>
+      <li><strong>12-12</strong>：<strong>免费模型第二条曲线成立</strong>：Muse Ember 免费版 4 天进周榜 Top7，与 Nemotron 3 Ultra（#10）双线并存；Amazon Ergo 日榜回吐 -30%</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
