@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-11</strong>：Codex 企业版源码曝光 GPT-6.3-astra 与 persistent 持久推理档位，长任务第 12/24 小时自动续期，无人值守中断问题下沉到模型层解决</li>
-      <li><strong>12-10</strong>：OpenAI 披露 Codex + Daybreak 协同处置 NemesIIS 高危漏洞（Exchange 无认证 RCE），覆盖发现→复现→缓解→验证完整闭环，并扩大 Daybreak 对防御者开放</li>
-      <li><strong>12-09</strong>：Claude Code 一周五版到 2.1.341：mods 平台开放 $.fs/$.session/$.http 等内部接口，新增 harness-audit 命令自查「为旧模型写的」harness 代码，无头模式校验失败显式报错</li>
-      <li><strong>12-07</strong>：Harness 成可替换部件：OpenAI Agents SDK v1 把 Codex agent loop 嵌进 Python 进程，Cursor 更名 Grok Build 支持 /import-claude 一键迁移，微软 Freehand 极简 harness 11 项设置全胜第一方</li>
-      <li><strong>12-05</strong>：MCP 官方参考服务器一次修复 32 条安全公告，git 服务器可执行不可信仓库的 gpg.program 与 submodule filter——Agent 操作外部仓库场景需立即升级</li>
+      <li><strong>12-12</strong>：Claude Code 2.1.346 发布 58 个 bug 修复 + MCP 安全审计 + OpenTelemetry 深度可观测，自动检查 hooks 内脚本编辑、MCP 结果超 50K 写文件省上下文——最稳版本之一</li>
+      <li><strong>12-12</strong>：ECC 320K+ 星霸榜 GitHub Agent Harness 话题，Agent 优化层（token 压缩/记忆管理/skill 层）正在成为 agent stack 标配中间件，开发者投票转向「让 AI 稳定少花钱」</li>
+      <li><strong>12-11</strong>：Claude Code 2.1.345 新增 /workflows resume 失败工作流一键续跑、cryptanalysis 自动模型降级（Fable 5.2→5.1、Opus 5.5→5）、Workforce Identity/Entra ID 企业登录</li>
+      <li><strong>12-11</strong>：DeepSeek Super-agent 开源自主代码监控原型，监控 GitHub 仓库活动主动识别编码问题，Router-Worker 架构支持 issues 并行处理——从「等你问」到「主动看」的标志性入局</li>
+      <li><strong>12-09</strong>：Anthropic 更新政策禁止用 Claude 开发加密破解方法，与 2.1.345 的 cryptanalysis 自动降级形成呼应；AWS 发布 HITL 架构指南，HITL 基础设施化成为行业刚需</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
