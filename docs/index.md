@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-12</strong>：<strong>Top10 单日三席重排</strong>：Kimi K3.1 Pro（+60%，7.59T）升 #6、Muse Ember 免费版一日 #10→#7（7.5T）、腾讯 Hy4 连丢两席至 #8（-46%）</li>
-      <li><strong>12-12</strong>：<strong>DS 1017 止跌反弹</strong>：跌幅 -37%→-32% 收窄至 73.2T，日榜 +22% 回正，对 GLM 5.3 Flash 护城河回升至 5.15 倍，追击窗口关闭</li>
-      <li><strong>12-12</strong>：<strong>编程支出首次被中国开源拿下 #2</strong>：Kimi 12.4%（+6.7pp）反超 Gemini 4 Neon；Opus 5.5 19.2%（-7.4pp）三周累计失血约 21pp</li>
-      <li><strong>12-12</strong>：<strong>GPT-6.3 Astra 静默上线</strong>：趋势榜 #3（16.3B new），AA 智能指数 64.0 空降全球第二，$8/$40，OpenAI 走小流量试水</li>
-      <li><strong>12-12</strong>：<strong>免费模型第二条曲线成立</strong>：Muse Ember 免费版 4 天进周榜 Top7，与 Nemotron 3 Ultra（#10）双线并存；Amazon Ergo 日榜回吐 -30%</li>
+      <li><strong>12-13</strong>：<strong>DeepSeek 1017 涨价 2.4–6.7 倍</strong>：$0.045/$0.25 跳至 $0.15/$0.60，并引入工作日峰时翻倍（$0.30/$1.20），11 月最低价套利窗口关闭</li>
+      <li><strong>12-13</strong>：<strong>免费模型首次站上 Top5</strong>：Meta Muse Ember 1.1 (free) 一日 +47% 至 11T 升 #5，同时把 GPT-6 Luna 从 #5 挤到 #7</li>
+      <li><strong>12-13</strong>：<strong>价格王座易主</strong>：GLM 5.3 Flash（$0.074/$0.24）接任 Top20 最低价，输入为 1017 的 1/2、batch 低至 $0.023/$0.068，成为涨价后首选替代</li>
+      <li><strong>12-13</strong>：<strong>单日 11 项调价、涨价 6 项</strong>：Kimi K3、GLM 5.2、DeepSeek V4 Pro 齐涨；行业由「以价换量」转向「修复毛利」，仅 Qwen4/Ergo TEE 小幅下调</li>
+      <li><strong>12-13</strong>：<strong>Opus 5.5 距 #3 仅 0.8T 却动能转负</strong>：日榜 -24%，编程份额 18.9%（-6.4pp）四周连失；Amazon Ergo 首进 #10 但日榜三连日衰减，Tinsel Alpha 疑似下架</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
