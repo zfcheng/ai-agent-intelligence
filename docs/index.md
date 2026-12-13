@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-12</strong>：<strong>大厂把方法论打包成 Agent Skill 开源</strong>：Cloudflare 多阶段安全审计 skill（+462，85.3k⭐）与 Salesforce sf-skills 同日在榜，开源单位从「库」变成「技能包」</li>
-      <li><strong>12-12</strong>：<strong>开源模型政治风险首次具象化</strong>：HN 头条指控 Dario Amodei 推动 TRACE Act 限制开放权重（1827 分/891 评论），OpenFace 开源模型永久归档项目同日登榜（887 分）</li>
-      <li><strong>12-12</strong>：<strong>模型成本结构被改写</strong>：GPT-6.3 Astra 智能仅落后 Fable 5.2 一分但单任务成本 6.13 vs 26.54 美元；Codex persistent mode 按 deadline 而非档位分配推理</li>
-      <li><strong>12-12</strong>：<strong>Agent 配套件全面工业化</strong>：记忆 hindsight（+1279，70.9k⭐）、上下文 context-mode（+468）、模型路由 weave-os/router 同日上榜，配套比模型更稀缺</li>
-      <li><strong>12-12</strong>：<strong>AI 密钥成为首要攻击目标</strong>：PostHog 被串联漏洞入侵，窃取 329 个 OpenAI/Anthropic/Google 明文 key 用于白嫖推理，AI 凭证治理需立即补课</li>
+      <li><strong>12-13</strong>：<strong>Agent Skill 厂商化完成</strong>：cloudflare/security-audit-skill 新增从 +462 涨到 +1416 登顶（86.3k⭐），开源分发单位从「库」变成「技能包」</li>
+      <li><strong>12-13</strong>：<strong>上下文治理成基础设施</strong>：context-mode 单日 +1274（38k⭐），工具输出沙箱化 + FTS5 回填省 99% 字节，兼容 12 个 coding agent</li>
+      <li><strong>12-13</strong>：<strong>安全 Agent 双向开花</strong>：防守侧审计 skill 登顶，攻击侧 ARTEX 自主渗透系统（+1090，39.3k⭐）冲进前四，安全预算正被 agent 化重分配</li>
+      <li><strong>12-13</strong>：<strong>AI 产出进入「可验证」竞赛</strong>：OpenAI 12 篇数学论文全附 Lean 4（ERH/abc/Schanuel），MIT 192 核跑自动检查，形式化验证成验收标准</li>
+      <li><strong>12-13</strong>：<strong>物理约束取代算法成瓶颈</strong>：希捷 2027 产能售罄、毛利率 20%→60%，缺口已 14 个季度；agent token 消耗达人类 10 倍</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
