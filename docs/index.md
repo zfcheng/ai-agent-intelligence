@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-12</strong>：Claude Code 2.1.346 发布 58 个 bug 修复 + MCP 安全审计 + OpenTelemetry 深度可观测，自动检查 hooks 内脚本编辑、MCP 结果超 50K 写文件省上下文——最稳版本之一</li>
-      <li><strong>12-12</strong>：ECC 320K+ 星霸榜 GitHub Agent Harness 话题，Agent 优化层（token 压缩/记忆管理/skill 层）正在成为 agent stack 标配中间件，开发者投票转向「让 AI 稳定少花钱」</li>
-      <li><strong>12-11</strong>：Claude Code 2.1.345 新增 /workflows resume 失败工作流一键续跑、cryptanalysis 自动模型降级（Fable 5.2→5.1、Opus 5.5→5）、Workforce Identity/Entra ID 企业登录</li>
-      <li><strong>12-11</strong>：DeepSeek Super-agent 开源自主代码监控原型，监控 GitHub 仓库活动主动识别编码问题，Router-Worker 架构支持 issues 并行处理——从「等你问」到「主动看」的标志性入局</li>
-      <li><strong>12-09</strong>：Anthropic 更新政策禁止用 Claude 开发加密破解方法，与 2.1.345 的 cryptanalysis 自动降级形成呼应；AWS 发布 HITL 架构指南，HITL 基础设施化成为行业刚需</li>
+      <li><strong>12-13</strong>：Claude Code 上线「边做边学」输出风格（Learn by Doing），AI 从「给答案」切到「教练模式」——开发者先写代码，Claude 点评后继续，输出风格分化成 2027 新竞争维度</li>
+      <li><strong>12-13</strong>：1498 次实测揭示工具闸门半数默认放行，八种失效模式四种 100% 通过，放行拦截不是策略而是进程边界接法的意外——HITL 基础设施的定时炸弹</li>
+      <li><strong>12-11</strong>：GPT-6.3 Astra 正式发布，272K 上下文 + 持续运行模式（超 24h），成本仅为 Fable 5.2 的 1/10，已在 ChatGPT/Codex 向所有付费用户逐步推出</li>
+      <li><strong>12-11</strong>：PenguinHarness 发布首个持续自进化 Harness OS，集成 20+ RSI 算法，单次进化成本低于 2 美元，GitHub 已获 3500+ 星</li>
+      <li><strong>12-06</strong>：微软 Freehand 开源最简 Agent Harness，200 词 + 一个 bash 跑赢御三家官方框架，49% 成本削减，Agent Harness 去工程化趋势明确</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
