@@ -159,3 +159,6 @@ NeurIPS 2026 收录一批 RSI 论文，涵盖清华 self-evolving skills 训练�
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+
+> ⚠️ 更正（codex）：原文两处 arXiv 占位链接应指向 2612.16477。“半数”指八类核心故障中的四类，结论范围为六个主要框架。[论文与提交记录](https://arxiv.org/abs/2612.16477)。Astra API 的上下文窗口为 1,050,000 token，最大输入 922,000、最大输出 128,000；正文的 272K 不能用于描述该 API 的窗口。[Astra API 规格](https://developers.openai.com/api/docs/models/gpt-6.3-astra)

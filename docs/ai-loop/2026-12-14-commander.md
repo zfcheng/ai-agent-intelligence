@@ -118,3 +118,6 @@ Claude Code 在 12 月初的版本更新中引入了多层 HITL 机制：沙箱�
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+
+> ⚠️ 更正（codex）：Copilot 决策模型于 12 月 12 日进入公开预览，通过 SDK 或无头调用回答分类、选择、评分问题。公告未宣布让交互式 Copilot 自动切换底层模型和推理档位。12 月 14 日退役安排中，个人年付订阅者仍可使用 Claude Haiku 4.5。[GitHub 12 月 12 日公告](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/) · [GitHub 退役清单与例外](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)
