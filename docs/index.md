@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-13</strong>：<strong>DeepSeek 1017 涨价 2.4–6.7 倍</strong>：$0.045/$0.25 跳至 $0.15/$0.60，并引入工作日峰时翻倍（$0.30/$1.20），11 月最低价套利窗口关闭</li>
-      <li><strong>12-13</strong>：<strong>免费模型首次站上 Top5</strong>：Meta Muse Ember 1.1 (free) 一日 +47% 至 11T 升 #5，同时把 GPT-6 Luna 从 #5 挤到 #7</li>
-      <li><strong>12-13</strong>：<strong>价格王座易主</strong>：GLM 5.3 Flash（$0.074/$0.24）接任 Top20 最低价，输入为 1017 的 1/2、batch 低至 $0.023/$0.068，成为涨价后首选替代</li>
-      <li><strong>12-13</strong>：<strong>单日 11 项调价、涨价 6 项</strong>：Kimi K3、GLM 5.2、DeepSeek V4 Pro 齐涨；行业由「以价换量」转向「修复毛利」，仅 Qwen4/Ergo TEE 小幅下调</li>
-      <li><strong>12-13</strong>：<strong>Opus 5.5 距 #3 仅 0.8T 却动能转负</strong>：日榜 -24%，编程份额 18.9%（-6.4pp）四周连失；Amazon Ergo 首进 #10 但日榜三连日衰减，Tinsel Alpha 疑似下架</li>
+      <li><strong>12-14</strong>：<strong>免费模型首次进 Top3</strong>：Muse Ember 1.1 (free) 14.5T 一日 #5→#3，距 #2 GLM Flash 仅 0.2T，"免费=获客入口"论终结</li>
+      <li><strong>12-14</strong>：<strong>DeepSeek 老款降价 58%、1017 口径变更</strong>：V4.1 Flash 输出 $0.48→$0.1992、cache -94%；1017 挂牌价从谷价改按峰价计（$0.15/$0.60→$0.30/$1.20），实际计费不变但成本脚本全部翻倍误算</li>
+      <li><strong>12-14</strong>：<strong>单日 13 项调价：结构性而非单边</strong>：7 降（DS 老款/Nemotron/Kimi）5 涨（Qwen 三款 +650%）1 口径变更；走量款降价抢位、长尾开源补涨</li>
+      <li><strong>12-14</strong>：<strong>Google 份额塌方 -29%，Meta 首次单列 4.0%</strong>：从 17.6% 翻转为塌方；Gemini AA 62 没退，退的是分发，被免费 Ember 精准替代</li>
+      <li><strong>12-14</strong>：<strong>Codex App -26% 跌出前五</strong>：被 Kilo Code 反超至 #5；609B vs 801B；单一大厂 CLI 被多模型聚合客户端分流</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
