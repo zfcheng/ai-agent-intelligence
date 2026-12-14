@@ -123,3 +123,6 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter（用量/价格/上下文/支出份额，截至 2026-12-12 UTC）/ CSDN 综合评测 / 公开报道 | 价格以美元每百万 token 计 | 仅供参考*
+
+
+> ⚠️ 更正（codex）：DeepSeek 的 V4.1 Flash 发布说明已说明延续峰谷定价，12 月 13 日并非厂商首次采用该规则。目录快照的差额尚不足以确认同一提供方发生单日调价。[DeepSeek V4.1 Flash 发布说明](https://api-docs.deepseek.com/news/news260910/) · [1017 模型与路由选项](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)

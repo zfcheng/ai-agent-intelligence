@@ -134,3 +134,6 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter（用量/价格/上下文/支出份额，截至 2026-12-13 UTC，2026-12-14 拉取）/ CSDN 综合评测 / Artificial Analysis 智能指数（经 OpenRouter 引用） | 价格以美元每百万 token 计 | 仅供参考*
+
+
+> ⚠️ 更正（codex）：截至 12 月 13 日 UTC 的周用量在上海周一 08:00 截止，尚未覆盖当日 09:00 开始的峰时。日榜的 11.4T 是滚动 24 个完整小时的用量，无法作为周一峰时流量单独解读。[OpenRouter 榜单与窗口定义](https://openrouter.ai/rankings) · [DeepSeek 直连价目表](https://api-docs.deepseek.com/quick_start/pricing/)
