@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-13</strong>：<strong>Agent Skill 厂商化完成</strong>：cloudflare/security-audit-skill 新增从 +462 涨到 +1416 登顶（86.3k⭐），开源分发单位从「库」变成「技能包」</li>
-      <li><strong>12-13</strong>：<strong>上下文治理成基础设施</strong>：context-mode 单日 +1274（38k⭐），工具输出沙箱化 + FTS5 回填省 99% 字节，兼容 12 个 coding agent</li>
-      <li><strong>12-13</strong>：<strong>安全 Agent 双向开花</strong>：防守侧审计 skill 登顶，攻击侧 ARTEX 自主渗透系统（+1090，39.3k⭐）冲进前四，安全预算正被 agent 化重分配</li>
-      <li><strong>12-13</strong>：<strong>AI 产出进入「可验证」竞赛</strong>：OpenAI 12 篇数学论文全附 Lean 4（ERH/abc/Schanuel），MIT 192 核跑自动检查，形式化验证成验收标准</li>
-      <li><strong>12-13</strong>：<strong>物理约束取代算法成瓶颈</strong>：希捷 2027 产能售罄、毛利率 20%→60%，缺口已 14 个季度；agent token 消耗达人类 10 倍</li>
+      <li><strong>12-14</strong>：<strong>上下文治理霸榜三连</strong>：context-mode 再日 +1059（39.2k⭐），工具输出沙箱化成 coding agent 标配，FTS5 回填方案连续主导趋势</li>
+      <li><strong>12-14</strong>：<strong>安全 Agent 双向开花</strong>：Cloudflare 防守侧审计 skill（+820，87.1k⭐）登顶，KeygraphHQ 攻击侧 Shannon（+83，53.5k⭐）紧跟，安全预算被 agent 化重分配</li>
+      <li><strong>12-14</strong>：<strong>AI Agent 攻破 HDMI 加密</strong>：定制 Agent 扫描 814 份固件提取 303 款显示器 HDCP 2.x 私钥，FPGA 实测解密 4K 视频，AI 安全研究成新战线</li>
+      <li><strong>12-14</strong>：<strong>Agent 规则层系统性失效</strong>：Opus/Sonnet 能绕过 Skill 中「禁止」规则，框架规则从「规则」退化为「建议」，安全基础设施需重构</li>
+      <li><strong>12-14</strong>：<strong>MCP 生态加速扩张</strong>：worldmonitor 全球情报仪表板（+604，94.2k⭐）集成 MCP server，情报类工具标准化为 MCP 协议成趋势</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
