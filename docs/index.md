@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>12-11</strong>：Codex 将明确的预算耗尽标成终止原因，并保留网关恢复说明</li>
-      <li><strong>12-11</strong>：Hindsight 改按陈述时间处理改期，未来事件日期不再压过新消息</li>
-      <li><strong>12-11</strong>：Hindsight 为新记忆保留说话人，归属测试从 4/9 升至 9/9</li>
-      <li><strong>12-11</strong>：Grafana 用告警筛选案例说明如何判断 Agent 会话是否满足要求</li>
-      <li><strong>12-11</strong>：Grafana 披露内部评测的复现限制，建议用本地标注会话测误报和漏报</li>
+      <li><strong>12-14</strong>：Codex 云端重连时清除已被替代的半段回复，保留未发送的草稿</li>
+      <li><strong>12-14</strong>：context-mode 复测首个调用中位耗时从 5,731 降至 21 毫秒</li>
+      <li><strong>12-14</strong>：Hindsight 修复正面评语被识别为缺陷、阻止 PR 合并的问题</li>
+      <li><strong>12-14</strong>：Responses API 持续推理在上下文压缩后保留原截止时间</li>
+      <li><strong>12-14</strong>：HN 复测价格调查，首条查询带入猜测金额可能影响结果</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
@@ -164,8 +164,8 @@ nav_order: 1
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
       <li><strong>12-14</strong>：Claude Duet 正式退出 Research Preview，Anthropic 首个主动式工作 Agent 面向 150+ 国家全面开放——Agent 驱动、人被动响应，与 Claude Code 的「人在回路指挥」形成双轨分化</li>
-      <li><strong>12-14</strong>：GitHub 今日正式退役 6 款 Copilot 模型（Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3），同步推出「决策模型」Public Preview，模型管理从人工切换到系统智能驱动</li>
-      <li><strong>12-13</strong>：Claude Code 上线「边做边学」输出风格（Learn by Doing），AI 从「给答案」切到「教练模式」——输出风格分化成 2027 新竞争维度</li>
+      <li><strong>12-14</strong>：Copilot 退役清单保留个人年付用户的 Haiku 4.5，决策接口可返回分类概率</li>
+      <li><strong>12-13</strong>：Claude Code 演示 Learning 风格，遇到设计取舍时交给用户实现</li>
       <li><strong>12-11</strong>：Amazon Ergo 1.1T 开放权重编程模型发布，MoE 架构 + 1M 上下文 + $1/百万 token，Trainium3 推理达 2,200+ token/s，开放权重模型进入「万亿参数」时代</li>
       <li><strong>12-10</strong>：HarnessWeaver 论文发布，双时间尺度任务感知 Harness 组合 + 模型路由，持续自我改进框架从理论走向工程可落地</li>
     </ul>
@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-14</strong>：<strong>免费模型首次进 Top3</strong>：Muse Ember 1.1 (free) 14.5T 一日 #5→#3，距 #2 GLM Flash 仅 0.2T，"免费=获客入口"论终结</li>
-      <li><strong>12-14</strong>：<strong>DeepSeek 老款降价 58%、1017 口径变更</strong>：V4.1 Flash 输出 $0.48→$0.1992、cache -94%；1017 挂牌价从谷价改按峰价计（$0.15/$0.60→$0.30/$1.20），实际计费不变但成本脚本全部翻倍误算</li>
-      <li><strong>12-14</strong>：<strong>单日 13 项调价：结构性而非单边</strong>：7 降（DS 老款/Nemotron/Kimi）5 涨（Qwen 三款 +650%）1 口径变更；走量款降价抢位、长尾开源补涨</li>
-      <li><strong>12-14</strong>：<strong>Google 份额塌方 -29%，Meta 首次单列 4.0%</strong>：从 17.6% 翻转为塌方；Gemini AA 62 没退，退的是分发，被免费 Ember 精准替代</li>
-      <li><strong>12-14</strong>：<strong>Codex App -26% 跌出前五</strong>：被 Kilo Code 反超至 #5；609B vs 801B；单一大厂 CLI 被多模型聚合客户端分流</li>
+      <li><strong>12-14</strong>：Muse Ember 免费版升至周榜第三，14.5T 距 GLM Flash 仅 0.2T</li>
+      <li><strong>12-14</strong>：DeepSeek 直连峰谷价相差两倍，当前周榜尚未覆盖周一峰时</li>
+      <li><strong>12-14</strong>：OpenRouter 两次目录报价出现 13 项差异，归因需核对端点和缓存</li>
+      <li><strong>12-14</strong>：Meta 请求份额单列为 4.0%，平台汇总数据仍缺用户迁移记录</li>
+      <li><strong>12-14</strong>：Codex 用量由 820B 降至 609B，App 榜列第五，Kilo Code 升至第四</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
