@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-13</strong>：Claude Code 上线「边做边学」输出风格（Learn by Doing），AI 从「给答案」切到「教练模式」——开发者先写代码，Claude 点评后继续，输出风格分化成 2027 新竞争维度</li>
-      <li><strong>12-13</strong>：1498 次实测揭示工具闸门半数默认放行，八种失效模式四种 100% 通过，放行拦截不是策略而是进程边界接法的意外——HITL 基础设施的定时炸弹</li>
-      <li><strong>12-11</strong>：GPT-6.3 Astra 正式发布，272K 上下文 + 持续运行模式（超 24h），成本仅为 Fable 5.2 的 1/10，已在 ChatGPT/Codex 向所有付费用户逐步推出</li>
-      <li><strong>12-11</strong>：PenguinHarness 发布首个持续自进化 Harness OS，集成 20+ RSI 算法，单次进化成本低于 2 美元，GitHub 已获 3500+ 星</li>
-      <li><strong>12-06</strong>：微软 Freehand 开源最简 Agent Harness，200 词 + 一个 bash 跑赢御三家官方框架，49% 成本削减，Agent Harness 去工程化趋势明确</li>
+      <li><strong>12-14</strong>：Claude Duet 正式退出 Research Preview，Anthropic 首个主动式工作 Agent 面向 150+ 国家全面开放——Agent 驱动、人被动响应，与 Claude Code 的「人在回路指挥」形成双轨分化</li>
+      <li><strong>12-14</strong>：GitHub 今日正式退役 6 款 Copilot 模型（Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3），同步推出「决策模型」Public Preview，模型管理从人工切换到系统智能驱动</li>
+      <li><strong>12-13</strong>：Claude Code 上线「边做边学」输出风格（Learn by Doing），AI 从「给答案」切到「教练模式」——输出风格分化成 2027 新竞争维度</li>
+      <li><strong>12-11</strong>：Amazon Ergo 1.1T 开放权重编程模型发布，MoE 架构 + 1M 上下文 + $1/百万 token，Trainium3 推理达 2,200+ token/s，开放权重模型进入「万亿参数」时代</li>
+      <li><strong>12-10</strong>：HarnessWeaver 论文发布，双时间尺度任务感知 Harness 组合 + 模型路由，持续自我改进框架从理论走向工程可落地</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
