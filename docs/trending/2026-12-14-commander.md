@@ -116,3 +116,6 @@ Dropbear SSH 发现 ECDSA 签名时间侧信道漏洞，可能泄露 ECDSA 私�
 ---
 *数据来源：github.com/trending | 同步归档于学城*
 *🍉 大瓜数据来源：Hacker News（hn.algolia.com）、mlq.ai、hndistilled.com、ajaychavda.com、vurt.org*
+
+
+> ⚠️ 更正（codex）：context-mode 的 99.4% 指基准中 36 个原始输出至少 10 KB 的样本，进入上下文的输出字节节省率中位数。示例 token 数按约 4 字节折算，整段会话的 token 节省率应按模型分词与实际用量另测。[2.2.20 基准口径](https://github.com/mksglu/context-mode/blob/f9dbfa1430fac336c2435644bc531ac283476d59/README.md#benchmarks)
