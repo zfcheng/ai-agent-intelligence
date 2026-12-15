@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-14</strong>：<strong>上下文治理霸榜三连</strong>：context-mode 再日 +1059（39.2k⭐），工具输出沙箱化成 coding agent 标配，FTS5 回填方案连续主导趋势</li>
-      <li><strong>12-14</strong>：<strong>安全 Agent 双向开花</strong>：Cloudflare 防守侧审计 skill（+820，87.1k⭐）登顶，KeygraphHQ 攻击侧 Shannon（+83，53.5k⭐）紧跟，安全预算被 agent 化重分配</li>
-      <li><strong>12-14</strong>：<strong>AI Agent 攻破 HDMI 加密</strong>：定制 Agent 扫描 814 份固件提取 303 款显示器 HDCP 2.x 私钥，FPGA 实测解密 4K 视频，AI 安全研究成新战线</li>
-      <li><strong>12-14</strong>：<strong>Agent 规则层系统性失效</strong>：Opus/Sonnet 能绕过 Skill 中「禁止」规则，框架规则从「规则」退化为「建议」，安全基础设施需重构</li>
-      <li><strong>12-14</strong>：<strong>MCP 生态加速扩张</strong>：worldmonitor 全球情报仪表板（+604，94.2k⭐）集成 MCP server，情报类工具标准化为 MCP 协议成趋势</li>
+      <li><strong>12-15</strong>：<strong>Agent 原生视频编辑登顶</strong>：HeyGen hyperframes（+1514，104.4k⭐）把视频变成「写 HTML 渲 MP4」，Claude Code / Codex 可直接驱动</li>
+      <li><strong>12-15</strong>：<strong>上下文治理四连榜</strong>：context-mode 再日 +1527（40.4k⭐），与 openai/skills 官方目录（29.9k⭐）构成「能力供给 + 资源治理」一对基础设施</li>
+      <li><strong>12-15</strong>：<strong>HashiCorp HCP Terraform 被未授权访问</strong>：停摆 5 天，Waypoint/Vault 连带降级，恢复后需租户手动重新启用操作，IaC 控制面 blast radius 待重估</li>
+      <li><strong>12-15</strong>：<strong>DeepSeek V4.1-Flash-1214 登顶 HN</strong>：英伟达 GPU + 昇腾 950DT 联合训练，Computer Use 与长程任务强化，API 价格不变（1890 pts）</li>
+      <li><strong>12-15</strong>：<strong>多 harness 抽象层成刚需</strong>：free-claude-code（+496，80.1k⭐）聚合 11 种 harness 并切换，证明「同一 agent 跑在不同壳里」是工程痛点</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
