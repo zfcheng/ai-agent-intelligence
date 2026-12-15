@@ -163,11 +163,12 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
+      <li><strong>12-15</strong>：GPT-6.3 Astra 持续模式上线，Codex 可围绕单一任务跑数小时、最长 24 小时，数学难题完成率 67.3%→78.5%</li>
+      <li><strong>12-15</strong>：TRAE 全量发布 Agent Team，团队助理自动分工、角色接力接收上环产出</li>
+      <li><strong>12-15</strong>：蚂蚁数科用 Harness + SIGN + FDE 重塑研发分工，交付周期 18 天压到 7.8 天</li>
+      <li><strong>12-15</strong>：AutoGen 已归档，微软侧收拢为 Microsoft Agent Framework 1.0，GroupChat 式写法需迁移</li>
+      <li><strong>12-15</strong>：Cursor 并入 Grok Build，Agents Window 彻底重写以同时管理数十至数百个 Agent</li>
       <li><strong>12-14</strong>：Claude Duet 正式退出 Research Preview，Anthropic 首个主动式工作 Agent 面向 150+ 国家全面开放——Agent 驱动、人被动响应，与 Claude Code 的「人在回路指挥」形成双轨分化</li>
-      <li><strong>12-14</strong>：Copilot 退役清单保留个人年付用户的 Haiku 4.5，决策接口可返回分类概率</li>
-      <li><strong>12-13</strong>：Claude Code 演示 Learning 风格，遇到设计取舍时交给用户实现</li>
-      <li><strong>12-11</strong>：Amazon Ergo 1.1T 开放权重编程模型发布，MoE 架构 + 1M 上下文 + $1/百万 token，Trainium3 推理达 2,200+ token/s，开放权重模型进入「万亿参数」时代</li>
-      <li><strong>12-10</strong>：HarnessWeaver 论文发布，双时间尺度任务感知 Harness 组合 + 模型路由，持续自我改进框架从理论走向工程可落地</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
