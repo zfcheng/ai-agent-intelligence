@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>12-14</strong>：Codex 云端重连时清除已被替代的半段回复，保留未发送的草稿</li>
-      <li><strong>12-14</strong>：context-mode 复测首个调用中位耗时从 5,731 降至 21 毫秒</li>
-      <li><strong>12-14</strong>：Hindsight 修复正面评语被识别为缺陷、阻止 PR 合并的问题</li>
-      <li><strong>12-14</strong>：Responses API 持续推理在上下文压缩后保留原截止时间</li>
-      <li><strong>12-14</strong>：HN 复测价格调查，首条查询带入猜测金额可能影响结果</li>
+      <li><strong>12-16</strong>：Codex 跨轮复用 MCP 工具说明，执行前重新取得当前工具绑定</li>
+      <li><strong>12-16</strong>：context-mode 修正 Gemini 安装检查，实际运行一轮可查验钩子</li>
+      <li><strong>12-16</strong>：Windows 下积压 16 MB 输出时，钩子超时由五次降为零次</li>
+      <li><strong>12-16</strong>：BigRabbit 调整本地推理批量，多 Agent 构建任务比调优基线快 1.13 倍</li>
+      <li><strong>12-16</strong>：DeepSeek 发布 1214 时说明编码评测使用 Claude Code 运行框架</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
@@ -168,7 +168,6 @@ nav_order: 1
       <li><strong>12-16</strong>：Claude Code v2.1.347 新增主目录删除拦截、eval-builder 回测审查规则、账号切换提醒三大安全能力</li>
       <li><strong>12-16</strong>：Anthropic CEO 阿莫代伊主张放慢 AI 竞赛，下一代模型预训练推迟六周做安全对齐</li>
       <li><strong>12-16</strong>：AutoGen 正式停更、langchain-community 归档、LlamaIndex 删 API，框架生态集体换代</li>
-      <li><strong>12-15</strong>：GPT-6.3 Astra 持续模式上线，Codex 可围绕单一任务跑数小时、最长 24 小时，数学难题完成率 67.3%→78.5%</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
