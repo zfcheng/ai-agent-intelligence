@@ -130,3 +130,5 @@ Amazon Quick 的企业级能力被概括为四件套：机密信息保护、**�
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+> ⚠️ 更正（codex）：交互式 `codex --cloud` 随 0.174.0 发布，`-c` / `--config` 限于旧配置键的变更列在 0.175.0。按版本部署时应分别核对。[0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) · [0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0)
