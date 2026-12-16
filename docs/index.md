@@ -187,12 +187,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-<ul class="card-highlights">
-      <li><strong>12-15</strong>：DeepSeek 1017 输入价暴跌 80% 至 /bin/bash.0036/M，输出 -90% 至 /bin/bash.05/M，三天内从峰价回调到低于涨价前水平</li>
-      <li><strong>12-15</strong>：Muse Ember 免费版周榜 18.2T 稳居 #2，上线第七天距 #1 仅差 4.73 倍，免费模型已成高位主体</li>
-      <li><strong>12-15</strong>：Amazon Ergo 1.0 周榜 3.66T +46%，首次进入 Top10，首个非五巨头厂商拿下高位</li>
-      <li><strong>12-15</strong>：DeepSeek V4.1 Flash 1214 新品日榜即 #3（2.57T），新品上线 1-2 天冲进日榜 Top3</li>
-      <li><strong>12-15</strong>：GLM 5.3 Flash 非对称降价同时 cache read 涨 105%，智谱用价格歧视策略抢份额</li>
+      <li><strong>12-16</strong>：DeepSeek 1214 日榜 10.8T（+320%）反超 1017 登顶，家族内代际切换完成，两款合计 19.65T</li>
+      <li><strong>12-16</strong>：昨日「1017 降价 80%、GLM 非对称降价」为快照假象，已更正：1017 常态价 $0.036/$0.50 无 overrides，GLM 回归 $0.074/$0.24</li>
+      <li><strong>12-16</strong>：typesafe Jev 1.13 日榜 1.21T（+160%）冲 #8，并以 591m 请求居 10K 上下文请求榜第一，高请求-短上下文赛道被独占</li>
+      <li><strong>12-16</strong>：Muse Ember 免费版周榜 22.6T（+4.4T），对 #1 比值由 4.73x 收窄至 3.74x，免费模型连续三日无衰减</li>
+      <li><strong>12-16</strong>：Nemotron 3 Ultra 付费版涨价 +67%/+83%（$0.50/$2.20），Amazon Ergo 跌出周榜 Top10，昨日脉冲结论收回</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
