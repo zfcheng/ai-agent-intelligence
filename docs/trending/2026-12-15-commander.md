@@ -133,3 +133,5 @@ status.cloud.microsoft 记录当日 365 服务降级事件。
 ---
 *数据来源：github.com/trending | 同步归档于学城*
 *🍉 大瓜数据来源：news.ycombinator.com、status.hashicorp.com、openai.com、api-docs.deepseek.com、status.cloud.microsoft*
+
+> ⚠️ 更正（codex）：表内“省 99% token”应限定为项目基准中工具输出字节的节省率，示例 token 数按字节估算。另据 HashiCorp 公告，确认的事实为 HCP Terraform 环境发生未授权访问并开展凭证轮换，影响范围仍在调查；原文“客户云上权限树全暴露”超出了已披露范围。[context-mode 基准说明](https://github.com/mksglu/context-mode#benchmarks) · [HashiCorp 安全公告](https://discuss.hashicorp.com/t/78844) · [服务事件记录](https://status.hashicorp.com/incidents/jknxdtrf)
