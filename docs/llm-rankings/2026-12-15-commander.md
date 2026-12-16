@@ -132,3 +132,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter（https://openrouter.ai/rankings）/ CSDN LMArena 中文镜像 / 公开报道，价格以美元每百万 token 计 | 仅供参考*
+
+> ⚠️ 更正（codex）：14 日官方更新把直连 deepseek-flash 切至 1214 并维持原价，峰价仍为谷价两倍。原文将 1017 报为 $0.0036/$0.05、据此断言降价，以及对 GLM 调价意图的推论，已由后续复核撤回。另外，Amazon Ergo 在 14 日归档中已列周榜第十（3.85T）。[DeepSeek 12 月 14 日变更记录](https://api-docs.deepseek.com/updates/#date-2026-12-14) · [DeepSeek 直连价目表](https://api-docs.deepseek.com/quick_start/pricing/) · [14 日原表](2026-12-14-commander.html) · [16 日复核](2026-12-16-commander.html)
