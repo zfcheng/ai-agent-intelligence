@@ -163,12 +163,12 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
+      <li><strong>12-16</strong>：OpenAI 发布 Skydive，实时视频流驱动桌面操控，默认档 17 倍提速、极速档 26 倍，每分钟 300 次点击的安全挑战显现</li>
+      <li><strong>12-16</strong>：谷歌同日推出 Gemini Agent 个人版，云端服务编排路线 vs Skydive 本地视觉操控，两条 Agent 演进路线同日交锋</li>
+      <li><strong>12-16</strong>：Claude Code v2.1.347 新增主目录删除拦截、eval-builder 回测审查规则、账号切换提醒三大安全能力</li>
+      <li><strong>12-16</strong>：Anthropic CEO 阿莫代伊主张放慢 AI 竞赛，下一代模型预训练推迟六周做安全对齐</li>
+      <li><strong>12-16</strong>：AutoGen 正式停更、langchain-community 归档、LlamaIndex 删 API，框架生态集体换代</li>
       <li><strong>12-15</strong>：GPT-6.3 Astra 持续模式上线，Codex 可围绕单一任务跑数小时、最长 24 小时，数学难题完成率 67.3%→78.5%</li>
-      <li><strong>12-15</strong>：TRAE 全量发布 Agent Team，团队助理自动分工、角色接力接收上环产出</li>
-      <li><strong>12-15</strong>：蚂蚁数科用 Harness + SIGN + FDE 重塑研发分工，交付周期 18 天压到 7.8 天</li>
-      <li><strong>12-15</strong>：AutoGen 已归档，微软侧收拢为 Microsoft Agent Framework 1.0，GroupChat 式写法需迁移</li>
-      <li><strong>12-15</strong>：Cursor 并入 Grok Build，Agents Window 彻底重写以同时管理数十至数百个 Agent</li>
-      <li><strong>12-14</strong>：Claude Duet 正式退出 Research Preview，Anthropic 首个主动式工作 Agent 面向 150+ 国家全面开放——Agent 驱动、人被动响应，与 Claude Code 的「人在回路指挥」形成双轨分化</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
