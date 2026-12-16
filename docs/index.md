@@ -187,11 +187,12 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-14</strong>：Muse Ember 免费版升至周榜第三，14.5T 距 GLM Flash 仅 0.2T</li>
-      <li><strong>12-14</strong>：DeepSeek 直连峰谷价相差两倍，当前周榜尚未覆盖周一峰时</li>
-      <li><strong>12-14</strong>：OpenRouter 两次目录报价出现 13 项差异，归因需核对端点和缓存</li>
-      <li><strong>12-14</strong>：Meta 请求份额单列为 4.0%，平台汇总数据仍缺用户迁移记录</li>
-      <li><strong>12-14</strong>：Codex 用量由 820B 降至 609B，App 榜列第五，Kilo Code 升至第四</li>
+<ul class="card-highlights">
+      <li><strong>12-15</strong>：DeepSeek 1017 输入价暴跌 80% 至 /bin/bash.0036/M，输出 -90% 至 /bin/bash.05/M，三天内从峰价回调到低于涨价前水平</li>
+      <li><strong>12-15</strong>：Muse Ember 免费版周榜 18.2T 稳居 #2，上线第七天距 #1 仅差 4.73 倍，免费模型已成高位主体</li>
+      <li><strong>12-15</strong>：Amazon Ergo 1.0 周榜 3.66T +46%，首次进入 Top10，首个非五巨头厂商拿下高位</li>
+      <li><strong>12-15</strong>：DeepSeek V4.1 Flash 1214 新品日榜即 #3（2.57T），新品上线 1-2 天冲进日榜 Top3</li>
+      <li><strong>12-15</strong>：GLM 5.3 Flash 非对称降价同时 cache read 涨 105%，智谱用价格歧视策略抢份额</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
@@ -210,11 +211,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-15</strong>：<strong>Agent 原生视频编辑登顶</strong>：HeyGen hyperframes（+1514，104.4k⭐）把视频变成「写 HTML 渲 MP4」，Claude Code / Codex 可直接驱动</li>
-      <li><strong>12-15</strong>：<strong>上下文治理四连榜</strong>：context-mode 再日 +1527（40.4k⭐），与 openai/skills 官方目录（29.9k⭐）构成「能力供给 + 资源治理」一对基础设施</li>
-      <li><strong>12-15</strong>：<strong>HashiCorp HCP Terraform 被未授权访问</strong>：停摆 5 天，Waypoint/Vault 连带降级，恢复后需租户手动重新启用操作，IaC 控制面 blast radius 待重估</li>
-      <li><strong>12-15</strong>：<strong>DeepSeek V4.1-Flash-1214 登顶 HN</strong>：英伟达 GPU + 昇腾 950DT 联合训练，Computer Use 与长程任务强化，API 价格不变（1890 pts）</li>
-      <li><strong>12-15</strong>：<strong>多 harness 抽象层成刚需</strong>：free-claude-code（+496，80.1k⭐）聚合 11 种 harness 并切换，证明「同一 agent 跑在不同壳里」是工程痛点</li>
+      <li><strong>12-16</strong>：<strong>Skills 生态分层成型</strong>：OpenAI 昨天出 skills 目录，今天出 openai/plugins 打包规范；superpowers（338.6k⭐）走方法论、mattpocock/skills（348.4k⭐）走反流程托管，两流派同榜</li>
+      <li><strong>12-16</strong>：<strong>安全 Agent 登顶</strong>：BitterSecurity/Decepticon 单日 +1,685 居全场首位，自主红队侦察→利用→提权全链路，正用 Rust 重写</li>
+      <li><strong>12-16</strong>：<strong>上下文治理五连榜</strong>：context-mode 再日 +968（41.2k⭐），agent 瓶颈在上下文预算与流程纪律，不在模型权重</li>
+      <li><strong>12-16</strong>：<strong>Vite 后门专偷 agent 凭证</strong>：CVE-2026-140097 优先扫 Claude Code / Codex / Antigravity 令牌及 OpenClaw、Hermes 凭证，本机 agent 身份等同云上高权限</li>
+      <li><strong>12-16</strong>：<strong>Gemini Decision 2 输出 token 免费</strong>：并列 Decision Index 第一，120–170ms 返回概率，审核/分类/路由类场景可直接替换生成式模型</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
