@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-16</strong>：<strong>Skills 生态分层成型</strong>：OpenAI 昨天出 skills 目录，今天出 openai/plugins 打包规范；superpowers（338.6k⭐）走方法论、mattpocock/skills（348.4k⭐）走反流程托管，两流派同榜</li>
-      <li><strong>12-16</strong>：<strong>安全 Agent 登顶</strong>：BitterSecurity/Decepticon 单日 +1,685 居全场首位，自主红队侦察→利用→提权全链路，正用 Rust 重写</li>
-      <li><strong>12-16</strong>：<strong>上下文治理五连榜</strong>：context-mode 再日 +968（41.2k⭐），agent 瓶颈在上下文预算与流程纪律，不在模型权重</li>
-      <li><strong>12-16</strong>：<strong>Vite 后门专偷 agent 凭证</strong>：CVE-2026-140097 优先扫 Claude Code / Codex / Antigravity 令牌及 OpenClaw、Hermes 凭证，本机 agent 身份等同云上高权限</li>
-      <li><strong>12-16</strong>：<strong>Gemini Decision 2 输出 token 免费</strong>：并列 Decision Index 第一，120–170ms 返回概率，审核/分类/路由类场景可直接替换生成式模型</li>
+      <li><strong>12-17</strong>：<strong>Rust 成为 AI Agent 新基座</strong>：Decepticon（+1,685）、horizon（+1,102）、rusty-teams（+942）三 Rust 项目霸榜 Top 6，内存安全+高性能=Agent 安全刚需</li>
+      <li><strong>12-17</strong>：<strong>Hyperframes 开源 AI 视频编辑</strong>：heygen 开源视频编辑器 +1,382 星，AI 视频编辑从大厂垄断走向开源民主化</li>
+      <li><strong>12-17</strong>：<strong>中文 AI 生态加速</strong>：Claude Code 最佳实践中文仓库 +986 星、CowAgent +487 星，国产 Agent 框架从"能用"迈向"好用"</li>
+      <li><strong>12-17</strong>：<strong>Allstate 遭 AI 持续攻击</strong>：保险公司系统被 AI 工具不间断攻击，安全 Agent 既是护城河也是最大威胁</li>
+      <li><strong>12-17</strong>：<strong>Anna's Archive 宣布关闭</strong>：全球最大电子书影子图书馆因法律压力即将关闭，社区震动</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
