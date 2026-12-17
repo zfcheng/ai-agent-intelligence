@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-16</strong>：DeepSeek 1214 日榜 10.8T（+320%）反超 1017 登顶，家族内代际切换完成，两款合计 19.65T</li>
-      <li><strong>12-16</strong>：昨日「1017 降价 80%、GLM 非对称降价」为快照假象，已更正：1017 常态价 $0.036/$0.50 无 overrides，GLM 回归 $0.074/$0.24</li>
-      <li><strong>12-16</strong>：typesafe Jev 1.13 日榜 1.21T（+160%）冲 #8，并以 591m 请求居 10K 上下文请求榜第一，高请求-短上下文赛道被独占</li>
-      <li><strong>12-16</strong>：Muse Ember 免费版周榜 22.6T（+4.4T），对 #1 比值由 4.73x 收窄至 3.74x，免费模型连续三日无衰减</li>
-      <li><strong>12-16</strong>：Nemotron 3 Ultra 付费版涨价 +67%/+83%（$0.50/$2.20），Amazon Ergo 跌出周榜 Top10，昨日脉冲结论收回</li>
+      <li><strong>12-17</strong>：<strong>Muse Ember 1.1 免费版下架转付费 $0.07/$0.35</strong>，周榜 #3 的 22.4T 流量当日日榜 -78%，免费层变现闸门首次落下</li>
+      <li><strong>12-17</strong>：DeepSeek 1214 日榜 23.3T（+116%）达 1017 的 3.34x，占其周榜 43.9%（昨日仅 14.7%），家族三款吃掉 Top10 的 64%</li>
+      <li><strong>12-17</strong>：DeepSeek 1017 周总量 84.6T→79.5T 首次环比下降，价格 8 日内 $0.036/$0.30 轮换，昨日「永久低价」结论收回</li>
+      <li><strong>12-17</strong>：typesafe Jev 1.13 周榜 4.35T（+41%）首次进 Top10，请求量 591m 已是 1017 的 1.43 倍，轻推理赛道拿到结构位</li>
+      <li><strong>12-17</strong>：智谱高端化提速，GLM 5.4 日榜 1.03T（+149%）冲 #7，而 GLM 5.3 Flash 周榜 -15% 跌至 #5</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
