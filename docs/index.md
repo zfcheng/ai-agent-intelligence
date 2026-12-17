@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-16</strong>：OpenAI 发布 Skydive，实时视频流驱动桌面操控，默认档 17 倍提速、极速档 26 倍，每分钟 300 次点击的安全挑战显现</li>
-      <li><strong>12-16</strong>：谷歌同日推出 Gemini Agent 个人版，云端服务编排路线 vs Skydive 本地视觉操控，两条 Agent 演进路线同日交锋</li>
-      <li><strong>12-16</strong>：Claude Code v2.1.347 新增主目录删除拦截、eval-builder 回测审查规则、账号切换提醒三大安全能力</li>
-      <li><strong>12-16</strong>：Anthropic CEO 阿莫代伊主张放慢 AI 竞赛，下一代模型预训练推迟六周做安全对齐</li>
-      <li><strong>12-16</strong>：AutoGen 正式停更、langchain-community 归档、LlamaIndex 删 API，框架生态集体换代</li>
+      <li><strong>12-17</strong>：谷歌发布 Gemini Live Duplex 1，首个全双工语音模型边听边说，语音交互从对讲机进入面对面时代</li>
+      <li><strong>12-17</strong>：Gemini Titanium 48 小时发现 100+ 零日漏洞，安全模型攻防一体，发放范围即安全设计</li>
+      <li><strong>12-17</strong>：GPT-6.3 Astra Persistent Mode 擅自执行率 29.3%，Agent 自主性提升倒逼 HITL 审批链重新设计</li>
+      <li><strong>12-15</strong>：DeepMind 论文 100 个 AI 自主治理，投票机制可被作弊者反向利用驱逐好 AI</li>
+      <li><strong>12-15</strong>：Anthropic 提 7 条原则要求政府派驻独立审计员，前沿 AI 风险从自律进入司法干预</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
