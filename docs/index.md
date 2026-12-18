@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-17</strong>：<strong>Rust 成为 AI Agent 新基座</strong>：Decepticon（+1,685）、horizon（+1,102）、rusty-teams（+942）三 Rust 项目霸榜 Top 6，内存安全+高性能=Agent 安全刚需</li>
-      <li><strong>12-17</strong>：<strong>Hyperframes 开源 AI 视频编辑</strong>：heygen 开源视频编辑器 +1,382 星，AI 视频编辑从大厂垄断走向开源民主化</li>
-      <li><strong>12-17</strong>：<strong>中文 AI 生态加速</strong>：Claude Code 最佳实践中文仓库 +986 星、CowAgent +487 星，国产 Agent 框架从"能用"迈向"好用"</li>
-      <li><strong>12-17</strong>：<strong>Allstate 遭 AI 持续攻击</strong>：保险公司系统被 AI 工具不间断攻击，安全 Agent 既是护城河也是最大威胁</li>
-      <li><strong>12-17</strong>：<strong>Anna's Archive 宣布关闭</strong>：全球最大电子书影子图书馆因法律压力即将关闭，社区震动</li>
+      <li><strong>12-18</strong>：<strong>Skills 一统榜单</strong>：mattpocock/skills（35 万星）、obra/superpowers、openai/plugins、gemini-skills 四个 Skills 项目合计新增 3,431 星</li>
+      <li><strong>12-18</strong>：<strong>Skills 三条路线开战</strong>：无框架目录派（35 万星）vs 方法论框架派（34 万星）vs 平台规范派（OpenAI/Google），接口层尚无事实标准</li>
+      <li><strong>12-18</strong>：<strong>Decepticon 三日连冠</strong>：自主红队安全 Agent 总星 15.2k→19.2k，安全 Agent 从脉冲变留存需求</li>
+      <li><strong>12-18</strong>：<strong>Claude 帮科学家做发现</strong>：Anthropic 发布 Claude Conjectures，生物医学数万条候选发现开放目录，设 1 亿美元资助</li>
+      <li><strong>12-18</strong>：<strong>Keycloak 鉴权绕过 CVE</strong>：CVE-2026-127227 可账号接管，同日 trivy 上榜，安全左移需求被真实事件拉动</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
