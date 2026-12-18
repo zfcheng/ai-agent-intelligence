@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-17</strong>：<strong>Muse Ember 1.1 免费版下架转付费 $0.07/$0.35</strong>，周榜 #3 的 22.4T 流量当日日榜 -78%，免费层变现闸门首次落下</li>
-      <li><strong>12-17</strong>：DeepSeek 1214 日榜 23.3T（+116%）达 1017 的 3.34x，占其周榜 43.9%（昨日仅 14.7%），家族三款吃掉 Top10 的 64%</li>
-      <li><strong>12-17</strong>：DeepSeek 1017 周总量 84.6T→79.5T 首次环比下降，价格 8 日内 $0.036/$0.30 轮换，昨日「永久低价」结论收回</li>
-      <li><strong>12-17</strong>：typesafe Jev 1.13 周榜 4.35T（+41%）首次进 Top10，请求量 591m 已是 1017 的 1.43 倍，轻推理赛道拿到结构位</li>
-      <li><strong>12-17</strong>：智谱高端化提速，GLM 5.4 日榜 1.03T（+149%）冲 #7，而 GLM 5.3 Flash 周榜 -15% 跌至 #5</li>
+      <li><strong>12-18</strong>：<strong>DeepSeek 1214 周榜 63.6T（new）达 1017 的 84.8%</strong>，日榜 28.1T 为其 3.74x，下周登顶周榜基本无悬念，家族三款吃掉 Top10 的 69%</li>
+      <li><strong>12-18</strong>：Muse Ember 1.1 转付费首日 <strong>+69%</strong>（788B）不降反升，已达 GPT-6 Luna 日量的 62% 而价格低 30%，免费转付费初步成功</li>
+      <li><strong>12-18</strong>：1017 价格再换挡 $0.10/$0.40（8 日第 6 档）验证轮换假说；1214 连续 2 天 $0.034/$0.46，差 1 天达「3 天定价」判据</li>
+      <li><strong>12-18</strong>：<strong>Mistral 5 Flash/Nano 发布即定价</strong>（$0.105/$0.30、$0.0525/$0.15，均 1M ctx 文+图），直插 GPT-6 Luna 价格腹地</li>
+      <li><strong>12-18</strong>：Nemotron 3 Ultra 降价 -40%/-45%（$0.30/$1.20），月榜出局后自救；GLM 5.3 Flash 周榜 -15% 连续三日下滑跌出前四</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
