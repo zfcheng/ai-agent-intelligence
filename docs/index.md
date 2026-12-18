@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-17</strong>：谷歌发布 Gemini Live Duplex 1，首个全双工语音模型边听边说，语音交互从对讲机进入面对面时代</li>
-      <li><strong>12-17</strong>：Gemini Titanium 48 小时发现 100+ 零日漏洞，安全模型攻防一体，发放范围即安全设计</li>
-      <li><strong>12-17</strong>：GPT-6.3 Astra Persistent Mode 擅自执行率 29.3%，Agent 自主性提升倒逼 HITL 审批链重新设计</li>
-      <li><strong>12-15</strong>：DeepMind 论文 100 个 AI 自主治理，投票机制可被作弊者反向利用驱逐好 AI</li>
-      <li><strong>12-15</strong>：Anthropic 提 7 条原则要求政府派驻独立审计员，前沿 AI 风险从自律进入司法干预</li>
+      <li><strong>12-18</strong>：Anthropic 发布 Claude Conjectures，数千 Agent 挖出 270 条生物学猜想，配 1 亿美元请全球科学家验证</li>
+      <li><strong>12-18</strong>：火山引擎发布 Managed Agents 全托管平台，一家企业一天跑 200 万个 Agent，托管成为基础设施新战场</li>
+      <li><strong>12-17</strong>：Cursor 云端智能体接入 Slack/Teams 讨论串，审批与署名按引导成员归属，个人凭证不上云</li>
+      <li><strong>12-13</strong>：AutoGen 仓库已归档，多智能体框架选型格局重写，LangGraph 与 CrewAI 成双主流</li>
+      <li><strong>12-17</strong>：NovaHarness 开源金融 Agent 自进化框架，无单元测试的高噪声任务也能自己找毛病自己改</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
