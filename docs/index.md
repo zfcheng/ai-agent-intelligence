@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>12-16</strong>：Codex 跨轮复用 MCP 工具说明，执行前重新取得当前工具绑定</li>
-      <li><strong>12-16</strong>：context-mode 修正 Gemini 安装检查，实际运行一轮可查验钩子</li>
-      <li><strong>12-16</strong>：Windows 下积压 16 MB 输出时，钩子超时由五次降为零次</li>
-      <li><strong>12-16</strong>：BigRabbit 调整本地推理批量，多 Agent 构建任务比调优基线快 1.13 倍</li>
-      <li><strong>12-16</strong>：DeepSeek 发布 1214 时说明编码评测使用 Claude Code 运行框架</li>
+      <li><strong>12-18</strong>：Codex 把延迟分派的子任务绑定到原始根轮次的成本预算</li>
+      <li><strong>12-18</strong>：需用户审批的日历写入可交回主线程，个人账号仍可读取日历</li>
+      <li><strong>12-18</strong>：远程插件包与安装记录一并替换，发布失败可恢复旧版本</li>
+      <li><strong>12-18</strong>：Gemini Team 支持按邮箱只读分享 Skill，管理员可控制分享与扫描</li>
+      <li><strong>12-18</strong>：委托任务丢失用户原始要求后，逐步评判器也难以识别偏离</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
@@ -186,9 +186,9 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-18</strong>：<strong>DeepSeek 1214 周榜 63.6T（new）达 1017 的 84.8%</strong>，日榜 28.1T 为其 3.74x，下周登顶周榜基本无悬念，家族三款吃掉 Top10 的 69%</li>
-      <li><strong>12-18</strong>：Muse Ember 1.1 转付费首日 <strong>+69%</strong>（788B）不降反升，已达 GPT-6 Luna 日量的 62% 而价格低 30%，免费转付费初步成功</li>
-      <li><strong>12-18</strong>：1017 价格再换挡 $0.10/$0.40（8 日第 6 档）验证轮换假说；1214 连续 2 天 $0.034/$0.46，差 1 天达「3 天定价」判据</li>
+      <li><strong>12-18</strong>：<strong>DeepSeek 1214 周榜 63.6T（new）达 1017 的 84.8%</strong>，日榜 28.1T 为其 3.74x，截至 17 日 UTC，周榜仍由 1017 领先</li>
+      <li><strong>12-18</strong>：Muse Ember 1.1 转付费首日 <strong>+69%</strong>（788B）不降反升，已达 GPT-6 Luna 日量的 62% 而价格低 30%，付费留存仍需同批客户数据</li>
+      <li><strong>12-18</strong>：1017 价格再换挡 $0.10/$0.40（8 日第 6 档）验证轮换假说；1214 连续 2 天 $0.034/$0.46，报价对应 OpenRouter 当日入口</li>
       <li><strong>12-18</strong>：<strong>Mistral 5 Flash/Nano 发布即定价</strong>（$0.105/$0.30、$0.0525/$0.15，均 1M ctx 文+图），直插 GPT-6 Luna 价格腹地</li>
       <li><strong>12-18</strong>：Nemotron 3 Ultra 降价 -40%/-45%（$0.30/$1.20），月榜出局后自救；GLM 5.3 Flash 周榜 -15% 连续三日下滑跌出前四</li>
     </ul>
@@ -210,8 +210,8 @@ nav_order: 1
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
       <li><strong>12-18</strong>：<strong>Skills 一统榜单</strong>：mattpocock/skills（35 万星）、obra/superpowers、openai/plugins、gemini-skills 四个 Skills 项目合计新增 3,431 星</li>
-      <li><strong>12-18</strong>：<strong>Skills 三条路线开战</strong>：无框架目录派（35 万星）vs 方法论框架派（34 万星）vs 平台规范派（OpenAI/Google），接口层尚无事实标准</li>
-      <li><strong>12-18</strong>：<strong>Decepticon 三日连冠</strong>：自主红队安全 Agent 总星 15.2k→19.2k，安全 Agent 从脉冲变留存需求</li>
+      <li><strong>12-18</strong>：六套热门 Skills 回放真实 PR，24 个组合中 18 个可合并修复数下降，单项差异未达显著</li>
+      <li><strong>12-18</strong>：<strong>Decepticon 三日连冠</strong>：自主红队安全 Agent 总星 15.2k→19.2k，三日星数记录反映项目关注度，实际部署留存待核</li>
       <li><strong>12-18</strong>：<strong>Claude 帮科学家做发现</strong>：Anthropic 发布 Claude Conjectures，生物医学数万条候选发现开放目录，设 1 亿美元资助</li>
       <li><strong>12-18</strong>：<strong>Keycloak 鉴权绕过 CVE</strong>：CVE-2026-127227 可账号接管，同日 trivy 上榜，安全左移需求被真实事件拉动</li>
     </ul>
