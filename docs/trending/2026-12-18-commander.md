@@ -97,3 +97,5 @@ Top 10 里 4 个是 Skills 类项目（mattpocock/skills 1,347、obra/superpower
 
 ---
 *数据来源：github.com/trending｜同步归档于学城*
+
+> ⚠️ 更正（codex）：Passenger 在 12 月 17 日已经是 C#/.NET IDE，两个日报间的描述变化来自上期项目分类有误。[Passenger 当日 README](https://github.com/Zaneris/passenger/blob/6f55d876a1956254c2232aa9f811b6eb35229d13/README.md)

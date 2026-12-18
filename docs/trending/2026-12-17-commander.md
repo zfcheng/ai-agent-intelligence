@@ -92,3 +92,5 @@ tags:
 
 ---
 *数据来源：github.com/trending｜同步归档于学城*
+
+> ⚠️ 更正（codex）：据报告当日的项目快照，Passenger 是带调试器与性能分析器的 C#/.NET IDE；Horizon 是 Minecraft 26.3 的 Rust 重写。这两条分类影响了旅行 Agent 和 Rust Agent 框架的趋势判断。[Passenger 当日 README](https://github.com/Zaneris/passenger/blob/6f55d876a1956254c2232aa9f811b6eb35229d13/README.md) · [Horizon 当日 README](https://github.com/horizon-rust/horizon/blob/2da1c007d805b4090fc10812762944a3d1a59667/README.md) GitHub 的项目元数据将 Decepticon 主语言列为 Python，原文据此计入 Rust 项目的样本数也需下调。[GitHub 项目元数据](https://api.github.com/repos/BitterSecurity/Decepticon)
