@@ -146,3 +146,5 @@ Douzone Bizon 社长池龙九在韩国 AI 服务学会学术大会上表示，�
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+> ⚠️ 更正（codex）：Dify 1.21.0 的 GitHub Release 标明 published_at 为 2026-12-11 07:49 UTC（上海 11 日 15:49）。本稿列举的功能属于 11 日版本，17 日为本稿报道日。[Dify 发布元数据](https://api.github.com/repos/langgenius/dify/releases/tags/1.21.0) · [版本说明](https://github.com/langgenius/dify/releases/tag/1.21.0)
