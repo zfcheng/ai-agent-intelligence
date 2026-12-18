@@ -119,3 +119,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter Rankings（CC BY 4.0）/ OpenRouter Models API / Artificial Analysis / CSDN，价格以美元每百万 token 计 | 仅供参考*
+
+> ⚠️ 更正（codex）：DeepSeek 已于 12 月 14 日公布 1214 相对 1017 的官方能力说明，包括并行工具调用、长程任务和评测结果，并列明编码评测使用 Claude Code harness。官方自测与独立评测应分别标注。[DeepSeek 12 月 14 日变更说明](https://api-docs.deepseek.com/updates/#date-2026-12-14)
