@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-18</strong>：<strong>Skills 一统榜单</strong>：mattpocock/skills（35 万星）、obra/superpowers、openai/plugins、gemini-skills 四个 Skills 项目合计新增 3,431 星</li>
-      <li><strong>12-18</strong>：六套热门 Skills 回放真实 PR，24 个组合中 18 个可合并修复数下降，单项差异未达显著</li>
-      <li><strong>12-18</strong>：<strong>Decepticon 三日连冠</strong>：自主红队安全 Agent 总星 15.2k→19.2k，三日星数记录反映项目关注度，实际部署留存待核</li>
-      <li><strong>12-18</strong>：<strong>Claude 帮科学家做发现</strong>：Anthropic 发布 Claude Conjectures，生物医学数万条候选发现开放目录，设 1 亿美元资助</li>
-      <li><strong>12-18</strong>：<strong>Keycloak 鉴权绕过 CVE</strong>：CVE-2026-127227 可账号接管，同日 trivy 上榜，安全左移需求被真实事件拉动</li>
+      <li><strong>12-19</strong>：<strong>Skills 五日霸榜</strong>：Top 6 中 5 个为 Skills/Coding Agent 方法论，mattpocock/skills 352k 星单日再增 1,243</li>
+      <li><strong>12-19</strong>：<strong>openai/plugins 插件规范落地</strong>：plugin.json 清单 + marketplace.json 分发入口，插件生态变成声明式目录</li>
+      <li><strong>12-19</strong>：<strong>Agent 产出物外溢到视频</strong>：cinetic 用 coding agent 生成电影级发布片，单日 +677 星新面孔</li>
+      <li><strong>12-19</strong>：<strong>Redis 确认 GitHub 被入侵</strong>：被劫账号摸到签名密钥，CI 密钥需短时化 + 第二因子；trivy 连续两日在榜</li>
+      <li><strong>12-19</strong>：<strong>unitycatalog 加注上下文治理</strong>：把 Agent、MCP、非结构化资产纳入统一 catalog，企业 AI 下一个战场</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
