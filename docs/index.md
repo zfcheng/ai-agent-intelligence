@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-18</strong>：<strong>DeepSeek 1214 周榜 63.6T（new）达 1017 的 84.8%</strong>，日榜 28.1T 为其 3.74x，截至 17 日 UTC，周榜仍由 1017 领先</li>
-      <li><strong>12-18</strong>：Muse Ember 1.1 转付费首日 <strong>+69%</strong>（788B）不降反升，已达 GPT-6 Luna 日量的 62% 而价格低 30%，付费留存仍需同批客户数据</li>
-      <li><strong>12-18</strong>：1017 价格再换挡 $0.10/$0.40（8 日第 6 档）验证轮换假说；1214 连续 2 天 $0.034/$0.46，报价对应 OpenRouter 当日入口</li>
-      <li><strong>12-18</strong>：<strong>Mistral 5 Flash/Nano 发布即定价</strong>（$0.105/$0.30、$0.0525/$0.15，均 1M ctx 文+图），直插 GPT-6 Luna 价格腹地</li>
-      <li><strong>12-18</strong>：Nemotron 3 Ultra 降价 -40%/-45%（$0.30/$1.20），月榜出局后自救；GLM 5.3 Flash 周榜 -15% 连续三日下滑跌出前四</li>
+      <li><strong>12-19</strong>：<strong>👑 DeepSeek 1214 周榜 85.1T（new）正式登顶</strong>，首周即达 1017（66.6T，-9% 首次转跌）的 1.28 倍，DS 家族占 Top10 总量 72.7%</li>
+      <li><strong>12-19</strong>：<strong>GLM 5.3 Flash 输入价 -43%</strong>（$0.074→$0.042），周榜 -26% 跌 #5 后自救反击；$0.04-0.08 档五款 1M ctx 模型绞杀开始</li>
+      <li><strong>12-19</strong>：<strong>Mistral 5 Flash/Nano 上线次日再降 20%</strong>（Flash $0.084/$0.24、Nano $0.042/$0.12），直插 GPT-6 Luna 价格腹地</li>
+      <li><strong>12-19</strong>：Kimi K3.1 Pro 周榜 <strong>-27% 加速下跌</strong>但编程支出 11.7%（+3.2pp）#2，量大跌钱在涨的剪刀差；Google 份额 -29% 靠 Gemini 4 Neon 止血</li>
+      <li><strong>12-19</strong>：<strong>Hermes Agent（2.21T）登顶应用榜超 Claude Code</strong>，开源自托管 Agent 追平商业 Coding Agent；Jev 1.16 上线、Gemini Decision 2（81.4B）进趋势榜</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
