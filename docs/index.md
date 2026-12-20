@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-19</strong>：<strong>Skills 五日霸榜</strong>：Top 6 中 5 个为 Skills/Coding Agent 方法论，mattpocock/skills 352k 星单日再增 1,243</li>
-      <li><strong>12-19</strong>：<strong>openai/plugins 插件规范落地</strong>：plugin.json 清单 + marketplace.json 分发入口，插件生态变成声明式目录</li>
-      <li><strong>12-19</strong>：<strong>Agent 产出物外溢到视频</strong>：cinetic 用 coding agent 生成电影级发布片，单日 +677 星新面孔</li>
-      <li><strong>12-19</strong>：<strong>Redis 确认 GitHub 被入侵</strong>：被劫账号摸到签名密钥，CI 密钥需短时化 + 第二因子；trivy 连续两日在榜</li>
-      <li><strong>12-19</strong>：<strong>unitycatalog 加注上下文治理</strong>：把 Agent、MCP、非结构化资产纳入统一 catalog，企业 AI 下一个战场</li>
+      <li><strong>12-20</strong>：<strong>Anthropic 四连炸</strong>：科学自由指控 2,046 分 + Opus 5.5 拒做生物代码 + 官方收紧研究护栏，谁决定模型能干什么成焦点</li>
+      <li><strong>12-20</strong>：<strong>MITNC 反许可证</strong>："除 Anthropic 外全员 MIT"，9 小时 1,696 分 + 2.1k 星，开源许可证首次武器化回击模型厂商</li>
+      <li><strong>12-20</strong>：<strong>本地/隐私回潮</strong>：anarlog 本地会议 AI 单日 24 → 595 星暴涨，ds4 提供 DeepSeek 4 三后端本地引擎</li>
+      <li><strong>12-20</strong>：<strong>cinetic 登顶</strong>：Agent 执导电影级发布片 +1,319 星登顶，产出物从代码扩展到视频物料</li>
+      <li><strong>12-20</strong>：<strong>1Password 假面试被钓</strong>：零 0day 社工链偷 GitHub token、未审分支上线，CI 密钥隔离再敲警钟</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
