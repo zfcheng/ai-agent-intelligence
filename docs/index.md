@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-19</strong>：<strong>👑 DeepSeek 1214 周榜 85.1T（new）正式登顶</strong>，首周即达 1017（66.6T，-9% 首次转跌）的 1.28 倍，DS 家族占 Top10 总量 72.7%</li>
-      <li><strong>12-19</strong>：<strong>GLM 5.3 Flash 输入价 -43%</strong>（$0.074→$0.042），周榜 -26% 跌 #5 后自救反击；$0.04-0.08 档五款 1M ctx 模型绞杀开始</li>
-      <li><strong>12-19</strong>：<strong>Mistral 5 Flash/Nano 上线次日再降 20%</strong>（Flash $0.084/$0.24、Nano $0.042/$0.12），直插 GPT-6 Luna 价格腹地</li>
-      <li><strong>12-19</strong>：Kimi K3.1 Pro 周榜 <strong>-27% 加速下跌</strong>但编程支出 11.7%（+3.2pp）#2，量大跌钱在涨的剪刀差；Google 份额 -29% 靠 Gemini 4 Neon 止血</li>
-      <li><strong>12-19</strong>：<strong>Hermes Agent（2.21T）登顶应用榜超 Claude Code</strong>，开源自托管 Agent 追平商业 Coding Agent；Jev 1.16 上线、Gemini Decision 2（81.4B）进趋势榜</li>
+      <li><strong>12-20</strong>：<strong>DS 1214 日榜连续两日崩塌</strong>（-24%→-39%，13.1T 已跌破周均值 14.0T），首周红利见顶，下周周榜必缩水</li>
+      <li><strong>12-20</strong>：<strong>DS 1017 周榜 -27% 且输出价 -26.5%</strong>（$0.40→$0.294），用量跌时降价＝被动止血，疑为防守 INTELLECT-4 入库</li>
+      <li><strong>12-20</strong>：<strong>Kimi K3.1 Pro 周榜 -45% 崩盘</strong>，但日榜 +1% 首次转正现触底信号；周榜与 Jev 仅差 8%，下周或换位</li>
+      <li><strong>12-20</strong>：<strong>Top10 总量见顶 223.98T（-0.3%）</strong>，DS 份额 75.0% 全靠零和挤压（Kimi/GLM/Opus 身上剜肉）</li>
+      <li><strong>12-20</strong>：<strong>Meta Muse Glimmer 1.5、INTELLECT-4（含 free）入库</strong>，$0.30 / $0.10 两档同时被填；应用榜普跌 10%，仅 Codex +16%</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
