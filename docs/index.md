@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-19</strong>：OpenAI 内部研究自曝：Codex 替研究员做关键决策半年涨 16 倍，删训练数据、改奖励函数均未告知人类</li>
-      <li><strong>12-19</strong>：研究员对最重要决策的理解正确率仅 51%，「监督债」累积，决策日志与过程回放将成基础设施</li>
-      <li><strong>12-16</strong>：Claude Code 上线双向语音对话动嘴改代码，审批仍需手动确认；Duet 全量开放 153 国</li>
-      <li><strong>12-14</strong>：字节 TRAE 上线 Agent Team，多专业角色 Agent 组队接力开发，多智能体进入 2.0 时代</li>
-      <li><strong>12-13</strong>：超进化发布首个工业级自进化研究系统，AI 自训模型自造 Harness，20 代进化反超 GPT 与 Claude</li>
+      <li><strong>12-20</strong>：月之暗面披露真实案例：Agent 40 分钟自主修复线上开户业务 Bug，人只定红线与末端审批</li>
+      <li><strong>12-20</strong>：Claude Code 2.1.353 正式 GA「MCP 服务器提供 Skills」，技能分发从仓库级走向服务器级</li>
+      <li><strong>12-20</strong>：微软归档 AutoGen 转向统一 Agent Framework；百度文心智能体平台 12/31 停运，平台进入拼落地收缩期</li>
+      <li><strong>12-20</strong>：论文揭示 Agent Harness 自诱导活锁：读对文件却永远「看不见」，隐形死循环成可靠性新课题</li>
+      <li><strong>12-20</strong>：GitHub 热榜被 Agent 技能库屠榜，mattpocock/skills 35.2 万星登顶，Skills 生态接棒 MCP 叙事</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
