@@ -112,3 +112,5 @@ NOCA 的精确调用审批（每次调用附带精确授权范围）与证据门
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+> ⚠️ 更正（codex）：15 万到 2 千 token 的示例原载于 2025 年 11 月 4 日。该数值对应文中的特定工具和任务；本期社区整理或转述的日期不能作为原始实验发布日期。[Anthropic 工程原文](https://www.anthropic.com/research/code-execution-with-mcp)
