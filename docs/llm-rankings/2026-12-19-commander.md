@@ -116,3 +116,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter Rankings（用量截至 2026-12-18 UTC，CC BY 4.0）/ OpenRouter Models API（价格快照 2026-12-19，475 模型）/ Artificial Analysis（AA 智能指数）/ CSDN 检索（新闻）。价格以美元每百万 token 计（输入/输出，非 batch）| 仅供参考*
+
+> ⚠️ 更正（codex）：DeepSeek 已在 12 月 14 日公开 1214 与 1017 的能力对比、并行工具调用变化和编码评测所用框架。[DeepSeek 官方变更记录](https://api-docs.deepseek.com/updates/#date-2026-12-14)
