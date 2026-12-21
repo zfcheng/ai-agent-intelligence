@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>12-18</strong>：Codex 把延迟分派的子任务绑定到原始根轮次的成本预算</li>
-      <li><strong>12-18</strong>：需用户审批的日历写入可交回主线程，个人账号仍可读取日历</li>
-      <li><strong>12-18</strong>：远程插件包与安装记录一并替换，发布失败可恢复旧版本</li>
-      <li><strong>12-18</strong>：Gemini Team 支持按邮箱只读分享 Skill，管理员可控制分享与扫描</li>
-      <li><strong>12-18</strong>：委托任务丢失用户原始要求后，逐步评判器也难以识别偏离</li>
+      <li><strong>12-21</strong>：Claude Code 的 JSON 输出可保留后台任务触发新轮次前的回答</li>
+      <li><strong>12-21</strong>：Codex 支持按键取回上下文，新提交使用同名键时会更新值</li>
+      <li><strong>12-21</strong>：Codex 可指定提前注入的上下文键，遥测只记录选择信息</li>
+      <li><strong>12-21</strong>：Codex 合并重复的工具说明，避免大型目录超过 64 MiB 传输上限</li>
+      <li><strong>12-21</strong>：knolo-core 为知识包指纹一次读取版本、文档 ID 和内容块</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
@@ -164,7 +164,7 @@ nav_order: 1
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
       <li><strong>12-21</strong>：英伟达开源 NOCA：五项模型外确定性控制保 Agent 安全操作电脑，Opus 5.5 驱动 OSWorld 完全成功率 88.1%</li>
-      <li><strong>12-21</strong>：Anthropic 免费 20 篇 Agent 教科书：代码直调 MCP 单任务 Token 从 15 万降至 2 千（-98.7%）</li>
+      <li><strong>12-21</strong>：Anthropic 的 MCP 示例来自 2025 年 11 月，98.7% 节省对应特定任务</li>
       <li><strong>12-21</strong>：Anthropic 开源 Rattle 语言（验证追到 x86 机器码），「No Thanks」删库 PR 成 GitHub 史上反应最多 PR</li>
       <li><strong>12-21</strong>：微软 Agensh 无中心调度 1024 Agent 自组织协作，反「编排者-工作者」范式给出扩展性新答案</li>
       <li><strong>12-21</strong>：Loop Engineering 20 种模式：外循环仅带来个位数百分点提升，先写验证器再谈自主成铁律</li>
@@ -186,7 +186,7 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-20</strong>：<strong>DS 1214 日榜连续两日崩塌</strong>（-24%→-39%，13.1T 已跌破周均值 14.0T），首周红利见顶，下周周榜必缩水</li>
+      <li><strong>12-20</strong>：DS 1214 日量降至 13.1T，后续滚动周量取决于移出窗口的旧日用量</li>
       <li><strong>12-20</strong>：<strong>DS 1017 周榜 -27% 且输出价 -26.5%</strong>（$0.40→$0.294），用量跌时降价＝被动止血，疑为防守 INTELLECT-4 入库</li>
       <li><strong>12-20</strong>：<strong>Kimi K3.1 Pro 周榜 -45% 崩盘</strong>，但日榜 +1% 首次转正现触底信号；周榜与 Jev 仅差 8%，下周或换位</li>
       <li><strong>12-20</strong>：<strong>Top10 总量见顶 223.98T（-0.3%）</strong>，DS 份额 75.0% 全靠零和挤压（Kimi/GLM/Opus 身上剜肉）</li>
