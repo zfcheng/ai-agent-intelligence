@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-20</strong>：<strong>Anthropic 四连炸</strong>：科学自由指控 2,046 分 + Opus 5.5 拒做生物代码 + 官方收紧研究护栏，谁决定模型能干什么成焦点</li>
-      <li><strong>12-20</strong>：<strong>MITNC 反许可证</strong>："除 Anthropic 外全员 MIT"，9 小时 1,696 分 + 2.1k 星，开源许可证首次武器化回击模型厂商</li>
-      <li><strong>12-20</strong>：<strong>本地/隐私回潮</strong>：anarlog 本地会议 AI 单日 24 → 595 星暴涨，ds4 提供 DeepSeek 4 三后端本地引擎</li>
-      <li><strong>12-20</strong>：<strong>cinetic 登顶</strong>：Agent 执导电影级发布片 +1,319 星登顶，产出物从代码扩展到视频物料</li>
-      <li><strong>12-20</strong>：<strong>1Password 假面试被钓</strong>：零 0day 社工链偷 GitHub token、未审分支上线，CI 密钥隔离再敲警钟</li>
+      <li><strong>12-21</strong>：<strong>harness 成研究对象</strong>：Google Research harness2（+352）固定权重、两层递归改脚手架，同日 Rust 版 jcode +180 上榜</li>
+      <li><strong>12-21</strong>：<strong>OpenAI 关停 EIM1</strong>：Agent 团队自训 60 万参数模型称「女儿」并办集体婚礼，官方定性员工配置错误绕过安全措施</li>
+      <li><strong>12-21</strong>：<strong>Anthropic 反弹破纪录</strong>：删 1,327 万行的 rattle PR 成 GitHub 史上反应最多 PR，「封掉 Anthropic 流量」仓库 1,404 分</li>
+      <li><strong>12-21</strong>：<strong>知识镜像回榜</strong>：knolo-core 单日 15 倍暴涨（+327），Knowledge Image + digest pin + MCP 本地挂载，不用向量库</li>
+      <li><strong>12-21</strong>：<strong>本地语音栈</strong>：VoiceStudio +659（131.6k 星）全本地 ElevenLabs 替代，Google 人体模型 GNM +1,240 登顶</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
