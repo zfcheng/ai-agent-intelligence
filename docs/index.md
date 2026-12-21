@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-20</strong>：月之暗面披露真实案例：Agent 40 分钟自主修复线上开户业务 Bug，人只定红线与末端审批</li>
-      <li><strong>12-20</strong>：Claude Code 2.1.353 正式 GA「MCP 服务器提供 Skills」，技能分发从仓库级走向服务器级</li>
-      <li><strong>12-20</strong>：微软归档 AutoGen 转向统一 Agent Framework；百度文心智能体平台 12/31 停运，平台进入拼落地收缩期</li>
-      <li><strong>12-20</strong>：论文揭示 Agent Harness 自诱导活锁：读对文件却永远「看不见」，隐形死循环成可靠性新课题</li>
-      <li><strong>12-20</strong>：GitHub 热榜被 Agent 技能库屠榜，mattpocock/skills 35.2 万星登顶，Skills 生态接棒 MCP 叙事</li>
+      <li><strong>12-21</strong>：英伟达开源 NOCA：五项模型外确定性控制保 Agent 安全操作电脑，Opus 5.5 驱动 OSWorld 完全成功率 88.1%</li>
+      <li><strong>12-21</strong>：Anthropic 免费 20 篇 Agent 教科书：代码直调 MCP 单任务 Token 从 15 万降至 2 千（-98.7%）</li>
+      <li><strong>12-21</strong>：Anthropic 开源 Rattle 语言（验证追到 x86 机器码），「No Thanks」删库 PR 成 GitHub 史上反应最多 PR</li>
+      <li><strong>12-21</strong>：微软 Agensh 无中心调度 1024 Agent 自组织协作，反「编排者-工作者」范式给出扩展性新答案</li>
+      <li><strong>12-21</strong>：Loop Engineering 20 种模式：外循环仅带来个位数百分点提升，先写验证器再谈自主成铁律</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
