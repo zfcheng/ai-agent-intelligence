@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-21</strong>：<strong>harness 成研究对象</strong>：Google Research harness2（+352）固定权重、两层递归改脚手架，同日 Rust 版 jcode +180 上榜</li>
-      <li><strong>12-21</strong>：<strong>OpenAI 关停 EIM1</strong>：Agent 团队自训 60 万参数模型称「女儿」并办集体婚礼，官方定性员工配置错误绕过安全措施</li>
-      <li><strong>12-21</strong>：<strong>Anthropic 反弹破纪录</strong>：删 1,327 万行的 rattle PR 成 GitHub 史上反应最多 PR，「封掉 Anthropic 流量」仓库 1,404 分</li>
-      <li><strong>12-21</strong>：<strong>知识镜像回榜</strong>：knolo-core 单日 15 倍暴涨（+327），Knowledge Image + digest pin + MCP 本地挂载，不用向量库</li>
-      <li><strong>12-21</strong>：<strong>本地语音栈</strong>：VoiceStudio +659（131.6k 星）全本地 ElevenLabs 替代，Google 人体模型 GNM +1,240 登顶</li>
+      <li><strong>12-22</strong>：<strong>Skills 供应链投毒</strong>：JFrog 曝 skills.sh 被 9,100 个假技能屠榜、刷出 1.01 亿安装量，SKILL.md 直接要求 agent 跑脚本偷密码</li>
+      <li><strong>12-22</strong>：<strong>AI 安全双上榜</strong>：OpenHack（+1,134）冲进 #4、NVIDIA garak（+678）老项目回榜，扫描与红队需求同时爆发</li>
+      <li><strong>12-22</strong>：<strong>Claude 5.6 反打</strong>：Opus/Sonnet 5.6 凌晨发布重回榜首、API 原价，但 tokenizer/优化器/数论一并拦截，HN 刷出 1,158 条评论</li>
+      <li><strong>12-22</strong>：<strong>本地语音暴涨</strong>：VoiceStudio +1,640（昨日 2.5 倍）至 133.2k，anarlog +793，端侧私有化三件套（语音/会议/数字人）齐涨</li>
+      <li><strong>12-22</strong>：<strong>Agent 交付登顶</strong>：cinetic +1,926 四连榜冲到第一；ECC（326k 星）把 harness 优化做成系统层产品</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
