@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-20</strong>：DS 1214 日量降至 13.1T，后续滚动周量取决于移出窗口的旧日用量</li>
-      <li><strong>12-20</strong>：<strong>DS 1017 周榜 -27% 且输出价 -26.5%</strong>（$0.40→$0.294），用量跌时降价＝被动止血，疑为防守 INTELLECT-4 入库</li>
-      <li><strong>12-20</strong>：<strong>Kimi K3.1 Pro 周榜 -45% 崩盘</strong>，但日榜 +1% 首次转正现触底信号；周榜与 Jev 仅差 8%，下周或换位</li>
-      <li><strong>12-20</strong>：<strong>Top10 总量见顶 223.98T（-0.3%）</strong>，DS 份额 75.0% 全靠零和挤压（Kimi/GLM/Opus 身上剜肉）</li>
-      <li><strong>12-20</strong>：<strong>Meta Muse Glimmer 1.5、INTELLECT-4（含 free）入库</strong>，$0.30 / $0.10 两档同时被填；应用榜普跌 10%，仅 Codex +16%</li>
+      <li><strong>12-22</strong>：<strong>Claude Opus 5.6 登顶 AA 智能榜 65 分</strong>（$4/$20 同价换代），同日发布 Sonnet 5.6（59 分）反超上代旗舰 Opus 5.5 四分、价格只要一半</li>
+      <li><strong>12-22</strong>：<strong>GLM 5.3 Flash 价格反转 +162%/+226%</strong>（$0.042/$0.184→$0.110/$0.600），降价自救两天后撤回，Z.ai 退出 $0.04 价格战</li>
+      <li><strong>12-22</strong>：<strong>DS 单极收编</strong>：1214 周榜 121T 占 Top10 54%、输出价再降 23% 至 $0.46；1017 周榜 -49% 腰斩退居备用线</li>
+      <li><strong>12-22</strong>：<strong>Ember 免费→付费切换成功</strong>：free -68%、付费版 4.61T 首进周榜 #10；DS 家族份额 79.1%，其余 7 家合计 -9.3%</li>
+      <li><strong>12-22</strong>：<strong>应用榜全线反弹</strong>：Claude Code 单日 +39%（1.47→2.05T）、OpenClaw +20% 至 256B；SubQ Savant 1.5 以 4M 上下文入库</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
