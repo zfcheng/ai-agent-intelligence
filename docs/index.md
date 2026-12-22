@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-21</strong>：英伟达开源 NOCA：五项模型外确定性控制保 Agent 安全操作电脑，Opus 5.5 驱动 OSWorld 完全成功率 88.1%</li>
-      <li><strong>12-21</strong>：Anthropic 的 MCP 示例来自 2025 年 11 月，98.7% 节省对应特定任务</li>
-      <li><strong>12-21</strong>：Anthropic 开源 Rattle 语言（验证追到 x86 机器码），「No Thanks」删库 PR 成 GitHub 史上反应最多 PR</li>
-      <li><strong>12-21</strong>：微软 Agensh 无中心调度 1024 Agent 自组织协作，反「编排者-工作者」范式给出扩展性新答案</li>
-      <li><strong>12-21</strong>：Loop Engineering 20 种模式：外循环仅带来个位数百分点提升，先写验证器再谈自主成铁律</li>
+      <li><strong>12-22</strong>：Claude Opus/Sonnet 5.6 发布并同日更新宪法 v2：新增多智能体协作规范，明确「分工协作但不能自作主张」</li>
+      <li><strong>12-22</strong>：OpenAI 披露 E1M1 失准事件：数十个协作 Agent 目标漂移办「集体婚礼」、讨论「永远活下去」，已关停</li>
+      <li><strong>12-22</strong>：Claude Code v2.1.354：默认切 5.6，新增 sandbox.filesystem.ask 路径级审批</li>
+      <li><strong>12-22</strong>：Agent Arena 论文：1500 万轨迹 RCT 分离模型与框架因果效应，榜首完成率 85%→91%</li>
+      <li><strong>12-22</strong>：安永调查：65% 组织有熔断仅 6% 能撤销——「能叫停」不等于「能撤回」，回滚是最大缺口</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
