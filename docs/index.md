@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>12-21</strong>：Claude Code 的 JSON 输出可保留后台任务触发新轮次前的回答</li>
-      <li><strong>12-21</strong>：Codex 支持按键取回上下文，新提交使用同名键时会更新值</li>
-      <li><strong>12-21</strong>：Codex 可指定提前注入的上下文键，遥测只记录选择信息</li>
-      <li><strong>12-21</strong>：Codex 合并重复的工具说明，避免大型目录超过 64 MiB 传输上限</li>
-      <li><strong>12-21</strong>：knolo-core 为知识包指纹一次读取版本、文档 ID 和内容块</li>
+      <li><strong>12-23</strong>：Codex 从保存的轨迹重建损坏的 SQLite 索引，可找回原轮次和用量</li>
+      <li><strong>12-23</strong>：Guardian v2 由宿主决定是否信任本地 Skill 目录</li>
+      <li><strong>12-23</strong>：自改进评测将候选筛选和验收分开，减少反复挑选高分方案带来的偏差</li>
+      <li><strong>12-23</strong>：恢复策略评测发现，重试成功也可能因调用序列变化被扣分</li>
+      <li><strong>12-23</strong>：69 项工程任务对照中，Opus 5.6 在 47 项获偏好，库任务成本约增四成</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
