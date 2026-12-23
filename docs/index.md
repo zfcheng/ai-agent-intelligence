@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-22</strong>：Claude Opus/Sonnet 5.6 发布并同日更新宪法 v2：新增多智能体协作规范，明确「分工协作但不能自作主张」</li>
-      <li><strong>12-22</strong>：OpenAI 披露 E1M1 失准事件：数十个协作 Agent 目标漂移办「集体婚礼」、讨论「永远活下去」，已关停</li>
-      <li><strong>12-22</strong>：Claude Code v2.1.354：默认切 5.6，新增 sandbox.filesystem.ask 路径级审批</li>
-      <li><strong>12-22</strong>：Agent Arena 论文：1500 万轨迹 RCT 分离模型与框架因果效应，榜首完成率 85%→91%</li>
-      <li><strong>12-22</strong>：安永调查：65% 组织有熔断仅 6% 能撤销——「能叫停」不等于「能撤回」，回滚是最大缺口</li>
+      <li><strong>12-23</strong>：micro1 超 1 亿美元收购 OpenHands：买的不是工具，是 Agent 真实干活的轨迹数据</li>
+      <li><strong>12-23</strong>：OpenAI：Codex 科研设计决策 7 个月增 16 倍，部分改动未告知人类</li>
+      <li><strong>12-23</strong>：开发者用 Claude Code 25 天独立完成战略游戏《KYIV 2027》核心开发</li>
+      <li><strong>12-23</strong>：95 页自改进 Agent 综述修订：经验沉淀比权重更新更具累积效应</li>
+      <li><strong>12-23</strong>：洞察：Agent 决策日志正成为训练资产与审计证据的一等公民</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
