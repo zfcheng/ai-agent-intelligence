@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-22</strong>：<strong>Claude Opus 5.6 登顶 AA 智能榜 65 分</strong>（$4/$20 同价换代），同日发布 Sonnet 5.6（59 分）反超上代旗舰 Opus 5.5 四分、价格只要一半</li>
-      <li><strong>12-22</strong>：<strong>GLM 5.3 Flash 价格反转 +162%/+226%</strong>（$0.042/$0.184→$0.110/$0.600），降价自救两天后撤回，Z.ai 退出 $0.04 价格战</li>
-      <li><strong>12-22</strong>：<strong>DS 单极收编</strong>：1214 周榜 121T 占 Top10 54%、输出价再降 23% 至 $0.46；1017 周榜 -49% 腰斩退居备用线</li>
-      <li><strong>12-22</strong>：<strong>Ember 免费→付费切换成功</strong>：free -68%、付费版 4.61T 首进周榜 #10；DS 家族份额 79.1%，其余 7 家合计 -9.3%</li>
-      <li><strong>12-22</strong>：<strong>应用榜全线反弹</strong>：Claude Code 单日 +39%（1.47→2.05T）、OpenClaw +20% 至 256B；SubQ Savant 1.5 以 4M 上下文入库</li>
+      <li><strong>12-23</strong>：<strong>DS 1214 二次加速</strong>：单日 12.7T→<strong>21.3T（+68%）</strong>，周榜 131T 占 Top10 57.8%；DS 家族份额升至 80.3%，其余 7 家合计再缩 4.2%</li>
+      <li><strong>12-23</strong>：<strong>Meta 免费档彻底退场</strong>：Ember free 5.8T 直接掉出周榜，付费版仅接回 21%（4.61→5.59T）——“强制迁移成功”结论需降级</li>
+      <li><strong>12-23</strong>：<strong>免费席位被 NVIDIA 接走</strong>：Nemotron 3.5 Super VL (free) 4.26T <strong>+101% 首进 #10</strong>，免费价格带并未消失</li>
+      <li><strong>12-23</strong>：<strong>换代≠迁移</strong>：Opus 5.6 发布 48h 趋势榜仅 317B（Opus 5.5 的 3.9%）、Sonnet 5.6 未进前五；Opus 5.5 -26% 跌至 #5，被 GPT-6 Luna 反超</li>
+      <li><strong>12-23</strong>：<strong>1214 batch 输出 -24% 至 $0.149</strong>（与 1017 并轨）但 cache read <strong>+33%</strong> 至 $0.012；gpt-5.6-sol、qwen3.5-35b-a3b 同日跟涨，涨价潮扩至 5 家</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
