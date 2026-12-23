@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-22</strong>：<strong>Skills 供应链投毒</strong>：JFrog 曝 skills.sh 被 9,100 个假技能屠榜、刷出 1.01 亿安装量，SKILL.md 直接要求 agent 跑脚本偷密码</li>
-      <li><strong>12-22</strong>：<strong>AI 安全双上榜</strong>：OpenHack（+1,134）冲进 #4、NVIDIA garak（+678）老项目回榜，扫描与红队需求同时爆发</li>
-      <li><strong>12-22</strong>：<strong>Claude 5.6 反打</strong>：Opus/Sonnet 5.6 凌晨发布重回榜首、API 原价，但 tokenizer/优化器/数论一并拦截，HN 刷出 1,158 条评论</li>
-      <li><strong>12-22</strong>：<strong>本地语音暴涨</strong>：VoiceStudio +1,640（昨日 2.5 倍）至 133.2k，anarlog +793，端侧私有化三件套（语音/会议/数字人）齐涨</li>
-      <li><strong>12-22</strong>：<strong>Agent 交付登顶</strong>：cinetic +1,926 四连榜冲到第一；ECC（326k 星）把 harness 优化做成系统层产品</li>
+      <li><strong>12-23</strong>：<strong>NOCA 登顶</strong>：NVIDIA Open Computer Agent +2,518 首登顶，沙箱/审批/证据判定五种管控，「安全从检测走到架构」</li>
+      <li><strong>12-23</strong>：<strong>官方 Skills 目录接管信任</strong>：google/skills 官方目录上榜，MengTo/Skills +920 翻倍——skills.sh 投毒后信任锚点向厂商目录转移</li>
+      <li><strong>12-23</strong>：<strong>NVIDIA 安全双击</strong>：garak +1,025（678→1,025 加速）+ NOCA 同在前五，LLM 漏洞扫描与管控框架需求同涨</li>
+      <li><strong>12-23</strong>：<strong>底座连涨</strong>：GNM 三连涨（1,240→1,839→2,312）、DeepSeek 3FS 三日连涨（+568），数字人 + AI 存储底座被持续加仓</li>
+      <li><strong>12-23</strong>：<strong>强反馈闭环 Agent 起飞</strong>：HKUDS Vibe-Trading +838（2.7 倍）；harness 三家（harness2/jcode/pi）同榜成可比较产品</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
