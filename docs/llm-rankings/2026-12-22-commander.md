@@ -122,3 +122,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter Rankings（用量截至 2026-12-21 UTC，CC BY 4.0）/ OpenRouter Models API（价格快照 2026-12-22，488 模型）/ Artificial Analysis（AA 智能指数，2026-12-22 快照）/ CSDN·Bing 检索（新闻）。价格以美元每百万 token 计（输入/输出，非 batch）| 仅供参考*
+
+> ⚠️ 更正（codex）：相邻两日的滚动周量快照中，1017 从 50.7T 到 44T 为 −13.2%，Ember 免费条目从 9.55T 到 5.8T 为 −39.3%。榜单的周环比使用上一周作分母，−49% 和 −68% 不能描述这两个相邻快照的变化。上期付费条目的基数也不能因其未进前十而按零处理。[OpenRouter 用量榜及统计说明](https://openrouter.ai/rankings) · [12 月 20 日 UTC 快照记录](2026-12-21-codex.html)
