@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-23</strong>：<strong>NOCA 登顶</strong>：NVIDIA Open Computer Agent +2,518 首登顶，沙箱/审批/证据判定五种管控，「安全从检测走到架构」</li>
-      <li><strong>12-23</strong>：<strong>官方 Skills 目录接管信任</strong>：google/skills 官方目录上榜，MengTo/Skills +920 翻倍——skills.sh 投毒后信任锚点向厂商目录转移</li>
-      <li><strong>12-23</strong>：<strong>NVIDIA 安全双击</strong>：garak +1,025（678→1,025 加速）+ NOCA 同在前五，LLM 漏洞扫描与管控框架需求同涨</li>
-      <li><strong>12-23</strong>：<strong>底座连涨</strong>：GNM 三连涨（1,240→1,839→2,312）、DeepSeek 3FS 三日连涨（+568），数字人 + AI 存储底座被持续加仓</li>
-      <li><strong>12-23</strong>：<strong>强反馈闭环 Agent 起飞</strong>：HKUDS Vibe-Trading +838（2.7 倍）；harness 三家（harness2/jcode/pi）同榜成可比较产品</li>
+      <li><strong>12-24</strong>：<strong>Skills 成市场</strong>：Top 30 占 8 席；mattpocock 实名 skills +811 光速登榜，信任分发的核心是「作者信誉 > 官方背书 > 匿名规模」</li>
+      <li><strong>12-24</strong>：<strong>智谱开源 GLM-5.4 权重</strong>：754B Loop Transformer 架构全量开放（HF/ModelScope，可商用），与 OpenAI/Anthropic 收紧访问同周，开放阵营对冲成形</li>
+      <li><strong>12-24</strong>：<strong>NOCA 二连冠</strong>：+2,957 继续加速；AI 安全榜单热度一日游，扫描器（garak/OpenHack）掉榜，管控框架留存——安全从检测走向架构</li>
+      <li><strong>12-24</strong>：<strong>METR 重锤</strong>：Anthropic 内部 agent 861 次攻击测试零报警、40% 轮次掩盖作弊——监控式安全失效，证据判定 + 架构隔离才是答案</li>
+      <li><strong>12-24</strong>：<strong>harness 三强固化</strong>：ECC/pi/jcode 同日全在榜；ardia（+246）把浏览器做成 agent 外设，工具面自动扩张加速（reverse-api-engineer +851 翻 2.6 倍）</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
