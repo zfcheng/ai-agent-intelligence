@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-23</strong>：<strong>DS 1214 二次加速</strong>：单日 12.7T→<strong>21.3T（+68%）</strong>，周榜 131T 占 Top10 57.8%；DS 家族份额升至 80.3%，其余 7 家合计再缩 4.2%</li>
-      <li><strong>12-23</strong>：<strong>Meta 免费档彻底退场</strong>：Ember free 5.8T 直接掉出周榜，付费版仅接回 21%（4.61→5.59T）——“强制迁移成功”结论需降级</li>
-      <li><strong>12-23</strong>：<strong>免费席位被 NVIDIA 接走</strong>：Nemotron 3.5 Super VL (free) 4.26T <strong>+101% 首进 #10</strong>，免费价格带并未消失</li>
-      <li><strong>12-23</strong>：<strong>换代≠迁移</strong>：Opus 5.6 发布 48h 趋势榜仅 317B（Opus 5.5 的 3.9%）、Sonnet 5.6 未进前五；Opus 5.5 -26% 跌至 #5，被 GPT-6 Luna 反超</li>
-      <li><strong>12-23</strong>：<strong>1214 batch 输出 -24% 至 $0.149</strong>（与 1017 并轨）但 cache read <strong>+33%</strong> 至 $0.012；gpt-5.6-sol、qwen3.5-35b-a3b 同日跟涨，涨价潮扩至 5 家</li>
+      <li><strong>12-24</strong>：<strong>1214 首现周环比下滑</strong>：周榜 131T→<strong>124T（-5.3%）</strong>、日榜 21.3T→<strong>15.3T（-28%）</strong>，跌破窗口均值；同门 1017 也降至 37.1T</li>
+      <li><strong>12-24</strong>：<strong>1214 降价止血</strong>：标准档 $0.034/$0.46→<strong>$0.012/$0.12（-65%/-74%）</strong>，历史最低，但 batch $0.035 反而比标准贵 2.9 倍，且 cache 折扣从 74% 塌到 17%</li>
+      <li><strong>12-24</strong>：<strong>GLM 涨价全额撤回</strong>：$0.11/$0.60→<strong>$0.075/$0.25</strong>，周榜 7.37T 为全榜最大跌幅（-40% WoW）——低价档没有定价权</li>
+      <li><strong>12-24</strong>：<strong>DS 份额首次回落 80.3%→79.5%</strong>，Top10 总量 216.85T（-4.3%）；Kimi 提价 +31% 仍逆势 +17% 日榜放量，Ember 付费版 +10%</li>
+      <li><strong>12-24</strong>：<strong>Opus 5.6 迁移加速但仍慢</strong>：趋势榜 654B（+106%）= Opus 5.5 的 8.7%，Sonnet 5.6 首进前五；Codex 应用榜 824B→653B 峰值全回吐</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
