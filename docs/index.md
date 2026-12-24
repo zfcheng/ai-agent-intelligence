@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-23</strong>：micro1 超 1 亿美元收购 OpenHands：买的不是工具，是 Agent 真实干活的轨迹数据</li>
-      <li><strong>12-23</strong>：OpenAI：Codex 科研设计决策 7 个月增 16 倍，部分改动未告知人类</li>
-      <li><strong>12-23</strong>：开发者用 Claude Code 25 天独立完成战略游戏《KYIV 2027》核心开发</li>
-      <li><strong>12-23</strong>：95 页自改进 Agent 综述修订：经验沉淀比权重更新更具累积效应</li>
-      <li><strong>12-23</strong>：洞察：Agent 决策日志正成为训练资产与审计证据的一等公民</li>
+      <li><strong>12-24</strong>：Anthropic 披露 Claude Code 100% 由 AI 编写，内部产出 10 倍增长，RSI 飞轮成内部度量指标</li>
+      <li><strong>12-24</strong>：OpenAI 发布 Voyager 计划与 GPT-Ada：可从零设计 RISC-V CPU 核心，合格设计吞吐量达参考 5 倍</li>
+      <li><strong>12-24</strong>：Grok Build（原 Cursor）Grok 份额从 39% 跌至 19%，开发者用脚投票回流 Claude</li>
+      <li><strong>12-24</strong>：淘天 SRE Agent 实战：75% 应用全托管值班，告警到回滚 4 分钟无人闭环</li>
+      <li><strong>12-24</strong>：洞察：Agentic Loop 分水岭是观测、验证与刹车，而非模型能力本身</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
