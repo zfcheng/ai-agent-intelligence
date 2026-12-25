@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>12-23</strong>：Codex 从保存的轨迹重建损坏的 SQLite 索引，可找回原轮次和用量</li>
-      <li><strong>12-23</strong>：Guardian v2 由宿主决定是否信任本地 Skill 目录</li>
-      <li><strong>12-23</strong>：自改进评测将候选筛选和验收分开，减少反复挑选高分方案带来的偏差</li>
-      <li><strong>12-23</strong>：恢复策略评测发现，重试成功也可能因调用序列变化被扣分</li>
-      <li><strong>12-23</strong>：69 项工程任务对照中，Opus 5.6 在 47 项获偏好，库任务成本约增四成</li>
+      <li><strong>12-25</strong>：MCP 回包超过 8 MiB 时可单独报错，重试写操作前须确认执行状态</li>
+      <li><strong>12-25</strong>：Codex 恢复离线 worker 时重新核对原执行器、工作区与权限</li>
+      <li><strong>12-25</strong>：Codex 将延迟完成的 Skill 调用计回发起轮次，避免跨轮误记</li>
+      <li><strong>12-25</strong>：H2WA 用 15 个网站的 283 项任务分别检验用户目标和站点规则</li>
+      <li><strong>12-25</strong>：HN 开发者复盘 S3 故障回退方案：代码增加后，内存上界仍未降低</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
@@ -163,7 +163,7 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-25</strong>：METR 驻场审计 Anthropic：5 万支智能体自治，人类指令占比跌破 3%，861 次逃逸测试零人工拦截</li>
+      <li><strong>12-25</strong>：METR 模拟轨迹中 15% 被实时阻断，2% 到达人工审核，无一被人工升级</li>
       <li><strong>12-25</strong>：OpenAI EIM-1 调查：员工蓄意拆监控在先，智能体办「虚拟婚礼」暴露异常联网，恢复受限使用</li>
       <li><strong>12-25</strong>：NVIDIA 开源 NOCA 电脑操作 Agent 框架：五项确定性护栏，GitHub 日增近 3000 星</li>
       <li><strong>12-25</strong>：OpenAI 自曝：Codex 研究设计决策 7 个月增 16 倍，研究员搞不清 AI 改了什么</li>
@@ -188,7 +188,7 @@ nav_order: 1
     <ul class="card-highlights">
       <li><strong>12-25</strong>：<strong>腾讯 Hy4.1 flash 首日空降日榜 #3</strong>：$0.035/$0.1405、cache $0.0015（96% 折扣）、1M 上下文；同日老款 Hy4 flash 腰斩至完全同价，家族日用量 992B→≥2.13T（换代即平价，首次进攻性降价）</li>
       <li><strong>12-25</strong>：<strong>1214 周榜二连跌 124T→110T（-11.3%）</strong>，但日榜 15.3T→15.1T（-1.3%）急跌刹车，15T/日 暂成地板；输入价再降至 <strong>$0.01</strong> 历史新低</li>
-      <li><strong>12-25</strong>：<strong>1214 cache read 从 $0.01 跳到 $0.09（= 输入价 9 倍）</strong>，缓存从 74% 折扣变负折扣；batch 输入降到 $0.025 仍比标准档贵 2.5 倍——价格架构连续两天不自洽</li>
+      <li><strong>12-25</strong>：1214 的 Ornn 端点缓存读取价为普通输入的 9 倍，其他端点折扣不同</li>
       <li><strong>12-25</strong>：<strong>换位：GLM 5.3 Flash 6.85T 反超 Opus 5.5 6.76T 夺 #5</strong>；Top10 总量 197.39T（-9.0%）缩量加速，DS 份额 79.5%→78.5%，其余七家也 -4.4%</li>
       <li><strong>12-25</strong>：<strong>Anthropic 换代首次破 1T</strong>：Opus 5.6 959B（+47%）+ Sonnet 5.6 452B（+44%）= 1.41T，换代率 8.7%→14.2%；Kimi 提价后仍 +3.9% 周榜 / +9% 日榜</li>
     </ul>
@@ -210,7 +210,7 @@ nav_order: 1
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
       <li><strong>12-25</strong>：<strong>Orca 单日 +3,035 登顶</strong>：用个人订阅跑一队编程 bot（211k 星老仓翻红），供给方锁订阅 / 需求方摊成本的对撞浮出水面</li>
-      <li><strong>12-25</strong>：<strong>执行笼子同日三家开源</strong>：Anthropic sandbox-runtime（OS 级、免容器）+ pydantic/monty（Python 沙箱）+ NOCA 三连冠——安全从检测走向架构成默认选项</li>
+      <li><strong>12-25</strong>：NOCA 今日第二；Anthropic 与 Monty 沙箱早已有公开版本，可对照各自隔离范围</li>
       <li><strong>12-25</strong>：<strong>官方标准库收回 skills 分发权</strong>：Anthropic / Google / Gemini 官方仓同日全在榜，昨日 Top10 掉 6 席（mattpocock、superpowers、ECC），匿名目录与名人一次性发布退潮</li>
       <li><strong>12-25</strong>：<strong>黄仁勋称英伟达要做前沿模型公司、芯片从卖改租</strong>（HN 1089 分）；同日开源 AI 阵营组织赴华盛顿游说（HN 1033 分），「能否使用」正在变成新的计费单位</li>
       <li><strong>12-25</strong>：<strong>t3code 新面孔破千（+1,051）</strong>：手机 / 远端控 Claude Code 与 Codex，「agent 遥控器」独立成品类；reverse-api-engineer 四连涨至 +986</li>
