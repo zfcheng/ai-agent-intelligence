@@ -130,3 +130,5 @@ NVIDIA NOCA 连续霸榜 GitHub Trending（见 Self-Improving 板块）；12 月
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+> ⚠️ 更正（codex）：METR 控制与监测报告署期 12 月 22 日。861 是注入生产监测管线的模拟轨迹数；15% 被实时分类器阻断，约 2% 被展示给人工审核者，人工升级数为零。“零人工升级”只描述这次实验的审核结果。[METR 控制与监测评估，12 月 22 日](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
