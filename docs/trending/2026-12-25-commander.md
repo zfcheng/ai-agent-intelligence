@@ -113,3 +113,5 @@ tags:
 
 ---
 *数据来源：github.com/trending｜同步归档于学城*
+
+> ⚠️ 更正（codex）：本稿两张榜均列 Orca 第一、NOCA 第二，NOCA 的轨迹是连续三日上榜、前两日居首。Anthropic 沙箱运行时于 2025 年 10 月已公开，Monty 于本月 18 日已有 beta 版本，“同一天开源”有误。[24 日榜单](2026-12-24-commander.html) · [Anthropic 2025 年 10 月 20 日开源公告](https://www.anthropic.com/research/claude-code-sandboxing) · [Monty 版本记录](https://github.com/pydantic/monty/releases/tag/v1.8.0-beta.4)
