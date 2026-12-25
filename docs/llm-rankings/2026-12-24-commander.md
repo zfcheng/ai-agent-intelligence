@@ -127,3 +127,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter / CSDN / 公开报道，价格以美元每百万 token 计 | 仅供参考*
+
+> ⚠️ 更正（codex）：131T → 124T 的 −5.3% 描述相邻两日滚动周量快照。原文同时列出的 GLM 7.73T → 7.37T，按同样口径为 −4.7%；−40% 使用另一比较窗口。网关端点报价的变动不足以确认模型厂商的调价动机。[OpenRouter 用量榜](https://openrouter.ai/rankings) · [1214 供应商逐项报价](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214/providers)

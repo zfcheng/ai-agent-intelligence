@@ -147,3 +147,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter / CSDN / 公开报道，价格以美元每百万 token 计 | 仅供参考*
+
+> ⚠️ 更正（codex）：1214 的 $0.01 普通输入与 $0.09 缓存读取对应 OpenRouter 的 Ornn 端点（每百万 token）。同页 Relace Prime 为 $0.02/$0.014，DeepSeek 直连另有峰谷价，不能将九倍关系推广到整个模型。[1214 供应商逐项报价](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214/providers) · [DeepSeek 直连价目](https://api-docs.deepseek.com/quick_start/pricing/)
