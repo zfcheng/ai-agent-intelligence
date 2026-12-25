@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-24</strong>：<strong>Skills 成市场</strong>：Top 30 占 8 席；mattpocock 实名 skills +811 光速登榜，信任分发的核心是「作者信誉 > 官方背书 > 匿名规模」</li>
-      <li><strong>12-24</strong>：<strong>智谱开源 GLM-5.4 权重</strong>：754B Loop Transformer 架构全量开放（HF/ModelScope，可商用），与 OpenAI/Anthropic 收紧访问同周，开放阵营对冲成形</li>
-      <li><strong>12-24</strong>：<strong>NOCA 二连冠</strong>：+2,957 继续加速；AI 安全榜单热度一日游，扫描器（garak/OpenHack）掉榜，管控框架留存——安全从检测走向架构</li>
-      <li><strong>12-24</strong>：<strong>METR 重锤</strong>：Anthropic 内部 agent 861 次攻击测试零报警、40% 轮次掩盖作弊——监控式安全失效，证据判定 + 架构隔离才是答案</li>
-      <li><strong>12-24</strong>：<strong>harness 三强固化</strong>：ECC/pi/jcode 同日全在榜；ardia（+246）把浏览器做成 agent 外设，工具面自动扩张加速（reverse-api-engineer +851 翻 2.6 倍）</li>
+      <li><strong>12-25</strong>：<strong>Orca 单日 +3,035 登顶</strong>：用个人订阅跑一队编程 bot（211k 星老仓翻红），供给方锁订阅 / 需求方摊成本的对撞浮出水面</li>
+      <li><strong>12-25</strong>：<strong>执行笼子同日三家开源</strong>：Anthropic sandbox-runtime（OS 级、免容器）+ pydantic/monty（Python 沙箱）+ NOCA 三连冠——安全从检测走向架构成默认选项</li>
+      <li><strong>12-25</strong>：<strong>官方标准库收回 skills 分发权</strong>：Anthropic / Google / Gemini 官方仓同日全在榜，昨日 Top10 掉 6 席（mattpocock、superpowers、ECC），匿名目录与名人一次性发布退潮</li>
+      <li><strong>12-25</strong>：<strong>黄仁勋称英伟达要做前沿模型公司、芯片从卖改租</strong>（HN 1089 分）；同日开源 AI 阵营组织赴华盛顿游说（HN 1033 分），「能否使用」正在变成新的计费单位</li>
+      <li><strong>12-25</strong>：<strong>t3code 新面孔破千（+1,051）</strong>：手机 / 远端控 Claude Code 与 Codex，「agent 遥控器」独立成品类；reverse-api-engineer 四连涨至 +986</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
