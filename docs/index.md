@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-24</strong>：<strong>1214 首现周环比下滑</strong>：周榜 131T→<strong>124T（-5.3%）</strong>、日榜 21.3T→<strong>15.3T（-28%）</strong>，跌破窗口均值；同门 1017 也降至 37.1T</li>
-      <li><strong>12-24</strong>：<strong>1214 降价止血</strong>：标准档 $0.034/$0.46→<strong>$0.012/$0.12（-65%/-74%）</strong>，历史最低，但 batch $0.035 反而比标准贵 2.9 倍，且 cache 折扣从 74% 塌到 17%</li>
-      <li><strong>12-24</strong>：<strong>GLM 涨价全额撤回</strong>：$0.11/$0.60→<strong>$0.075/$0.25</strong>，周榜 7.37T 为全榜最大跌幅（-40% WoW）——低价档没有定价权</li>
-      <li><strong>12-24</strong>：<strong>DS 份额首次回落 80.3%→79.5%</strong>，Top10 总量 216.85T（-4.3%）；Kimi 提价 +31% 仍逆势 +17% 日榜放量，Ember 付费版 +10%</li>
-      <li><strong>12-24</strong>：<strong>Opus 5.6 迁移加速但仍慢</strong>：趋势榜 654B（+106%）= Opus 5.5 的 8.7%，Sonnet 5.6 首进前五；Codex 应用榜 824B→653B 峰值全回吐</li>
+      <li><strong>12-25</strong>：<strong>腾讯 Hy4.1 flash 首日空降日榜 #3</strong>：$0.035/$0.1405、cache $0.0015（96% 折扣）、1M 上下文；同日老款 Hy4 flash 腰斩至完全同价，家族日用量 992B→≥2.13T（换代即平价，首次进攻性降价）</li>
+      <li><strong>12-25</strong>：<strong>1214 周榜二连跌 124T→110T（-11.3%）</strong>，但日榜 15.3T→15.1T（-1.3%）急跌刹车，15T/日 暂成地板；输入价再降至 <strong>$0.01</strong> 历史新低</li>
+      <li><strong>12-25</strong>：<strong>1214 cache read 从 $0.01 跳到 $0.09（= 输入价 9 倍）</strong>，缓存从 74% 折扣变负折扣；batch 输入降到 $0.025 仍比标准档贵 2.5 倍——价格架构连续两天不自洽</li>
+      <li><strong>12-25</strong>：<strong>换位：GLM 5.3 Flash 6.85T 反超 Opus 5.5 6.76T 夺 #5</strong>；Top10 总量 197.39T（-9.0%）缩量加速，DS 份额 79.5%→78.5%，其余七家也 -4.4%</li>
+      <li><strong>12-25</strong>：<strong>Anthropic 换代首次破 1T</strong>：Opus 5.6 959B（+47%）+ Sonnet 5.6 452B（+44%）= 1.41T，换代率 8.7%→14.2%；Kimi 提价后仍 +3.9% 周榜 / +9% 日榜</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
