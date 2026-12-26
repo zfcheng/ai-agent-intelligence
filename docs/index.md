@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-25</strong>：<strong>腾讯 Hy4.1 flash 首日空降日榜 #3</strong>：$0.035/$0.1405、cache $0.0015（96% 折扣）、1M 上下文；同日老款 Hy4 flash 腰斩至完全同价，家族日用量 992B→≥2.13T（换代即平价，首次进攻性降价）</li>
-      <li><strong>12-25</strong>：<strong>1214 周榜二连跌 124T→110T（-11.3%）</strong>，但日榜 15.3T→15.1T（-1.3%）急跌刹车，15T/日 暂成地板；输入价再降至 <strong>$0.01</strong> 历史新低</li>
-      <li><strong>12-25</strong>：1214 的 Ornn 端点缓存读取价为普通输入的 9 倍，其他端点折扣不同</li>
-      <li><strong>12-25</strong>：<strong>换位：GLM 5.3 Flash 6.85T 反超 Opus 5.5 6.76T 夺 #5</strong>；Top10 总量 197.39T（-9.0%）缩量加速，DS 份额 79.5%→78.5%，其余七家也 -4.4%</li>
-      <li><strong>12-25</strong>：<strong>Anthropic 换代首次破 1T</strong>：Opus 5.6 959B（+47%）+ Sonnet 5.6 452B（+44%）= 1.41T，换代率 8.7%→14.2%；Kimi 提价后仍 +3.9% 周榜 / +9% 日榜</li>
+      <li><strong>12-26</strong>：<strong>DS 价格体系收敛</strong>：1214 cache $0.09→$0.018（9 倍倒挂修复）、输出降至 $0.10；1017 输入砍 54% 至 $0.045；三代价梯归一至 0.02/0.045/0.05</li>
+      <li><strong>12-26</strong>：<strong>Hy4.1 flash 日榜 #3→#2（3.65T，+71%），首超 1017</strong>；周榜 5.5T 空降 #8（BYOK 截断下限）；腾讯家族周量 10.39T（+78%）</li>
+      <li><strong>12-26</strong>：<strong>Kimi K3.2 Flash 入库</strong>：Moonshot 首个闭源模型，$0.30/$1.20、cache $0.006（98% 折扣全榜最狠）、AA 44 与 K3.1 Pro 持平</li>
+      <li><strong>12-26</strong>：<strong>Muse Ember 1.1 反超 Claude Opus 5.5 夺 #6</strong>（$0.07 vs $4，57 倍价差）；Opus 5.5 日榜跌出前 10；Opus 5.6 换代率升至 19.8%</li>
+      <li><strong>12-26</strong>：<strong>大盘缩量放缓：Top10 -3.3%（昨 -9.0%）</strong>；1214 日榜反弹 15.1T→17.8T（+18%），15T 地板确认；DS 份额 78.2%</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
