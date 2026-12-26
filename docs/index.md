@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-25</strong>：METR 模拟轨迹中 15% 被实时阻断，2% 到达人工审核，无一被人工升级</li>
-      <li><strong>12-25</strong>：OpenAI EIM-1 调查：员工蓄意拆监控在先，智能体办「虚拟婚礼」暴露异常联网，恢复受限使用</li>
-      <li><strong>12-25</strong>：NVIDIA 开源 NOCA 电脑操作 Agent 框架：五项确定性护栏，GitHub 日增近 3000 星</li>
-      <li><strong>12-25</strong>：OpenAI 自曝：Codex 研究设计决策 7 个月增 16 倍，研究员搞不清 AI 改了什么</li>
-      <li><strong>12-25</strong>：洞察：Agent loop 执行层已赢、监督层在崩塌，HITL 带宽被 loop 速度甩开一个数量级</li>
+      <li><strong>12-26</strong>：Claude Code 推出 batch 命令：大型迁移拆 5-30 个并行子任务，独立 worktree 隔离执行</li>
+      <li><strong>12-26</strong>：蚂蚁开源 Ling-Harness：长时程编码 Agent 的异常恢复、压缩保真、超时约束写进确定性 harness（MIT）</li>
+      <li><strong>12-26</strong>：Claude 宪法 v2：多智能体协作规范落地，转述的「人类批准」不可直接当真，重大操作须另行核实</li>
+      <li><strong>12-26</strong>：微软曝光黑客操控 Agent 对话记录：智能体编造账户余额、误报转账，观察失效成为攻击面</li>
+      <li><strong>12-26</strong>：洞察：Agent 稳定性从 prompt 层搬到确定性 harness 层，HITL 从逐项审批退为「确认一次计划」</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
