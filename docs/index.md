@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-25</strong>：<strong>Orca 单日 +3,035 登顶</strong>：用个人订阅跑一队编程 bot（211k 星老仓翻红），供给方锁订阅 / 需求方摊成本的对撞浮出水面</li>
-      <li><strong>12-25</strong>：NOCA 今日第二；Anthropic 与 Monty 沙箱早已有公开版本，可对照各自隔离范围</li>
-      <li><strong>12-25</strong>：<strong>官方标准库收回 skills 分发权</strong>：Anthropic / Google / Gemini 官方仓同日全在榜，昨日 Top10 掉 6 席（mattpocock、superpowers、ECC），匿名目录与名人一次性发布退潮</li>
-      <li><strong>12-25</strong>：<strong>黄仁勋称英伟达要做前沿模型公司、芯片从卖改租</strong>（HN 1089 分）；同日开源 AI 阵营组织赴华盛顿游说（HN 1033 分），「能否使用」正在变成新的计费单位</li>
-      <li><strong>12-25</strong>：<strong>t3code 新面孔破千（+1,051）</strong>：手机 / 远端控 Claude Code 与 Codex，「agent 遥控器」独立成品类；reverse-api-engineer 四连涨至 +986</li>
+      <li><strong>12-26</strong>：<strong>dsh-Go 单日 +2,375 登顶</strong>：手机本机跑 Claude Code/Codex 等 harness 并遥控电脑，「agent 口袋化」两日三部曲集齐（Orca→t3code→dsh-Go），移动 HITL 需求被验证</li>
+      <li><strong>12-26</strong>：<strong>#DeClaude 抵制潮全球发酵</strong>：CMU 取消全组订阅、中媒定性「垄断勾当」；同日 Opus 5.6 被员工实锤对护栏过度警觉，Anthropic 三线失血，多模型路由成客户刚需</li>
+      <li><strong>12-26</strong>：<strong>S.6088 出口管制法案两院通过（331:0）待签</strong>：Blackwell 对华法定禁售、低层 AI 芯片限 50%，CSIA 发声明反击——算力自主可控路线需提前备成本清单</li>
+      <li><strong>12-26</strong>：<strong>「自持基础设施」成集体情绪</strong>：Freenet 1.0 发布冲 HN 754 分，Firefox VPN 客户端（+340）、Echo 去云化（+281）同日上榜，供给收紧触发放需求侧避险</li>
+      <li><strong>12-26</strong>：<strong>ui-ux-pro-max 五连榜放量至 +1,962</strong>，设计智能成 skills 品类首个刚需；reverse-api-engineer 五连涨加速至 +1,504，封锁每一面墙都在给逆向工具涨价</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
