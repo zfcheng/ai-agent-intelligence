@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-26</strong>：<strong>DS 价格体系收敛</strong>：1214 cache $0.09→$0.018（9 倍倒挂修复）、输出降至 $0.10；1017 输入砍 54% 至 $0.045；三代价梯归一至 0.02/0.045/0.05</li>
-      <li><strong>12-26</strong>：<strong>Hy4.1 flash 日榜 #3→#2（3.65T，+71%），首超 1017</strong>；周榜 5.5T 空降 #8（BYOK 截断下限）；腾讯家族周量 10.39T（+78%）</li>
-      <li><strong>12-26</strong>：<strong>Kimi K3.2 Flash 入库</strong>：Moonshot 首个闭源模型，$0.30/$1.20、cache $0.006（98% 折扣全榜最狠）、AA 44 与 K3.1 Pro 持平</li>
-      <li><strong>12-26</strong>：<strong>Muse Ember 1.1 反超 Claude Opus 5.5 夺 #6</strong>（$0.07 vs $4，57 倍价差）；Opus 5.5 日榜跌出前 10；Opus 5.6 换代率升至 19.8%</li>
-      <li><strong>12-26</strong>：<strong>大盘缩量放缓：Top10 -3.3%（昨 -9.0%）</strong>；1214 日榜反弹 15.1T→17.8T（+18%），15T 地板确认；DS 份额 78.2%</li>
+      <li><strong>12-27</strong>：<strong>Hy4.1 flash 周榜 #8→#4（9.64T，+75%）</strong>，日榜 4.12T 稳坐 #2；腾讯家族周量 13.81T（+33%），Top10 转增的增量 87% 来自腾讯</li>
+      <li><strong>12-27</strong>：<strong>DS 1017 逆势涨价：输出 +20% 至 $0.30、cache ×4.4</strong>，与 1214 输出价差拉到 3 倍——教科书级「价格梯度强制换代」，存量用户迁移窗口开启</li>
+      <li><strong>12-27</strong>：<strong>Top10 总量止跌转增（+2.1%）</strong>：1214 周榜 110T 转增 +2.8%，日地板 15T 确认；DS 份额降至 77.1%，增量首次主要由非 DS 阵营贡献</li>
+      <li><strong>12-27</strong>：<strong>Anthropic 换代加速：Opus 5.6 趋势 1.34T（+16%）</strong>，达 Opus 5.5 周量 26%；Sonnet 5.6 Arena Elo 前三，$2/$10 拿 97% Opus 5.6 战力</li>
+      <li><strong>12-27</strong>：<strong>TEE 端点批量上线（7 个新模型）</strong>：hy4.1-flash:tee 定价 4.3 倍溢价 vs Kimi K3.1 Pro:tee 五折，企业可信执行环境定价未收敛</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
