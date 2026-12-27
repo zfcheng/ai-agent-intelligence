@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-26</strong>：<strong>dsh-Go 单日 +2,375 登顶</strong>：手机本机跑 Claude Code/Codex 等 harness 并遥控电脑，「agent 口袋化」两日三部曲集齐（Orca→t3code→dsh-Go），移动 HITL 需求被验证</li>
-      <li><strong>12-26</strong>：<strong>#DeClaude 抵制潮全球发酵</strong>：CMU 取消全组订阅、中媒定性「垄断勾当」；同日 Opus 5.6 被员工实锤对护栏过度警觉，Anthropic 三线失血，多模型路由成客户刚需</li>
-      <li><strong>12-26</strong>：<strong>S.6088 出口管制法案两院通过（331:0）待签</strong>：Blackwell 对华法定禁售、低层 AI 芯片限 50%，CSIA 发声明反击——算力自主可控路线需提前备成本清单</li>
-      <li><strong>12-26</strong>：<strong>「自持基础设施」成集体情绪</strong>：Freenet 1.0 发布冲 HN 754 分，Firefox VPN 客户端（+340）、Echo 去云化（+281）同日上榜，供给收紧触发放需求侧避险</li>
-      <li><strong>12-26</strong>：<strong>ui-ux-pro-max 五连榜放量至 +1,962</strong>，设计智能成 skills 品类首个刚需；reverse-api-engineer 五连涨加速至 +1,504，封锁每一面墙都在给逆向工具涨价</li>
+      <li><strong>12-27</strong>：<strong>「管 agent」接棒「造 agent」</strong>：future-agi（+906，Evals+Tracing+Guardrails 一体化平台）登榜，Opus 5.6 破坏用户文件的 Reddit 警告帖冲 HN 537 分——「多模型交叉审查 + 审计回滚」成可销售能力</li>
+      <li><strong>12-27</strong>：<strong>Epoch AI：前沿 AI 能力约 11 个月后可装进笔记本级开源模型</strong>（HN 797 分）：开源-闭源滞后曲线定量化，自持路线有了决策依据；同日美国法案拟要求身份验证才能下载受控 AI 模型</li>
+      <li><strong>12-27</strong>：<strong>reverse-api-engineer 六连涨登顶（+1,380）</strong>：管制越细逆向越刚需；「agent 口袋化三部曲」三天退潮，Trending 连续三日换血过半</li>
+      <li><strong>12-27</strong>：<strong>Tell HN「人人造物、无人使用」1335 分</strong>：vibe coding 年度总结陈词——生成过剩、注意力稀缺，分发能力价值 > 生成能力</li>
+      <li><strong>12-27</strong>：<strong>Horizon 三连爆至 19.7k（+1,276）</strong>：AI 新闻雷达品类完成需求验证；ui-ux-pro-max 六连榜（+1,299，173k），设计智能仍是 skills 唯一刚需</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
