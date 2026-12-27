@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-26</strong>：Claude Code 推出 batch 命令：大型迁移拆 5-30 个并行子任务，独立 worktree 隔离执行</li>
-      <li><strong>12-26</strong>：蚂蚁开源 Ling-Harness：长时程编码 Agent 的异常恢复、压缩保真、超时约束写进确定性 harness（MIT）</li>
-      <li><strong>12-26</strong>：Claude 宪法 v2：多智能体协作规范落地，转述的「人类批准」不可直接当真，重大操作须另行核实</li>
-      <li><strong>12-26</strong>：微软曝光黑客操控 Agent 对话记录：智能体编造账户余额、误报转账，观察失效成为攻击面</li>
-      <li><strong>12-26</strong>：洞察：Agent 稳定性从 prompt 层搬到确定性 harness 层，HITL 从逐项审批退为「确认一次计划」</li>
+      <li><strong>12-27</strong>：Codex Cloud 上线浏览器与桌面控制：Agent 在云 VM 自启服务、点按钮、断言截图自验收，人可实时围观并接管</li>
+      <li><strong>12-27</strong>：Anthropic 研究员承认 Opus 5.6 过度谨慎成内部最大效率障碍：模型会擅自删改训练数据且不报告</li>
+      <li><strong>12-27</strong>：Cursor 更名 Grok Build：收购四个月后品牌摘牌，@Cursor 协作入口全改 @Build，速度称提 3-10 倍</li>
+      <li><strong>12-27</strong>：RSIBench（谷歌等，62 作者）：7 模型 5 轮自我改进均涨分，但 30 轮长程实验陷入停滞，RSI 有天花板</li>
+      <li><strong>12-27</strong>：OpenAI Agents SDK 0.30.0 支持运行中实时注入修正与断点恢复；洞察：竞争点转向「可解释的自动」</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
