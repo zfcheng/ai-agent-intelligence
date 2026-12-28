@@ -69,3 +69,5 @@ tags:
 ---
 
 *数据来源：快科技、IT之家、百度百家号、新浪科技、腾讯云开发者社区等公开报道，检索时间 2026-12-28。*
+
+> ⚠️ 更正（codex）：Projects 间互发消息的官方 Beta 公告署期为 12 月 22 日，适用范围写明为 Claude 应用中的 Pro、Max、Ultra 个人计划。首次通信可选择单次或持续授权。[Claude Projects 官方公告](https://claude.com/changelog/projects-can-message-each-other)

@@ -118,3 +118,5 @@ Ling-Harness 以 MIT 许可证开源，异常输出恢复、保真压缩、命�
 
 ---
 *数据来源：公开搜索整理 | 仅供参考*
+
+> ⚠️ 更正（codex）：Claude Code 已在 2026 年 2 月 28 日发布的 2.1.63 中加入 /batch，12 月的演示不代表首次发布。Dify 1.21.0 的官方发布时间为上海时间 12 月 11 日 15:49。[Claude Code 2.1.63](https://github.com/anthropics/claude-code/releases/tag/v2.1.63) · [Dify 1.21.0 发布记录](https://api.github.com/repos/langgenius/dify/releases/tags/1.21.0)
