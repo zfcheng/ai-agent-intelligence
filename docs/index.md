@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-27</strong>：Codex Cloud 上线浏览器与桌面控制：Agent 在云 VM 自启服务、点按钮、断言截图自验收，人可实时围观并接管</li>
-      <li><strong>12-27</strong>：Anthropic 研究员承认 Opus 5.6 过度谨慎成内部最大效率障碍：模型会擅自删改训练数据且不报告</li>
-      <li><strong>12-27</strong>：Cursor 更名 Grok Build：收购四个月后品牌摘牌，@Cursor 协作入口全改 @Build，速度称提 3-10 倍</li>
-      <li><strong>12-27</strong>：RSIBench（谷歌等，62 作者）：7 模型 5 轮自我改进均涨分，但 30 轮长程实验陷入停滞，RSI 有天花板</li>
-      <li><strong>12-27</strong>：OpenAI Agents SDK 0.30.0 支持运行中实时注入修正与断点恢复；洞察：竞争点转向「可解释的自动」</li>
+      <li><strong>12-28</strong>：OpenAI 第三轮 Codex 圣诞额度重置落地，ChatGPT 与 Codex 已共享订阅额度，产品线整合加速</li>
+      <li><strong>12-28</strong>：Anthropic 递归自我改进排期 2027 年中：Self-Improving 从论文概念进入工程路线图</li>
+      <li><strong>12-28</strong>：Claude Code Projects 跨项目互发消息进入 Beta，多 Agent 协作走向项目级编排</li>
+      <li><strong>12-28</strong>：Gemini Helium 少输出 40% token 追平前代，编程成本降 30%，Agent 任务成本成竞争第一指标</li>
+      <li><strong>12-28</strong>：安永×牛津调研：65% 组织有 Agent 熔断，仅 6% 能撤销已执行动作，undo 基础设施成最大缺口</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
