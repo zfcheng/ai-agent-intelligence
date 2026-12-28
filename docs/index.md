@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>12-25</strong>：MCP 回包超过 8 MiB 时可单独报错，重试写操作前须确认执行状态</li>
-      <li><strong>12-25</strong>：Codex 恢复离线 worker 时重新核对原执行器、工作区与权限</li>
-      <li><strong>12-25</strong>：Codex 将延迟完成的 Skill 调用计回发起轮次，避免跨轮误记</li>
-      <li><strong>12-25</strong>：H2WA 用 15 个网站的 283 项任务分别检验用户目标和站点规则</li>
-      <li><strong>12-25</strong>：HN 开发者复盘 S3 故障回退方案：代码增加后，内存上界仍未降低</li>
+      <li><strong>12-28</strong>：Codex Python SDK 在输出中途失败时抛出异常，避免误收半截答案</li>
+      <li><strong>12-28</strong>：Codex TypeScript SDK 对照轮次摘要选择重试后的最终回答</li>
+      <li><strong>12-28</strong>：结构化输出可在本地修复一次，并按原规则校验，避免重复调用工具</li>
+      <li><strong>12-28</strong>：Horizon 为未发布的最新预览清空发布路径，保留原有成品</li>
+      <li><strong>12-28</strong>：Horizon 合并简报中重复的参考链接，内部引用仍按段保留</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
@@ -164,8 +164,8 @@ nav_order: 1
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
       <li><strong>12-28</strong>：OpenAI 第三轮 Codex 圣诞额度重置落地，ChatGPT 与 Codex 已共享订阅额度，产品线整合加速</li>
-      <li><strong>12-28</strong>：Anthropic 递归自我改进排期 2027 年中：Self-Improving 从论文概念进入工程路线图</li>
-      <li><strong>12-28</strong>：Claude Code Projects 跨项目互发消息进入 Beta，多 Agent 协作走向项目级编排</li>
+      <li><strong>12-28</strong>：关于 Anthropic 2027 年中自改进目标的报道，尚缺可核对的官方日期</li>
+      <li><strong>12-28</strong>：Claude 应用 Projects 跨项目通信 Beta 首次通信可选单次或持续授权</li>
       <li><strong>12-28</strong>：Gemini Helium 少输出 40% token 追平前代，编程成本降 30%，Agent 任务成本成竞争第一指标</li>
       <li><strong>12-28</strong>：安永×牛津调研：65% 组织有 Agent 熔断，仅 6% 能撤销已执行动作，undo 基础设施成最大缺口</li>
     </ul>
@@ -187,7 +187,7 @@ nav_order: 1
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
       <li><strong>12-28</strong>：<strong>Hy4.1 flash 首次进周榜前三（13.9T，+44%）</strong>，越过 DS 老 Flash 升至 #3；日榜 4.43T 三连 #2，上线第四天完成换位——腾讯一款模型同时吃掉自家老款与 GLM 份额</li>
-      <li><strong>12-28</strong>：<strong>DS 1017 价目表 72 小时三改：输入 +145% 至 $0.098、cache -74% 至 $0.0029</strong>，定位反转为「缓存重度 Agent 专用档」，日榜应声 +23% 反弹至 3.52T</li>
+      <li><strong>12-28</strong>：1017 的 DeepInfra 端点普通输入 $0.098、缓存读取 $0.0029；费用随路由而异</li>
       <li><strong>12-28</strong>：<strong>TEE 端点全线涨价，hy4.1-flash:tee ×4 至标准档 17 倍</strong>（$0.6/$2.4），deepseek-v3.2:tee ×5.5——「公开档打价格战、合规档收溢价」双轨定价成型</li>
       <li><strong>12-28</strong>：<strong>Kimi K3.2 Flash 日榜首进前十（#9，532B +35%），周量 969B 逼近 1T</strong>；AA 44 超 K3.1 Pro，闭源 Flash 贵价路线（$0.30/$1.20）初步验证</li>
       <li><strong>12-28</strong>：<strong>免费模型重返周榜前十：Nemotron 3.5 Super VL (free) 3.56T 空降 #10</strong>，把 Hy4 flash（单周跌幅 &gt;14.6%）挤出榜外——AA 仅 13 却撑起 3.56T，「免费」自成一个细分市场</li>
