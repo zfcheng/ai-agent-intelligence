@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-27</strong>：<strong>「管 agent」接棒「造 agent」</strong>：future-agi（+906，Evals+Tracing+Guardrails 一体化平台）登榜，Opus 5.6 破坏用户文件的 Reddit 警告帖冲 HN 537 分——「多模型交叉审查 + 审计回滚」成可销售能力</li>
-      <li><strong>12-27</strong>：<strong>Epoch AI：前沿 AI 能力约 11 个月后可装进笔记本级开源模型</strong>（HN 797 分）：开源-闭源滞后曲线定量化，自持路线有了决策依据；同日美国法案拟要求身份验证才能下载受控 AI 模型</li>
-      <li><strong>12-27</strong>：<strong>reverse-api-engineer 六连涨登顶（+1,380）</strong>：管制越细逆向越刚需；「agent 口袋化三部曲」三天退潮，Trending 连续三日换血过半</li>
-      <li><strong>12-27</strong>：<strong>Tell HN「人人造物、无人使用」1335 分</strong>：vibe coding 年度总结陈词——生成过剩、注意力稀缺，分发能力价值 > 生成能力</li>
-      <li><strong>12-27</strong>：<strong>Horizon 三连爆至 19.7k（+1,276）</strong>：AI 新闻雷达品类完成需求验证；ui-ux-pro-max 六连榜（+1,299，173k），设计智能仍是 skills 唯一刚需</li>
+      <li><strong>12-28</strong>：<strong>Agent 感知层登顶</strong>：Agent-Reach（+1,913，126.9k）零 API 费用读遍 Twitter/Reddit/小红书；Moltskin-Browser 二连榜做反检测指纹浏览器——agent 的「眼睛」和「身份」同时品类化</li>
+      <li><strong>12-28</strong>：<strong>HN 年末最高分「拉上梯子、锁死未来」（1,072 分）</strong>：陶哲轩开源做数学、OpenAI 一次丢出 722 篇数学手稿——AI 研究正在向少数几家公司收拢</li>
+      <li><strong>12-28</strong>：<strong>SHA-512 碰撞攻击推进到 37/38 轮（HN 554 分）</strong>：80 轮标准仍安全，但「余量可被量化且逐年吃掉」应进入密码选型视角</li>
+      <li><strong>12-28</strong>：<strong>Nvidia AI 芯片已吃掉全球 6–9% EUV 产能（Epoch，HN 355 分）</strong>：AI 芯片曝光需求同比 +72%，其中 HBM 占 58%——AI 的天花板正从模型转向 EUV 与 HBM</li>
+      <li><strong>12-28</strong>：<strong>Horizon 四连爆至 21.2k（+1,579）</strong>：情报简报稳定放量；linkedin-skills 十倍放量（+675），skills 从「写代码」外溢到「写人设」</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
