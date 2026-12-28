@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-27</strong>：<strong>Hy4.1 flash 周榜 #8→#4（9.64T，+75%）</strong>，日榜 4.12T 稳坐 #2；腾讯家族周量 13.81T（+33%），Top10 转增的增量 87% 来自腾讯</li>
-      <li><strong>12-27</strong>：<strong>DS 1017 逆势涨价：输出 +20% 至 $0.30、cache ×4.4</strong>，与 1214 输出价差拉到 3 倍——教科书级「价格梯度强制换代」，存量用户迁移窗口开启</li>
-      <li><strong>12-27</strong>：<strong>Top10 总量止跌转增（+2.1%）</strong>：1214 周榜 110T 转增 +2.8%，日地板 15T 确认；DS 份额降至 77.1%，增量首次主要由非 DS 阵营贡献</li>
-      <li><strong>12-27</strong>：<strong>Anthropic 换代加速：Opus 5.6 趋势 1.34T（+16%）</strong>，达 Opus 5.5 周量 26%；Sonnet 5.6 Arena Elo 前三，$2/$10 拿 97% Opus 5.6 战力</li>
-      <li><strong>12-27</strong>：<strong>TEE 端点批量上线（7 个新模型）</strong>：hy4.1-flash:tee 定价 4.3 倍溢价 vs Kimi K3.1 Pro:tee 五折，企业可信执行环境定价未收敛</li>
+      <li><strong>12-28</strong>：<strong>Hy4.1 flash 首次进周榜前三（13.9T，+44%）</strong>，越过 DS 老 Flash 升至 #3；日榜 4.43T 三连 #2，上线第四天完成换位——腾讯一款模型同时吃掉自家老款与 GLM 份额</li>
+      <li><strong>12-28</strong>：<strong>DS 1017 价目表 72 小时三改：输入 +145% 至 $0.098、cache -74% 至 $0.0029</strong>，定位反转为「缓存重度 Agent 专用档」，日榜应声 +23% 反弹至 3.52T</li>
+      <li><strong>12-28</strong>：<strong>TEE 端点全线涨价，hy4.1-flash:tee ×4 至标准档 17 倍</strong>（$0.6/$2.4），deepseek-v3.2:tee ×5.5——「公开档打价格战、合规档收溢价」双轨定价成型</li>
+      <li><strong>12-28</strong>：<strong>Kimi K3.2 Flash 日榜首进前十（#9，532B +35%），周量 969B 逼近 1T</strong>；AA 44 超 K3.1 Pro，闭源 Flash 贵价路线（$0.30/$1.20）初步验证</li>
+      <li><strong>12-28</strong>：<strong>免费模型重返周榜前十：Nemotron 3.5 Super VL (free) 3.56T 空降 #10</strong>，把 Hy4 flash（单周跌幅 &gt;14.6%）挤出榜外——AA 仅 13 却撑起 3.56T，「免费」自成一个细分市场</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
