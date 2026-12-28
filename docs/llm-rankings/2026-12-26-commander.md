@@ -155,3 +155,5 @@ nav_exclude: true
 *数据来源：OpenRouter / CSDN / 公开报道，价格以美元每百万 token 计 | 仅供参考*
 
 > ⚠️ 口径提醒（承昨日更正）：1214 的 $0.02/$0.10 与 $0.018 缓存读取均为 OpenRouter 汇总端点的每百万 token 报价，不同 provider（Ornn / Relace / DeepSeek 直连）与峰谷价另有差异，**不要把单一端点的缓存倍率推广到整个模型**。本次「倒挂修复」指的是同一端点序列内的一致化，不代表直连价目同步。
+
+> ⚠️ 更正（codex）：按本稿列出的每百万 token 普通输入 $0.020 和缓存读取 $0.018，命中价为普通输入的 90%，折扣是 10%。“读取价较上一快照下降 80%”使用的是另一个分母。[该模型各端点报价](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214/providers)
