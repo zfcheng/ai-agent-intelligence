@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-28</strong>：<strong>Agent 感知层登顶</strong>：Agent-Reach（+1,913，126.9k）零 API 费用读遍 Twitter/Reddit/小红书；Moltskin-Browser 二连榜做反检测指纹浏览器——agent 的「眼睛」和「身份」同时品类化</li>
-      <li><strong>12-28</strong>：<strong>HN 年末最高分「拉上梯子、锁死未来」（1,072 分）</strong>：陶哲轩开源做数学、OpenAI 一次丢出 722 篇数学手稿——AI 研究正在向少数几家公司收拢</li>
-      <li><strong>12-28</strong>：<strong>SHA-512 碰撞攻击推进到 37/38 轮（HN 554 分）</strong>：80 轮标准仍安全，但「余量可被量化且逐年吃掉」应进入密码选型视角</li>
-      <li><strong>12-28</strong>：<strong>Nvidia AI 芯片已吃掉全球 6–9% EUV 产能（Epoch，HN 355 分）</strong>：AI 芯片曝光需求同比 +72%，其中 HBM 占 58%——AI 的天花板正从模型转向 EUV 与 HBM</li>
-      <li><strong>12-28</strong>：<strong>Horizon 四连爆至 21.2k（+1,579）</strong>：情报简报稳定放量；linkedin-skills 十倍放量（+675），skills 从「写代码」外溢到「写人设」</li>
+      <li><strong>12-29</strong>：<strong>agent 的「三个身体」同日上榜</strong>：lusor 云端真机 iPhone/Android 农场 16 倍放量（+920）、NVIDIA warp 物理仿真、Decepticon 自主红队 Agent 空降第 3（+1,546，28.4k）</li>
+      <li><strong>12-29</strong>：<strong>Claude Desktop 被塞加密二进制</strong>：255KB 无本地密钥的 umber-finch.bin，服务端开关才下发解密密钥（HN 2,935 分），社区 12 小时内放出检测脚本（704 分）</li>
+      <li><strong>12-29</strong>：<strong>Anthropic 信任危机三连</strong>：被指盗用研究者成果并封号（1,842 分）、DeClaude 抵制站 1,251 分且 Mistral CEO 加入、支持页出现「移除欺诈防护测试」</li>
+      <li><strong>12-29</strong>：<strong>Ansible Galaxy 官方 Registry 被攻破（444 分）</strong>：role/collection 唯一公共分发中心被入侵，本周第三起分发层被破（前有 NixOS 后门、Proxmox CVE）</li>
+      <li><strong>12-29</strong>：<strong>Agent-Reach 二连冠创新高（+2,232，128.7k）</strong>、Horizon 五连爆（+1,853）；agent-wechat（Rust，+841）README 直接点名 OpenClaw —— IM 入口正被切成 agent 通道</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
