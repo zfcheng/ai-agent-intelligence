@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-28</strong>：<strong>Hy4.1 flash 首次进周榜前三（13.9T，+44%）</strong>，越过 DS 老 Flash 升至 #3；日榜 4.43T 三连 #2，上线第四天完成换位——腾讯一款模型同时吃掉自家老款与 GLM 份额</li>
-      <li><strong>12-28</strong>：1017 的 DeepInfra 端点普通输入 $0.098、缓存读取 $0.0029；费用随路由而异</li>
-      <li><strong>12-28</strong>：<strong>TEE 端点全线涨价，hy4.1-flash:tee ×4 至标准档 17 倍</strong>（$0.6/$2.4），deepseek-v3.2:tee ×5.5——「公开档打价格战、合规档收溢价」双轨定价成型</li>
-      <li><strong>12-28</strong>：<strong>Kimi K3.2 Flash 日榜首进前十（#9，532B +35%），周量 969B 逼近 1T</strong>；AA 44 超 K3.1 Pro，闭源 Flash 贵价路线（$0.30/$1.20）初步验证</li>
-      <li><strong>12-28</strong>：<strong>免费模型重返周榜前十：Nemotron 3.5 Super VL (free) 3.56T 空降 #10</strong>，把 Hy4 flash（单周跌幅 &gt;14.6%）挤出榜外——AA 仅 13 却撑起 3.56T，「免费」自成一个细分市场</li>
+      <li><strong>12-29</strong>：<strong>1017 价格第四次反转、回到原点</strong>：输入 $0.098 → $0.04（-59%）、cache $0.0029 → $0.0111（+283%），四天四次改价属 A/B 实验——「Agent 缓存档」定位作废，日榜仅 +15% 反弹</li>
+      <li><strong>12-29</strong>：<strong>Kimi K3.2 Flash 48 小时从 461B 到 1.69T，闭源 Flash 档正式成立</strong>；AA 44 超 K3.1 Pro，$0.30/$1.20 是 Hy4.1 的 8.6 倍仍能起量</li>
+      <li><strong>12-29</strong>：<strong>Hy4.1 日榜首次转跌（4.19T，-5%），与 1017 的 +15% 同日反向交叉</strong>——导入期脉冲结束，价格战重新起作用</li>
+      <li><strong>12-29</strong>：<strong>TEE 溢价冻结（本轮 0 项调价）</strong>，hy4.1-flash:tee 停在标准档 17 倍；Hy4.1 (TEE) 反而以 1.47B 进趋势 #5——双轨定价进入常态期</li>
+      <li><strong>12-29</strong>：<strong>增量 126% 只来自 1214（+7.0T）+ Hy4.1（+4.3T）</strong>，其余八家合计 -2.3T；Opus 5.5 连续第五日下滑（-8%），MiniMax M4 +113% 回归日榜 #10</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
