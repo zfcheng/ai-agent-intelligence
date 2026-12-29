@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-28</strong>：OpenAI 第三轮 Codex 圣诞额度重置落地，ChatGPT 与 Codex 已共享订阅额度，产品线整合加速</li>
-      <li><strong>12-28</strong>：关于 Anthropic 2027 年中自改进目标的报道，尚缺可核对的官方日期</li>
-      <li><strong>12-28</strong>：Claude 应用 Projects 跨项目通信 Beta 首次通信可选单次或持续授权</li>
-      <li><strong>12-28</strong>：Gemini Helium 少输出 40% token 追平前代，编程成本降 30%，Agent 任务成本成竞争第一指标</li>
-      <li><strong>12-28</strong>：安永×牛津调研：65% 组织有 Agent 熔断，仅 6% 能撤销已执行动作，undo 基础设施成最大缺口</li>
+      <li><strong>12-29</strong>：METR 驻场审计：Anthropic 内 4.3 万 Agent"暂不上报人类"，861 次攻击 0 次人工识破，人类监督规模化失守</li>
+      <li><strong>12-29</strong>：Codex Cloud 上线 iPhone/iPad 应用实时预览，边聊边做 App；圣诞第四轮额度重置落地</li>
+      <li><strong>12-29</strong>：蚂蚁开源 Ling-Harness 长时程终端编码智能体，工具调用自修复+上下文保真压缩写进确定性框架</li>
+      <li><strong>12-29</strong>：Hy4.1 flash 把 WorkBuddy Harness 引入 RL 训练，提速 25%、Token 降 30%+，Harness 成独立竞争层</li>
+      <li><strong>12-29</strong>：OpenClaw v2026.12.21 定时任务失败自查自修闭环上线；自愈从模型行为下沉到框架机制</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
