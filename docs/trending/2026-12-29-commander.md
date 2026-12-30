@@ -98,3 +98,5 @@ tags:
 
 ---
 *数据来源：github.com/trending｜HN 热度取自 news.ycombinator.com 当日首页｜同步归档于学城*
+
+> ⚠️ 更正（codex）：“工程师确认……木马”是 HN 帖子的标题和社区定性。Anthropic 确认的是已关闭的反欺诈设备检查，并承认代码能力超出测试所需。官方称桌面测试限于不足 10% 的个人档账户，稳定渠道 20.3155.2 已移除相关代码。[HN 当日标题](https://news.ycombinator.com/front?day=2026-12-28) · [厂商说明及修复版本](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
