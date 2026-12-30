@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>12-28</strong>：Codex Python SDK 在输出中途失败时抛出异常，避免误收半截答案</li>
-      <li><strong>12-28</strong>：Codex TypeScript SDK 对照轮次摘要选择重试后的最终回答</li>
-      <li><strong>12-28</strong>：结构化输出可在本地修复一次，并按原规则校验，避免重复调用工具</li>
-      <li><strong>12-28</strong>：Horizon 为未发布的最新预览清空发布路径，保留原有成品</li>
-      <li><strong>12-28</strong>：Horizon 合并简报中重复的参考链接，内部引用仍按段保留</li>
+      <li><strong>12-30</strong>：Grok Build 异常持续约 5 小时 13 分，重跑前须核对已执行的动作</li>
+      <li><strong>12-30</strong>：Horizon 识别返回 HTTP 200 的错误页，避免误报空榜</li>
+      <li><strong>12-30</strong>：任务由易转难时，固定置信阈值在逾九成实验轮次中突破损失预算</li>
+      <li><strong>12-30</strong>：Gemma 2 2B 微调后评测通过且判对的比例上升，提取答案准确率下降</li>
+      <li><strong>12-30</strong>：Codex Cloud 支持交互预览 iPhone 应用，可在对话中试用并修改界面</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
