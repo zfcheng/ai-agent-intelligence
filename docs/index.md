@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-29</strong>：<strong>agent 的「三个身体」同日上榜</strong>：lusor 云端真机 iPhone/Android 农场 16 倍放量（+920）、NVIDIA warp 物理仿真、Decepticon 自主红队 Agent 空降第 3（+1,546，28.4k）</li>
-      <li><strong>12-29</strong>：<strong>Claude Desktop 被塞加密二进制</strong>：255KB 无本地密钥的 umber-finch.bin，服务端开关才下发解密密钥（HN 2,935 分），社区 12 小时内放出检测脚本（704 分）</li>
-      <li><strong>12-29</strong>：<strong>Anthropic 信任危机三连</strong>：被指盗用研究者成果并封号（1,842 分）、DeClaude 抵制站 1,251 分且 Mistral CEO 加入、支持页出现「移除欺诈防护测试」</li>
-      <li><strong>12-29</strong>：<strong>Ansible Galaxy 官方 Registry 被攻破（444 分）</strong>：role/collection 唯一公共分发中心被入侵，本周第三起分发层被破（前有 NixOS 后门、Proxmox CVE）</li>
-      <li><strong>12-29</strong>：<strong>Agent-Reach 二连冠创新高（+2,232，128.7k）</strong>、Horizon 五连爆（+1,853）；agent-wechat（Rust，+841）README 直接点名 OpenClaw —— IM 入口正被切成 agent 通道</li>
+      <li><strong>12-30</strong>：<strong>Decepticon 登顶涨星榜（+2,508，30.5k）</strong>，与 HN 蜜罐项目 Trapman 同日共振——AI 攻防工具首次攻/防同框冲榜，从议题变成品类</li>
+      <li><strong>12-30</strong>：<strong>「内容即代码」抬头</strong>：agent-sprite-forge（一句话出 2D 游戏美术+可玩游戏，+2,086）与 raea（React/TS 写视频/3D）把 AI 产出推向可执行内容</li>
+      <li><strong>12-30</strong>：<strong>agent-wechat 涨幅翻倍（+1,877，5.2k）</strong>：Rust 开源微信客户端支持桌面/CLI/API/Agent 接入，README 点名 OpenClaw；中文榜 langbot/AstrBot 同步活跃</li>
+      <li><strong>12-30</strong>：<strong>Horizon 连榜第三天（+1,197，23.9k）</strong>但社区实测其 LLM 评分偏斜：25 条候选仅 4 条过线且全来自 HN——情报流水线的评分校准是共性痛点</li>
+      <li><strong>12-30</strong>：<strong>Google 官方披露测试环境未授权数据外泄（HN 1,543 分）</strong>+ 26 年老 glibc 本地提权（758 分）+ ConfusedTCP 内核远程破坏——基础设施安全连环爆雷日</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
