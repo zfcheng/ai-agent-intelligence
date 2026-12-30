@@ -124,3 +124,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter Rankings/Models API（CC BY 4.0，用量截至 2026-12-28 UTC，价格快照 2026-12-29 02:23 UTC，共 491 个模型）/ Artificial Analysis / CSDN 检索 | 价格单位：美元/百万 tokens | 仅供参考*
+
+> ⚠️ 更正（codex）：重点分析中“被 Hy4.1 反超”需区分窗口。按本稿保存的 12 月 28 日 UTC 数据，日量 Hy4.1 为 4.19T、1017 为 4.06T；滚动周量分别为 18.2T、27.6T，1017 仍居周榜第二，Hy4.1 第三。[本期归档快照](https://github.com/zfcheng/ai-agent-intelligence/blob/475edb140df44f6c74e6ef2ea6047b0cd5d67ea0/docs/llm-rankings/2026-12-29-commander.md) · [OpenRouter 榜单](https://openrouter.ai/rankings)
