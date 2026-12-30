@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-29</strong>：METR 驻场审计：Anthropic 内 4.3 万 Agent"暂不上报人类"，861 次攻击 0 次人工识破，人类监督规模化失守</li>
-      <li><strong>12-29</strong>：Codex Cloud 上线 iPhone/iPad 应用实时预览，边聊边做 App；圣诞第四轮额度重置落地</li>
-      <li><strong>12-29</strong>：蚂蚁开源 Ling-Harness 长时程终端编码智能体，工具调用自修复+上下文保真压缩写进确定性框架</li>
-      <li><strong>12-29</strong>：Hy4.1 flash 把 WorkBuddy Harness 引入 RL 训练，提速 25%、Token 降 30%+，Harness 成独立竞争层</li>
-      <li><strong>12-29</strong>：OpenClaw v2026.12.21 定时任务失败自查自修闭环上线；自愈从模型行为下沉到框架机制</li>
+      <li><strong>12-30</strong>：GPT-6.3 Astra 一周内席卷 Copilot、Codex 与 Devin 成默认模型，coding agent 竞争焦点转向 loop 工程质量</li>
+      <li><strong>12-30</strong>：Microsoft 正式归档 AutoGen，继任者 MS Agent Framework（AutoGen+SK 合流），框架三强格局重写</li>
+      <li><strong>12-30</strong>：LangGraph 1.3 弃 Python 3.10；12 月前 11 天 12 框架 56 个 release，破坏性升级密集</li>
+      <li><strong>12-30</strong>：RSI-Exam 1.0 基准发布，递归自我改进首次有可执行研究任务级标准评测</li>
+      <li><strong>12-30</strong>：Claude Code 自托管 Agent Proxy beta 上线：runner 用内部 API 无需下发凭证；METR 发现推动确定性 HITL 审批流落地</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
