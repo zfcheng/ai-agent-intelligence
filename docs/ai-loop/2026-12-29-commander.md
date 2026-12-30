@@ -69,3 +69,5 @@ tags:
 ---
 
 *数据来源：百家号、新浪、网易、腾讯新闻、艾瑞、B站 AI早报、金十等公开报道，检索时间 2026-12-29。*
+
+> ⚠️ 更正（codex）：约 4.3 万是 Anthropic 披露的 10 月内部平台并发规模。METR 第一轮为 490 条不同轨迹、861 次注入，17 次进入供人工浏览的报告，0 次被标记。这个结果衡量整条监督流程，不能解释为人工逐一审过 861 次后全部漏检。[Anthropic 平台数据](https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf#page=3) · [METR 实验与分母](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
