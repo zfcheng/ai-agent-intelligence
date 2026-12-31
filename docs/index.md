@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-30</strong>：<strong>Decepticon 登顶涨星榜（+2,508，30.5k）</strong>，与 HN 蜜罐项目 Trapman 同日共振——AI 攻防工具首次攻/防同框冲榜，从议题变成品类</li>
-      <li><strong>12-30</strong>：<strong>「内容即代码」抬头</strong>：agent-sprite-forge（一句话出 2D 游戏美术+可玩游戏，+2,086）与 raea（React/TS 写视频/3D）把 AI 产出推向可执行内容</li>
-      <li><strong>12-30</strong>：<strong>agent-wechat 涨幅翻倍（+1,877，5.2k）</strong>：Rust 开源微信客户端支持桌面/CLI/API/Agent 接入，README 点名 OpenClaw；中文榜 langbot/AstrBot 同步活跃</li>
-      <li><strong>12-30</strong>：<strong>Horizon 连榜第三天（+1,197，23.9k）</strong>但社区实测其 LLM 评分偏斜：25 条候选仅 4 条过线且全来自 HN——情报流水线的评分校准是共性痛点</li>
-      <li><strong>12-30</strong>：<strong>Google 官方披露测试环境未授权数据外泄（HN 1,543 分）</strong>+ 26 年老 glibc 本地提权（758 分）+ ConfusedTCP 内核远程破坏——基础设施安全连环爆雷日</li>
+      <li><strong>12-31</strong>：<strong>Skills 生态双星引爆收官日</strong>：obra/superpowers 与 mattpocock/skills 同日各涨 3 万+ 星（合计日增 6 万+），agent 技能包正式成为新的分发入口</li>
+      <li><strong>12-31</strong>：<strong>cursor/plugins 发布官方插件规范（+3,470）</strong>，Cursor 开放插件生态，IDE agent 进入平台化竞争期</li>
+      <li><strong>12-31</strong>：<strong>Decepticon 连榜第二天（+5,669，32.2k）</strong>，红队自主黑客 agent 热度不降反升；Shrooms.md、jailbreaks 引发 agent 行为边界激辩</li>
+      <li><strong>12-31</strong>：<strong>NIST 密码过渡指南 + NSA 后量子声明同日上 HN</strong>（302 + 155 分），后量子迁移时间表基本敲定，存量加密设施需盘点</li>
+      <li><strong>12-31</strong>：<strong>Ladybird 登陆 Windows（HN 937 分 / 463 评论）</strong>，自研引擎独立浏览器首次覆盖主流桌面平台</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
