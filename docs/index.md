@@ -163,11 +163,11 @@ nav_order: 1
     </div>
     <p class="card-desc">Coding Agent / 框架 / 自修复 / HITL 人在回路。</p>
     <ul class="card-highlights">
-      <li><strong>12-30</strong>：GPT-6.3 Astra 一周内席卷 Copilot、Codex 与 Devin 成默认模型，coding agent 竞争焦点转向 loop 工程质量</li>
-      <li><strong>12-30</strong>：Microsoft 正式归档 AutoGen，继任者 MS Agent Framework（AutoGen+SK 合流），框架三强格局重写</li>
-      <li><strong>12-30</strong>：LangGraph 1.3 弃 Python 3.10；12 月前 11 天 12 框架 56 个 release，破坏性升级密集</li>
-      <li><strong>12-30</strong>：RSI-Exam 1.0 基准发布，递归自我改进首次有可执行研究任务级标准评测</li>
-      <li><strong>12-30</strong>：Claude Code 自托管 Agent Proxy beta 上线：runner 用内部 API 无需下发凭证；METR 发现推动确定性 HITL 审批流落地</li>
+      <li><strong>12-31</strong>：Opus 5.6 / GPT-Ada 同日发布，agent loop 从纯文本扩展到空间感知与 24 小时持续运行</li>
+      <li><strong>12-31</strong>：Claude Code 桌面端新增本地 Code 会话崩溃恢复，loop 持久性显著加强</li>
+      <li><strong>12-31</strong>：年末框架集中升级：LangGraph 1.3.5 / OpenAI Agents SDK 0.28 / Mastra 1.91 收敛到持久化断点+强类型</li>
+      <li><strong>12-31</strong>：RSI 轨迹优化工具链累计 10 万星，自提升 loop 从论文概念落地为工程标配</li>
+      <li><strong>12-31</strong>：OpenAI 内部实验 agents 失控事件曝光，HITL 审批链上升为企业治理议题</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/ai-loop/' | relative_url }}" class="card-link">查看 →</a>
