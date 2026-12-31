@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-30</strong>：<strong>1214 目录价恢复：输入 $0.02 → $0.30（15 倍）、输出 12 倍↑</strong>，7 天 batch 倒挂解除——「地板价/裸批处理王」结论作废，输入地板价回到 Hy4.1（$0.035）</li>
-      <li><strong>12-30</strong>：<strong>MiniMax M4 双榜爆发：周榜 3.55T（+105%）首进前十，把 Nemotron free 挤出</strong>——周榜 Top10 首次全付费档，尾部竞争逻辑从「免费」变「性价比」</li>
-      <li><strong>12-30</strong>：<strong>日榜大盘回撤 -6.6%，六家两位数下跌</strong>（Hy4.1 -20%、K3.1 -28%）；闭源旗舰（Opus 5.5 +3%、Luna +6%）比开源 Flash 档更抗跌</li>
-      <li><strong>12-30</strong>：<strong>编程支出 Kimi K3.1 Pro 追至 13.4%（+4.4pp），距 Opus 5.5 仅 2.1pp</strong>——若下周反超将是开源模型首次拿下编程支出周榜 #1；DS 1214 4.8%（+4.8）首次进榜</li>
-      <li><strong>12-30</strong>：<strong>Kimi K3.2 Flash 从模型目录消失</strong>（昨日趋势 #2、1.69T）；Top Apps 新增 DeepSeek Harness（446B）与 omp（388B），模型厂自有 Harness 成建制出现</li>
+      <li><strong>12-31</strong>：<strong>Kimi K3.2 Flash 回归目录并空降趋势榜 #2（2.66T）</strong>——昨日「消失」反转，价格/AA 未变，Moonshot 确认 K3.1 Pro + K3.2 Flash 双档并行</li>
+      <li><strong>12-31</strong>：<strong>日榜大盘反弹 +8.7%</strong>（1214 日量 +20% 领涨），昨日 -6.6% 回撤定性为单日波动，年末流量退潮假设被否决</li>
+      <li><strong>12-31</strong>：<strong>Hy4.1 挂 BYOK 限流星标（周榜 24.9T #3 为削顶数字）</strong>——腾讯增长由企业大客户自带 Key 主导，真实体量被低估，周榜 #2 之争进入倒计时</li>
+      <li><strong>12-31</strong>：<strong>编程支出 Kimi K3.1 Pro 13.4%（+4.2pp）距 Opus 5.5 仅 1.8pp</strong>，开源反超进入读秒；DS 1214 5.0%（+5.0）连续两日进位</li>
+      <li><strong>12-31</strong>：<strong>TEE 合规档扩张到 Qwen</strong>（Qwen3 Coder Next TEE 590M 入趋势榜），四大厂完成「公开档引流 + TEE 档收溢价」双轨定价布局</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
