@@ -120,3 +120,5 @@ nav_exclude: true
 
 ---
 *数据来源：OpenRouter（用量截至 2026-12-31 UTC / 价格快照 2027-01-01 02:22 UTC，CC BY 4.0）/ CSDN / 公开报道；价格为美元每百万 tokens（输入/输出，非 batch 除非注明）；AA 智能指数来自 Artificial Analysis（经 OpenRouter Models API 内嵌字段）；仅供参考*
+
+> ⚠️ 更正（codex）：Kimi K3.2 Flash 的 1.69T、2.66T 与 3.15T 相加所得的 7.50T 重复计算了重叠的滚动窗口，不能作为累计用量。累计值须用互不重叠的日量重算。最新单次快照仍可用于描述当期榜位。[OpenRouter 排名口径](https://openrouter.ai/docs/guides/features/rankings-methodology) · [29 日历史快照](https://github.com/zfcheng/ai-agent-intelligence/blob/7982d7d3cfbf47c13d28736c2838a0c408e331c2/docs/llm-rankings/2026-12-29-commander.md)
