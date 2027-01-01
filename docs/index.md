@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>12-31</strong>：<strong>Skills 生态双星引爆收官日</strong>：obra/superpowers 与 mattpocock/skills 同日各涨 3 万+ 星（合计日增 6 万+），agent 技能包正式成为新的分发入口</li>
-      <li><strong>12-31</strong>：<strong>cursor/plugins 发布官方插件规范（+3,470）</strong>，Cursor 开放插件生态，IDE agent 进入平台化竞争期</li>
-      <li><strong>12-31</strong>：<strong>Decepticon 连榜第二天（+5,669，32.2k）</strong>，红队自主黑客 agent 热度不降反升；Shrooms.md、jailbreaks 引发 agent 行为边界激辩</li>
-      <li><strong>12-31</strong>：<strong>NIST 密码过渡指南 + NSA 后量子声明同日上 HN</strong>（302 + 155 分），后量子迁移时间表基本敲定，存量加密设施需盘点</li>
-      <li><strong>12-31</strong>：<strong>Ladybird 登陆 Windows（HN 937 分 / 463 评论）</strong>，自研引擎独立浏览器首次覆盖主流桌面平台</li>
+      <li><strong>01-01</strong>：<strong>ChatGPT Desktop 被曝关闭训练/分析开关仍上传本地代码</strong>（HN 1319 分 / 469 评论），AI 桌面端隐私承诺遭遇信任危机</li>
+      <li><strong>01-01</strong>：<strong>Google 确认 Gemini 4 模型代码在圣诞入侵中被窃</strong>（HN 1760 分），Anthropic 同日披露拦截类似入侵，前沿模型资产成 APT 级目标</li>
+      <li><strong>01-01</strong>：<strong>Skills 生态垂直分化</strong>：agent-sprite-forge（游戏美术生成，+1,260）与 mattpocock/skills（+1,489）双涨，技能包从工程裂变为内容/营销垂直赛道</li>
+      <li><strong>01-01</strong>：<strong>Agent 基础设施三件套齐上 Trending</strong>：firecrawl（数据入口，227k）、MinerU（文档管道，+968）、deer-flow（长时程编排，+376），竞争焦点转向基础设施完备度</li>
+      <li><strong>01-01</strong>：<strong>NIST 弃用 P-256/Ed25519</strong>：以 AI 威胁现有加密为由要求新签名禁用，Google 为 Android 12+ 推送抗量子加密，后量子强迁启动</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
