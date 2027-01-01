@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>12-31</strong>：<strong>Kimi K3.2 Flash 回归目录并空降趋势榜 #2（2.66T）</strong>——昨日「消失」反转，价格/AA 未变，Moonshot 确认 K3.1 Pro + K3.2 Flash 双档并行</li>
-      <li><strong>12-31</strong>：<strong>日榜大盘反弹 +8.7%</strong>（1214 日量 +20% 领涨），昨日 -6.6% 回撤定性为单日波动，年末流量退潮假设被否决</li>
-      <li><strong>12-31</strong>：<strong>Hy4.1 挂 BYOK 限流星标（周榜 24.9T #3 为削顶数字）</strong>——腾讯增长由企业大客户自带 Key 主导，真实体量被低估，周榜 #2 之争进入倒计时</li>
-      <li><strong>12-31</strong>：<strong>编程支出 Kimi K3.1 Pro 13.4%（+4.2pp）距 Opus 5.5 仅 1.8pp</strong>，开源反超进入读秒；DS 1214 5.0%（+5.0）连续两日进位</li>
-      <li><strong>12-31</strong>：<strong>TEE 合规档扩张到 Qwen</strong>（Qwen3 Coder Next TEE 590M 入趋势榜），四大厂完成「公开档引流 + TEE 档收溢价」双轨定价布局</li>
+      <li><strong>01-01</strong>：<strong>DS 1214 全线降价 50%</strong>（$0.30/$1.20 → $0.15/$0.60，cache $0.003）——半价压制 K3.2/Hy4.1/1017，Flash 档价格战升级，周榜 128T（+16%）降价不减量</li>
+      <li><strong>01-01</strong>：<strong>Hy4.1 周榜 >999% 爆发至 25.7T</strong>，距 #2 仅 2% 且真实体量被 BYOK 星标削顶低估——下周周榜 #2 易主（vs 1017）概率高</li>
+      <li><strong>01-01</strong>：<strong>编程支出「1.4pp 决战」</strong>：Opus 5.5 14.7%（-5.0）vs Kimi K3.1 Pro 13.3%（+4.2），开源模型本周首次登顶编程支出榜为高概率事件</li>
+      <li><strong>01-01</strong>：<strong>TEE 合规档扩至六家</strong>：GLM-5.4:tee 上线（Z.ai 首入且罕见不加价）、DS V3.2 TEE 入趋势榜，中国厂商完成「公开档引流 + TEE 档收溢价」全员双轨布局</li>
+      <li><strong>01-01</strong>：<strong>EOL 清理兑现</strong>：phi-4、codestral-2508 正式下架，仍调用方需立即迁移；Kimi K3.2 Flash 趋势榜 #1（3.15T）但价格锚被 1214 半价击穿，面临上市首周应战</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
