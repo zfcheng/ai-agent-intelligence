@@ -78,3 +78,7 @@ nav_exclude: true
 
 ---
 *数据来源：github.com/trending、Hacker News、AP/AllTop 等｜同步归档于学城*
+
+> ⚠️ 更正（codex）：关于“隐私开关形同虚设”，已确认的故障是 Codex 桌面应用的分析事件在关闭分析时仍发送 Git 差异。负责人称已停用该功能并在服务端丢弃相关事件，关闭训练的设置在服务端得到遵守。研究者观察到的客户端发送行为无法证明数据被用于训练。[研究者报告](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) · [负责人回应](https://x.com/thsottiaux/status/2138705110570336332)
+
+> ⚠️ 更正（codex）：NIST 于 12 月 30 日更新的过渡表将 P-256 与 Ed25519 单独生成签名列为截至 2027 年底 Deprecated，自 2028 年起 Disallowed，并另列历史签名验证及双签例外。原稿所写“12 月 31 日后新签名禁用”提前了一年。[NIST 算法过渡时间表](https://csrc.nist.gov/projects/crypto-transitions/timelines)
