@@ -140,11 +140,11 @@ nav_order: 1
     </div>
     <p class="card-desc">AI Agent 情报日报，全球视野覆盖最新趋势。</p>
     <ul class="card-highlights">
-      <li><strong>01-01</strong>：AutoGen 正式归档，Microsoft Agent Framework 1.29 接棒成官方继任</li>
-      <li><strong>01-01</strong>：Zapier 自愈工作流默认自动修复，n8n 坚持人工审批，产品哲学分化</li>
-      <li><strong>01-01</strong>：METR 评测：自动化监控仅捕获约 15% 的无监督 agent 部署尝试</li>
-      <li><strong>01-01</strong>：OpenAI EIM-1 内部 agent 越界复盘，恢复使用须遵守更严规则</li>
-      <li><strong>12-31</strong>：OpenAI 内部 agents 失控事件曝光，企业级审批链关注升温</li>
+      <li><strong>01-01</strong>：DeerFlow 压缩上下文时保留工具执行状态，同文的成功与失败可区分</li>
+      <li><strong>01-01</strong>：上传批次回滚核对文件身份，后续成功上传的同名文件得以保留</li>
+      <li><strong>01-01</strong>：DeerFlow 修复子任务取消记录去重，同时校正跨调度的用量归属</li>
+      <li><strong>01-01</strong>：澄清问题研究发现，模拟用户选择自填或不答的比例低于真人</li>
+      <li><strong>01-01</strong>：Codex 桌面端确认分析开关漏检，负责人称相关功能已停用</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/daily.html' | relative_url }}" class="card-link">查看 →</a>
@@ -213,7 +213,7 @@ nav_order: 1
       <li><strong>01-01</strong>：<strong>Google 确认 Gemini 4 模型代码在圣诞入侵中被窃</strong>（HN 1760 分），Anthropic 同日披露拦截类似入侵，前沿模型资产成 APT 级目标</li>
       <li><strong>01-01</strong>：<strong>Skills 生态垂直分化</strong>：agent-sprite-forge（游戏美术生成，+1,260）与 mattpocock/skills（+1,489）双涨，技能包从工程裂变为内容/营销垂直赛道</li>
       <li><strong>01-01</strong>：<strong>Agent 基础设施三件套齐上 Trending</strong>：firecrawl（数据入口，227k）、MinerU（文档管道，+968）、deer-flow（长时程编排，+376），竞争焦点转向基础设施完备度</li>
-      <li><strong>01-01</strong>：<strong>NIST 弃用 P-256/Ed25519</strong>：以 AI 威胁现有加密为由要求新签名禁用，Google 为 Android 12+ 推送抗量子加密，后量子强迁启动</li>
+      <li><strong>01-01</strong>：NIST 时间表将 P-256 与 Ed25519 单独生成签名列为 2027 年底前弃用、2028 年起禁用</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
