@@ -209,11 +209,11 @@ nav_order: 1
     </div>
     <p class="card-desc">热门项目 + AI 项目追踪。</p>
     <ul class="card-highlights">
-      <li><strong>01-01</strong>：<strong>ChatGPT Desktop 被曝关闭训练/分析开关仍上传本地代码</strong>（HN 1319 分 / 469 评论），AI 桌面端隐私承诺遭遇信任危机</li>
-      <li><strong>01-01</strong>：<strong>Google 确认 Gemini 4 模型代码在圣诞入侵中被窃</strong>（HN 1760 分），Anthropic 同日披露拦截类似入侵，前沿模型资产成 APT 级目标</li>
-      <li><strong>01-01</strong>：<strong>Skills 生态垂直分化</strong>：agent-sprite-forge（游戏美术生成，+1,260）与 mattpocock/skills（+1,489）双涨，技能包从工程裂变为内容/营销垂直赛道</li>
-      <li><strong>01-01</strong>：<strong>Agent 基础设施三件套齐上 Trending</strong>：firecrawl（数据入口，227k）、MinerU（文档管道，+968）、deer-flow（长时程编排，+376），竞争焦点转向基础设施完备度</li>
-      <li><strong>01-01</strong>：NIST 时间表将 P-256 与 Ed25519 单独生成签名列为 2027 年底前弃用、2028 年起禁用</li>
+      <li><strong>01-02</strong>：<strong>River-1-Base 2.66T 参数开源权重模型发布</strong>（MoE 1536 专家），CEO 称国产训练芯片将助中国团队追平闭源实验室，开源阵营走向政治游说</li>
+      <li><strong>01-02</strong>：<strong>微软 TRELLIS.3 统一 3D 生成模型</strong>（HN 694 分）直指 Agent Era，Agent 能力边界从文本/图像扩展到三维资产</li>
+      <li><strong>01-02</strong>：<strong>Skills 生态三层齐备</strong>：mattpocock/skills（+1,051）作者下场、firecrawl 知识基建（+909）、NVIDIA/SkillEvaluator 评测框架（+177）同日上榜</li>
+      <li><strong>01-02</strong>：<strong>Agent 可靠性基建补位</strong>：hatchet 持久化编排（+309）与 LangBot 对话内 Agent 平台（+146）上榜，长时程 Agent 工程化痛点被普遍感知</li>
+      <li><strong>01-02</strong>：<strong>nv-uefi-unlocker 登顶</strong>（+1,564）：Rust UEFI 显卡解锁器，与 unsloth 本地化（+200）同频，硬件自由 + 数据本地化诉求共振</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/trending/' | relative_url }}" class="card-link">查看 →</a>
