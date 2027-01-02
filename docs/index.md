@@ -186,11 +186,11 @@ nav_order: 1
     </div>
     <p class="card-desc">全球 Top 20 模型排名，日更。</p>
     <ul class="card-highlights">
-      <li><strong>01-01</strong>：<strong>DS 1214 全线降价 50%</strong>（$0.30/$1.20 → $0.15/$0.60，cache $0.003）——半价压制 K3.2/Hy4.1/1017，Flash 档价格战升级，周榜 128T（+16%）降价不减量</li>
-      <li><strong>01-01</strong>：<strong>Hy4.1 周榜 >999% 爆发至 25.7T</strong>，距 #2 仅 2% 且真实体量被 BYOK 星标削顶低估——下周周榜 #2 易主（vs 1017）概率高</li>
-      <li><strong>01-01</strong>：<strong>编程支出「1.4pp 决战」</strong>：Opus 5.5 14.7%（-5.0）vs Kimi K3.1 Pro 13.3%（+4.2），开源模型本周首次登顶编程支出榜为高概率事件</li>
-      <li><strong>01-01</strong>：<strong>TEE 合规档扩至六家</strong>：GLM-5.4:tee 上线（Z.ai 首入且罕见不加价）、DS V3.2 TEE 入趋势榜，中国厂商完成「公开档引流 + TEE 档收溢价」全员双轨布局</li>
-      <li><strong>01-01</strong>：<strong>EOL 清理兑现</strong>：phi-4、codestral-2508 正式下架，仍调用方需立即迁移；Kimi K3.2 Flash 趋势榜 #1（3.15T）但价格锚被 1214 半价击穿，面临上市首周应战</li>
+      <li><strong>01-02</strong>：<strong>Flash 档定价分化</strong>：Google Gemini 3.x Flash 全线涨价 100%（$1.50/$7.50）、Mistral 5 同步翻倍，与 DS 1214 半价对冲——「抢量 vs 收利润」两条路线，价格差拉至 10 倍</li>
+      <li><strong>01-02</strong>：<strong>River-1-Base 上架 OpenRouter</strong>（2.66T MoE 开源权重，$0.50/$2.50，1M）：发布到 API 仅隔一天，超大 MoE 推理成本压至中端价位，开源供给侧节奏加快</li>
+      <li><strong>01-02</strong>：<strong>编程支出「1.3pp 决战」</strong>：Opus 5.5 14.4%（-5.2）vs K3.1 Pro 13.1%（+3.9），开源登顶编程支出榜进入最后一周倒计时；Opus 5.6 首次进榜（3.6%）开启旗舰迁移</li>
+      <li><strong>01-02</strong>：<strong>Kimi K3.2 Flash 日榜 +39% 逆势独涨</strong>：1214 半价次日用量不降反升，多模态输入差异化初步见效，但体量仅 1214 的 4%</li>
+      <li><strong>01-02</strong>：<strong>Astra 编程支出 8.4% 追平 Fable</strong>（差 0.1pp）：OpenAI 高端线一周从 0 做到 8.4%，编程支出四极格局面临重组为三极</li>
     </ul>
     <div class="card-footer">
       <a href="{{ '/llm-rankings/' | relative_url }}" class="card-link">查看 →</a>
